@@ -28,7 +28,7 @@ Sound-playing engine automatically detects through the files in the directory an
 **Note**: Default sample rate in ProffieOS is 44kHz so all sounds with lower sample rates are upsampled automatically.
 
 ## Music Track
-In the second field is configured the audio track which can be used for soundtrack music or ambient sound in parallele to the rest of the sounds that are played by the saber.
+In the second field is configured the audio track which can be used for soundtrack music or ambient sound in parallel to the rest of the sounds that are played by the saber.
 Music Track invoke is configured to be runned via button combination or with Command send via the Serial port/Bluetooth module.
 
 ## Color Style
