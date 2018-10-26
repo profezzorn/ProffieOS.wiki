@@ -11,9 +11,9 @@ To configure your program to run on specific hardware make sure to have its incl
 ## Teensy Saber V1
 ![Teensy + Prop Shield (v1)](https://fredrik.hubbe.net/lightsaber/ratsnest.jpg)
 ## Teensy Saber V2
-![TeensySaberV2](http://fredrik.hubbe.net/lightsaber/v2/TeensySaberV2.2.jpg)
+![TeensySaberV2](https://fredrik.hubbe.net/lightsaber/v2/TeensySaberV2.2.jpg)
 ## Teensy Saber V3
-![TeensySaberV3](http://fredrik.hubbe.net/lightsaber/v3/TeensySaberV3Front.jpg)
+![TeensySaberV3](https://fredrik.hubbe.net/lightsaber/v3/TeensySaberV3Front.jpg)
 ## ProffieBoard
 ![ProffieBoard](https://fredrik.hubbe.net/lightsaber/v4/_DSC1630_CROPPED.JPG)
 
