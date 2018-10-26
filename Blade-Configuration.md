@@ -13,6 +13,46 @@ BladeConfig blades[] = {
   { 13000, SimpleBladePtr<CreeXPL, CreeXPL, CreeXPL, NoLED>(), CONFIGARRAY(white_presets) },
 };
 ```
+## LED Support
+Most major LEDs that are used in the saber practice are already defined as templates
+(CreeXPE2White, CreeXPE2Blue and etc.), their current and voltage values are defined so that the pwm engine can drive them accordingly.
+
+**Note**: For direct drive it is still good practice to have resistor to prolong the led dye lifespan.
 
 ## Sub-Blade
 When using addressable led strip, single strip can be separated into a couple of sub blades with their own style configuration and behaviour. This is really usefull, when you want to use only one data pin, for all the addressable leds in your setup.
+
+Example for sub-blade usage:
+```cpp
+BladeConfig blades[] = {
+{ 0,
+   SubBlade(0, 1, WS2811BladePtr<145, WS2811_580kHz>()),
+   SubBlade(2, 14, NULL),  //Quilon A
+   SubBlade(14,26, NULL), //Quilon B
+   SubBlade(27, 145, NULL) //Main Blade
+   CONFIGARRAY(presets) 
+}
+};
+```
+
+Sample Preset that works with sub-blades:
+```cpp
+#define FIRE1_SPEED 2
+#define FIRE1_DELAY 800
+#define FIRE1_NORMAL 0, 1000, 2
+#define FIRE1_CLASH  3000, 0, 0
+#define FIRE1_LOCKUP 0, 5000, 10
+#define FIRE1PTR(NUM, DELAY) \
+  StyleFirePtr<RED, YELLOW, NUM, DELAY, FIRE1_SPEED, \
+    FIRE1_NORMAL, FIRE1_CLASH, FIRE1_LOCKUP>()
+
+
+ Preset presets[] = {
+{ "font01", "tracks/title.wav",
+   StyleNormalPtr<AudioFlicker<YELLOW, WHITE>, RED, 300, 800>, //Accent Pixel Style
+   FIRE1PTR(1, FIRE1_DELAY),  //Quilon A Style
+   FIRE1PTR(2, FIRE1_DELAY),  //Quilon A Style
+   FIRE1PTR(0, 0), //Main Blade Style
+ }
+};
+```
