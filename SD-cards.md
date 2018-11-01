@@ -4,4 +4,4 @@ Unfortunately, the problem usually doesn't show up in regular benchmarks since t
 
 If you suspect that your SD card is causing problems, try the "sdtest" command.
 This will read the hum file from your current font over and over again and see how long it takes.
-Normal SD cards should give you about 10 parallel streams. If you see less than 9, get a new SD card.
+Normal SD cards should give you 10-11 parallel streams. If you see less than 9, get a new SD card.
