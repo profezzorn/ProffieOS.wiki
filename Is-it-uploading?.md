@@ -9,7 +9,7 @@ While the code is waiting for the board to reboot into bootloader mode, it will 
 Once the bootloader is found, it will start uploading, which will take ~30 seconds or so.
 During the upload, progress bars will be printed. Unfortunately the arduino program doesn't handle this well, so it doesn't automatically scroll down to show you the progress. You can make the window bigger or scroll down manually to see how it's doing. What you should see is a bunch of lines that look like this:
 
-Download  [=======               ]   30%        123128 bytes
+`Download  [=======               ]   30%        123128 bytes`
 
 Once it gets to 100%, the board will reboot and your upload will have completed successfully.
 
