@@ -16,3 +16,4 @@ Once it gets to 100%, the board will reboot and your upload will have completed 
 If you get this message instead:
 "cannot open dfu device 0483:df11", it means that it found the bootloader, but it can't talk to it. On windows, that usually means that you need to run zadig to install the right driver for the STM32 BOOTLOADER. On Linux, it means that you need to install the right udev rules.
 
+See also: <Connection Issues>
