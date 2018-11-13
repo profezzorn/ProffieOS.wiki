@@ -4,5 +4,8 @@ If you see this error:
 `#error Tools->DOSFS should be set to SDCARD (SPI)`
 Go to the Tools menu, find DOSFS and set it to "SDCARD (SPI)" and try again.
 
+If you see some other error, try just pasting it into google and see what it tells you.
+There is a good chance that if someone else had the same problem, google will find the solution for you.
+
 If that doesn't help, go here: http://therebelarmory.com/thread/10207/proffieboard-newbie-thread and post your config file and complete error message, and someone will help you figure out what the problem is.
 
