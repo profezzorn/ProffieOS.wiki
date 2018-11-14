@@ -21,7 +21,7 @@ Button actions are handled by case statements in lightsaber.ino.  Case statement
 So we see that there are four separate case statements that have the same action: Off();  That Off() call turns off the saber, and can be triggered by the power button or aux button, depending on config (both momentary and latching.)  Most configs have two buttons: power and aux (both momentary), so we can ignore the three statements regarding latching switches.  
 
 To alter the button behavior, we simply change 
-      case EVENTID(BUTTON_POWER, EVENT_CLICK_SHORT, MODE_ON): 
+      case EVENTID(BUTTON_POWER, EVENT_CLICK_SHORT, MODE_ON):
 to 
       case EVENTID(BUTTON_POWER, EVENT_CLICK_LONG, MODE_ON):
 
