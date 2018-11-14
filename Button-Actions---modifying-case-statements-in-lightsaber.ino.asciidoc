@@ -20,7 +20,7 @@ Button actions are handled by case statements in lightsaber.ino.  Case statement
 
 So we see that there are four separate case statements that have the same action: Off();  That Off() call turns off the saber, and can be triggered by the power button or aux button, depending on config (both momentary and latching.)  Most configs have two buttons: power and aux (both momentary), so we can ignore the three statements regarding latching switches.  
 
-To alter the button behavior, we simply change case EVENTID(BUTTON_POWER, EVENT_CLICK_SHORT, MODE_ON): to case EVENTID(BUTTON_POWER, EVENT_CLICK_LONG, MODE_ON):
+To alter the button behavior, we simply change case +EVENTID(BUTTON_POWER, EVENT_CLICK_SHORT, MODE_ON):+ to case +EVENTID(BUTTON_POWER, EVENT_CLICK_LONG, MODE_ON):+
 
 Now a long press of the power button (any press longer than 500 ms) will shut off the saber when it's running.  However, this isn't the only change that needs to be made.  As you can see in the code, there is another action assigned to a long power button press while powered on: Force effects.  We need to 'move' this action because there can only be one case statement for a given button, condition and power state in the code, which means that two identical case statements will prevent the code from compiling and uploading to your saber.  In my case, I moved the Force effects from long press power to long press aux, like so:
 
