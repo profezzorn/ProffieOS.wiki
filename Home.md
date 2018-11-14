@@ -11,7 +11,7 @@ Main links:
 Proffieboard Wiring pages:
 * [[GND vs BATT]]
 * [[Resistors]]
-* [[SD Cadrds]]
+* [[SD Cards]]
 * [[Speakers]]
 
 Configuration/Programming instructions:
