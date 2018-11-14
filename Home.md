@@ -9,7 +9,7 @@ Main links:
 * Support forum: http://imperialroyalarms.com/board/97/profezzorns-lab
 
 Proffieboard Wiring pages:
-* [[GND vs BATT]]
+* [[GND vs BATT-]]
 * [[Resistors]]
 * [[SD Cards]]
 * [[Speakers]]
