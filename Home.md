@@ -18,7 +18,7 @@ Configuration/Programming instructions:
 * [[Proffieboard Setup]]
 * [[Blade Configuration]]
 * [[Preset Configuration]]
-* [[Button Actions: modifying case statements in lightsaber.ino]]
+* [[Button Actions:  modifying case statements in lightsaber.ino]]
 
 Configuration/Programming troubleshooting:
 * [[Is it uploading?]]
