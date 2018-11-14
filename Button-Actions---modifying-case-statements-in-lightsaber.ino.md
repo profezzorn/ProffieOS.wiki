@@ -4,7 +4,7 @@ So, how do we fix this?  Easy.
 
 Button actions are handled by case statements in lightsaber.ino.  Case statements are a condition and an action, followed by a break.  The condition is what needs to happen to trigger the action and the break stops other actions from firing in separate case statements.  Here's the example of the power off case statement from line 1313 in lightsaber.ino:
 
-      case EVENTID(BUTTON_POWER, EVENT_CLICK_SHORT, MODE_ON):
+`      case EVENTID(BUTTON_POWER, EVENT_CLICK_SHORT, MODE_ON):
       case EVENTID(BUTTON_POWER, EVENT_LATCH_OFF, MODE_ON):
       case EVENTID(BUTTON_AUX, EVENT_LATCH_OFF, MODE_ON):
       case EVENTID(BUTTON_AUX2, EVENT_LATCH_OFF, MODE_ON):
@@ -12,11 +12,11 @@ Button actions are handled by case statements in lightsaber.ino.  Case statement
       case EVENTID(BUTTON_NONE, EVENT_TWIST, MODE_ON):
 #endif
         Off();
-        break;
+        break;`
 
-      case EVENTID(BUTTON_POWER, EVENT_CLICK_LONG, MODE_ON):
+`      case EVENTID(BUTTON_POWER, EVENT_CLICK_LONG, MODE_ON):
         SaberBase::DoForce();
-        break;
+        break;`
 
 So we see that there are four separate case statements that have the same action: Off();  That Off() call turns off the saber, and can be triggered by the power button or aux button, depending on config (both momentary and latching.)  Most configs have two buttons: power and aux (both momentary), so we can ignore the three statements regarding latching switches.  
 
