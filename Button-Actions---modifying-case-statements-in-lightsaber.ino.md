@@ -8,9 +8,9 @@ Button actions are handled by case statements in lightsaber.ino.  Case statement
       case EVENTID(BUTTON_POWER, EVENT_LATCH_OFF, MODE_ON):
       case EVENTID(BUTTON_AUX, EVENT_LATCH_OFF, MODE_ON):
       case EVENTID(BUTTON_AUX2, EVENT_LATCH_OFF, MODE_ON):
-`#if NUM_BUTTONS == 0`
+`#if NUM_BUTTONS == 0
       case EVENTID(BUTTON_NONE, EVENT_TWIST, MODE_ON):
-`#endif`
+#endif`
         Off();
         break;
 
