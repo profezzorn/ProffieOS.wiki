@@ -15,9 +15,10 @@ Proffieboard Wiring pages:
 * [[Speakers]]
 
 Configuration/Programming instructions:
+* [[Proffieboard Setup]]
 * [[Blade Configuration]]
 * [[Preset Configuration]]
-* [[Proffieboard Setup]]
+* [[Button Actions: modifying case statements in lightsaber.ino]]
 
 Configuration/Programming troubleshooting:
 * [[Is it uploading?]]
