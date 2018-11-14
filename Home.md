@@ -7,3 +7,20 @@ Main links:
 * Proffieboard: https://fredrik.hubbe.net/lightsaber/v4/
 * TeensySaber: http://fredrik.hubbe.net/lightsaber/v3/
 * Support forum: http://imperialroyalarms.com/board/97/profezzorns-lab
+
+Proffieboard Wiring pages:
+* [[GND vs BATT]]
+* [[Resistors]]
+* [[SD Cadrds]]
+* [[Speakers]]
+
+Configuration/Programming instructions:
+* [[Blade Configuration]]
+* [[Preset Configuration]]
+* [[Proffieboard Setup]]
+
+Configuration/Programming troubleshooting:
+* [[Is it uploading?]]
+* [[It doesn't compile and I don't know why]]
+* [[USB connection issues]]
+* [[zadig]]
