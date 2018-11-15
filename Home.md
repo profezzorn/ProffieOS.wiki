@@ -20,6 +20,7 @@ Configuration/Programming troubleshooting:
 * [[It doesn't compile and I don't know why]]
 * [[USB connection issues]]
 * [[zadig]]
+* [[Serial Monitor]]
 
 Proffieboard Wiring and hardware pages:
 * [[GND vs BATT-]]
