@@ -2,18 +2,17 @@ When using SimpleBladePtr<> or StringBladePtr<> in your blade array, you have to
 
 ## Example LED configuration class
 
->
->  struct MyBlueLED {
->    static constexpr float MaxAmps = 1.0;
->    static constexpr float MaxVolts = 3.15;
->    static constexpr float P2Amps = 0.7;
->    static constexpr float P2Volts = 3.05;
->    static constexpr float R = 0.55;
->    // LED color
->    static const int Red = 0;
->    static const int Green = 0;
->    static const int Blue = 255;
->  };
+    struct MyBlueLED {
+      static constexpr float MaxAmps = 1.0;
+      static constexpr float MaxVolts = 3.15;
+      static constexpr float P2Amps = 0.7;
+      static constexpr float P2Volts = 3.05;
+      static constexpr float R = 0.55;
+      // LED color
+      static const int Red = 0;
+      static const int Green = 0;
+      static const int Blue = 255;
+    };
 
 MaxAmps should be the maximum current that the LED allows. In this case, 1.0A.
 MaxVolts is the forward voltage at which the you get the maximum number of amps. In this case 3.15 volts.
