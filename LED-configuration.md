@@ -1,0 +1,50 @@
+When using SimpleBladePtr<> or StringBladePtr<> in your blade array, you have to provide a led configuration class. That class specifies the color and electrical properties of the LED.  If the color returned by the style matches the color specified in the led configuration, the LED will be activated.  If the current battery voltage is higher than what is specified in the electrical properties, the LED brightness will be reduced to avoid overheating the LED.
+
+## Example LED configuration class
+
+struct MyBlueLED {
+  static constexpr float MaxAmps = 1.0;
+  static constexpr float MaxVolts = 3.15;
+  static constexpr float P2Amps = 0.7;
+  static constexpr float P2Volts = 3.05;
+  static constexpr float R = 0.55;
+
+  // LED color
+  static const int Red = 0;
+  static const int Green = 0;
+  static const int Blue = 255;
+};
+
+MaxAmps should be the maximum current that the LED allows. In this case, 1.0A.
+MaxVolts is the forward voltage at which the you get the maximum number of amps. In this case 3.15 volts.
+"P2" stands for "second point", and P2Amps/P2Volts specifies another point on the amp/volt curve. In the case above, it says that at 3.05 volt, the LED will draw 0.7 Amps.
+
+Generally, MaxAmps can be found in the data sheet for the LED. And while you can also get the other values from the data sheet, it is preferable to measure them, as the forward voltages can vary from led to led and a small amount of difference in voltage can mean a fairly large difference in current.
+
+The "R" value, specifies what resistor is hooked up in series with the LED. In this case 0.55 ohms.
+
+Finally, the Red, Green and Blue values specifies the color of the LED.
+
+## Color Activation
+ProffieOS uses a simple formula to determine how much a LED should be turned on given a particular color from style associated with that LED. The formula is:
+
+    activation = 255;
+    if (LED.Red) activation = min(activation, color_returned_from_style.red * 255 / LED.Red);
+    if (LED.Green) activation = min(activation, color_returned_from_style.green * 255 / LED.Green);
+    if (LED.Blue) activation = min(activation, color_returned_from_style.blue * 255 / LED.Blue);
+
+This essentially means that for the blue led in our example, only the blue part of the RGB color is considered when deciding how much the LED should be activated. This also means that Cyan, Purple and White will also activate the Blue LED, which is usually what we want.  A LED specified as being White, will only be activated when for White colors. For a color like {10, 20, 30}, the min() means that a white LED will have it's activation set to 10 (out of 255).  For an RGB star, three LED definitions are used, and the activation for each channel is calculated separately according to the above formula.
+
+This formula is not well suited for color accuracy. A matrix multiplication could be used instead to get proper color accuracy and account for the fact "blue" can mean different things for different LEDs. While this formula does not provide that type of color accuracy, it is much simpler and generally chooses the brightest possible value, which I think is more suitable for a lightsaber.
+
+## Overheat protection
+ProffieOS will use MaxAmps, MaxVolts, P2Amps, P2Volts and R to estimate the current flowing through the LED, based on the current battery voltage. This is done using a fairly simplistic affine model of the LED. Basically, imagine that you draw draw an current/voltage graph for the LED, locate the MaxAmps/MaxVolts and P2Amps/P2Volts points and draw a straight line through them. Based on this line, and R, the current can be estimated. If the estimated current comes out to be 20% higher than what is recommended for the LED, the activation value calculated above will be reduced by 20% to compensate. This works well enough that resistors are not always required to drive LEDs using ProffieOS, however, it may reduce the life span of the LED.
+
+Note that if any of the values are not specified correctly, the LED may dim because ProffieOS thinks the LED is going to overheat. Or, overheat-protection might not work. If you don't want the overheat protection, because it is too difficult to configure, just specify a very high R and MaxVolts values and ProffieOS will always assume the LED will be fine.
+
+## Templated LED configuration
+Many popular LEDs already have LED configuration structs in blades/leds.h. Since people have their own preferences for what resistors to use, they are generally specified as templates, which lets you specify what resistor you actually used as a parameter in milliohms. (Unfortunately, specifying it in Ohms was not an option as templates cannot handle floating-point values.)  For example, using `CreeXPE2PCAmberTemplate<240>` specifies that you have a CREE XP-E2 amber LED, and you have it hooked up in series with a 0.24 ohm resistor.
+
+## Calculating resistor values
+Calculating resistor values for LEDs is very simple.
+I could give you the formula, but why bother when there are [[simple calculators available online][https://www.thecustomsabershop.com/LedCalc.aspx]].
