@@ -2,7 +2,7 @@
 ` WS2811BladePtr<97, WS2811_800kHz | WS2811_RGB, blade2Pin, PowerPINS<bladePowerPin1>>()`
 
 1. First argument specifies the number of LEDs in the strip
-2. Second argument specifies condiguration options that are specific to the LED strip
+2. Second argument specifies configuration options that are specific to the LED strip
 
 Color order onfiguration options:
 * WS2811_RGB
@@ -54,7 +54,7 @@ The ProffieOS supports the following types:
 
 1. As the led strips get immense amount of current, it is good suggestion to use thick wires for VCC and GND to avoid heat/power loss. 
 1. It is good practice to put large electrolytic capacitor  ( 470uF to 2200uF) as close as possible to the strip to avoid spontaneous current draws, that might occur. 
-1. In order to protect the first addressable led in the chain from voltage spikes and additionally to make sure those spikes dont disturb the integrity of the communication signal, a series resistor must be put as close as possible to the LED strip (100ohm to 470ohm)
+1. In order to protect the first addressable led in the chain from voltage spikes and additionally to make sure those spikes don't disrupt the integrity of the communication signal, a series resistor must be put as close as possible to the LED strip (100ohm to 470ohm)
 
 ***
 ## Neopixel
