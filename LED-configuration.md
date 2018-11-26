@@ -28,9 +28,9 @@ Finally, the Red, Green and Blue values specifies the color of the LED.
 ProffieOS uses a simple formula to determine how much a LED should be turned on given a particular color from style associated with that LED. The formula is:
 
     activation = 255;
-    if (LED.Red) activation = min(activation, color_returned_from_style.red * 255 / LED.Red);
-    if (LED.Green) activation = min(activation, color_returned_from_style.green * 255 / LED.Green);
-    if (LED.Blue) activation = min(activation, color_returned_from_style.blue * 255 / LED.Blue);
+    if (LED.Red) activation = min(activation, color_from_style.red * 255 / LED.Red);
+    if (LED.Green) activation = min(activation, color_from_style.green * 255 / LED.Green);
+    if (LED.Blue) activation = min(activation, color_from_style.blue * 255 / LED.Blue);
 
 This essentially means that for the blue led in our example, only the blue part of the RGB color is considered when deciding how much the LED should be activated. This also means that Cyan, Purple and White will also activate the Blue LED, which is usually what we want.  A LED specified as being White, will only be activated when for White colors. For a color like {10, 20, 30}, the min() means that a white LED will have it's activation set to 10 (out of 255).  For an RGB star, three LED definitions are used, and the activation for each channel is calculated separately according to the above formula.
 
