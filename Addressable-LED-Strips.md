@@ -25,6 +25,8 @@ Data clock rate configuration options:
 * blade4Pin (ProffieBoard)
 * blade5Pin (ProffieBoard)
 
+On a teensysaber, pin 8 and 9 can be used if not used as a serial port.
+
 4. FET transistor output that enables power to the LED strip:
 * bladePowerPin1
 * bladePowerPin2
