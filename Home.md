@@ -12,6 +12,7 @@ Configuration/Programming instructions:
 * [[Proffieboard Setup]]
 * [[Blade Configuration]]
 * [[LED Configuration]]
+* [[LED Channel Selection]]
 * [[Preset Configuration]]
 * [[How to use it]]
 * [[Button Actions:  modifying case statements in lightsaber.ino]]
