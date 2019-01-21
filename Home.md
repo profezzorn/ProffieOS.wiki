@@ -25,7 +25,7 @@ Configuration/Programming troubleshooting:
 * [[Serial Monitor]]
 
 Proffieboard Wiring and hardware pages:
-* [[GND vs BATT-][https://github.com/profezzorn/ProffieOS/wiki/GND-vs-BATT]]
+* [GND vs BATT-](https://github.com/profezzorn/ProffieOS/wiki/GND-vs-BATT)
 * [[Resistors]]
 * [[SD Cards]]
 * [[Speakers]]
