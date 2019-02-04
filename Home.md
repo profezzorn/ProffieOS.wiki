@@ -21,7 +21,7 @@ Configuration/Programming troubleshooting:
 * [[Is it uploading?]]
 * [[It doesn't compile and I don't know why]]
 * [[USB connection issues]]
-* [[zadig]]
+* [[Zadig]]
 * [[Serial Monitor]]
 * [[Where's my Port?]]
 
