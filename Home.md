@@ -24,6 +24,7 @@ Configuration/Programming troubleshooting:
 * [[Zadig]]
 * [[Serial Monitor]]
 * [[Where's my Port?]]
+* [[What is it saying?]]
 
 Proffieboard Wiring and hardware pages:
 * [GND vs BATT-](https://github.com/profezzorn/ProffieOS/wiki/GND-vs-BATT)
