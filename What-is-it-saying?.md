@@ -1,6 +1,6 @@
 ProffieOS has several spoken error messages. While spoken error messages are meant to be user friendly, it can sometimes be difficult to hear what it's actually saying. Luckily, there is a fairly short list of actual error messages:
 
-## Font Directory not found
+### Font Directory not found
 This happens when the font specified in your your current preset cannot be found on the SD card. A common reason for this is having copied the "ProffieOS_SD_Card" directory to the SD card. What you're supposed to do is to just copy the contents of that directory.
 
 **Font Directory too long**
