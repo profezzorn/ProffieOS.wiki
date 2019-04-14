@@ -1,0 +1,20 @@
+ProffieOS has several spoken error messages. While spoken error messages are meant to be user friendly, it can sometimes be difficult to hear what it's actually saying. Luckily, there is a fairly short list of actual error messages:
+
+**Font Directory not found**
+This happens when the font specified in your your current preset cannot be found on the SD card. A common reason for this is having copied the "ProffieOS_SD_Card" directory to the SD card. What you're supposed to do is to just copy the contents of that directory.
+
+**Font Directory too long**
+If your fount directory is longer than 8 characters, you may get this error message. Try making the font directory name shorter. (Both in the configuration, and on the SD card.)
+
+**SD Card not found**
+This means that the board cannot detect the SD card. Either the SD card is not present, it's not formatted as FAT32, or something electrical is wrong.
+
+**Error in font directory**
+This means that one or more sound effect files are missing or incorrectly numbered. For instance, if you have hum1.wav, hum2.wav and hum4.wav (but no hum3.wav) you will get this error message.
+
+**Error in blade array**
+This happens if the blade array is not configured correctly.
+The reasons may be complicated, so ask for help if you can't figure it out.
+
+**Low battery**
+Charge it!
