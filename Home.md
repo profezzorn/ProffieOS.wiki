@@ -15,6 +15,7 @@ Configuration/Programming instructions:
 * [[LED Channel Selection]] - more about inhilt LEDs
 * [[Preset Configuration]]
 * [[How to use it]]
+* [[WebUSB]]
 * [[Button Actions:  modifying case statements in lightsaber.ino]]
 
 Configuration/Programming troubleshooting:
