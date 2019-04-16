@@ -12,3 +12,5 @@ For Proffieboards, we use Zadig to install a driver that lets us talk to the STM
  9. Click ```Replace Driver```
 
 Note that on Windows 7, you will probably also need to update the ACM serial device driver, but that is done with a separate program.
+
+Zadig doesn't have an undo, or revert button, but if you run Zadig on the wrong device, here is how you revert it: https://github.com/pbatard/libwdi/wiki/FAQ#Help_Zadig_replaced_the_driver_for_the_wrong_device_How_do_I_restore_it
