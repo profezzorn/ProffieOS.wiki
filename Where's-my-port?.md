@@ -20,14 +20,4 @@ If it still doesn't work, it's possible that some other software has messed thin
 * It should say "C:\WINDOWS\system32\DRIVERS\usbser.sys"
 
 It's possible that usbser.sys lives in a different location, and that's probably fine.
-However, if you see "winusb.sys" or some completely different driver, you probably need to use zadig to fix it.
-Here is how:
-
-* Run [[Zadig]]
-* Select Options->List All Devices
-* Select "Serial (Interface 0)"
-* Check that the USB ID is 1209 6668 00
-* On the right side of the orange arrow, select "USB Serial (CDC)"
-* Click "Replace Driver"
-
-Port should show up now.
+However, if you see "winusb.sys" or some completely different driver, you probably ran zadig on the wrong device at some point. Here is how you undo it: https://github.com/pbatard/libwdi/wiki/FAQ#Help_Zadig_replaced_the_driver_for_the_wrong_device_How_do_I_restore_it
