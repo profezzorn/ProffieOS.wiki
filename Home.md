@@ -26,6 +26,7 @@ Configuration/Programming troubleshooting:
 * [[Serial Monitor]]
 * [[Where's my Port?]]
 * [[What is it saying?]]
+* [[smoothsw.ini]]
 
 Proffieboard Wiring and hardware pages:
 * [GND vs BATT-](https://github.com/profezzorn/ProffieOS/wiki/GND-vs-BATT)
