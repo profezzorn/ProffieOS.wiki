@@ -1,4 +1,4 @@
-'''
+``
 # SmoothSwing algorithm version, should be 1 or 2.
 Version=1
 # Swing sensetivity, degrees of rotations per second required to reach full volume.
@@ -18,4 +18,4 @@ MaxSwingVolume=3.0
 # If not zero, SWINGNNN.WAV will be played when we reach this swing speed.
 # Unit is degrees per second, 450 is a reasonable value. 
 AccentSwingSpeedThreshold=0.0
-'''
+``
