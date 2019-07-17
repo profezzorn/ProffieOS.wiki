@@ -1,6 +1,6 @@
 ``
-# SmoothSwing algorithm version, should be 1 or 2.
-Version=1
+> # SmoothSwing algorithm version, should be 1 or 2.
+> Version=1
 # Swing sensetivity, degrees of rotations per second required to reach full volume.
 SwingSensitivity=450
 # How many percent the hum sound will decrease as swing increases.
