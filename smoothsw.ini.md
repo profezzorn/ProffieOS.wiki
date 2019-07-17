@@ -1,8 +1,9 @@
-To enable smoothswing, you will need a "smoothsw.ini" in the font directory.
-This is all the variables it can contain, and their default values:
+When one or more set of swingl/swingh files are present, TeensySaber will activate the
+SmoothSwing V1 or V2 algorithms. To decide which one to use, it will read a file called
+"smoothsw.ini", which can contain the following variables: (listed with their default values)
 
     # SmoothSwing algorithm version, you probably want to set this to 2.
-    Version=0
+    Version=1
     # Swing sensetivity, degrees of rotations per second required to reach full volume.
     SwingSensitivity=450
     # How many percent the hum sound will decrease as swing increases.
