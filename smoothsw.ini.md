@@ -1,4 +1,7 @@
-    # SmoothSwing algorithm version, should be 1 or 2.
+To enable smoothswing, you will need a "smoothsw.ini" in the font directory.
+This is all the variables it can contain, and their default values:
+
+    # SmoothSwing algorithm version, you probably want to set this to 2.
     Version=0
     # Swing sensetivity, degrees of rotations per second required to reach full volume.
     SwingSensitivity=450
