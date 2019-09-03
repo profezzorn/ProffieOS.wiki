@@ -57,3 +57,5 @@ Note that that there can be multiple preset arrays, and the name of the preset a
     };
 
 In this example, the blade ID is used to select between the red and blue presets.  Also note that spaces and newlines are basically ignored, so we are free to write the configuration on one line or many lines as we please.
+
+Style definitions can be very complicated, but will have their own page to describe how they work soon.
