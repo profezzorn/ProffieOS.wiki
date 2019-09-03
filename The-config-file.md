@@ -39,3 +39,19 @@ First, let's take a look at a typical config file:
     Button PowerButton(BUTTON_POWER, powerButtonPin, "pow");
     Button AuxButton(BUTTON_AUX, auxPin, "aux");
     #endif
+
+
+As you can see, this file has three sections: TOP, PRESETS and BUTTONS.
+Each section looks something like this:
+
+    #ifdef CONFIG_NAME
+    Some stuff goes here
+    #endif
+
+Where "NAME" is the name of the section.
+While this file has three sections, some have four, and more may be possible in the future.
+Each section is explained in it's own wiki page, to find out more, follow the links below:
+* [[The CONFIG_TOP section]]
+* [[The CONFIG_PRESETS section]]
+* [[The CONFIG_BUTTONS section]]
+* [[The CONFIG_PROP section]]
