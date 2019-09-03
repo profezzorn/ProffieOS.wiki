@@ -69,20 +69,33 @@ If your board is installed in a different orientation than normal, you may need 
     #define ORIENTATION ORIENTATION_BOTTOM_TOWARDS_BLADE
 
 Note that SERIAL/SDA towards blade was meant for TeensySabers, so I really should make up new names for them.
-// Dual power buttons 
 
-
-means that clicking AUX will also turn the saber on.
-// If not defined, AUX will go to next preset when off.
+This one means that clicking the AUX will also turn the saber on.
+If not defined, AUX will go to next preset when off.
 
     #define DUAL_POWER_BUTTONS
 
-// Must be 20 characters or less.
+This enables the serial port, which can be used to talk to a BLE chip.
+
+    #define ENABLE_SERIAL
+
+If you have a redbear BLE nano bluetooth chip, you'll need the following three defines to configure it:
 
     #define BLE_PASSWORD "password"
-    #define ENABLE_SERIAL
+    #define BLE_NAME "saber"
+    #define BLE_SHORTNAME "saber"
+
+The BLE_PASSWORD must be 20 characters or less. BLE_SHORTNAME must be 8 characters or less.
+
+This is only for TeensySaber V1 and enables the serialflash chip on the PJRC prop board
+
     #define ENABLE_SERIALFLASH
+
+This enables the Fastled blade driver, which can be used to drive dotstar blades.
+This is experimental and may not work properly.
+
     #define ENABLE_FASTLED
+
+By default, some commands which are only useful for developers are normally not compiled into the final binary, add this define to enable them.
+
     #define ENABLE_DEVELOPER_COMMANDS
-    #define BLE_NAME
-    #define BLE_SHORTNAME
