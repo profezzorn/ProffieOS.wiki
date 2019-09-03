@@ -50,19 +50,21 @@ It's on my TODO list to make these not required:
 
 There are also some OPTIONAL defines that can be added to this section:
 
-#define ENABLE_SSD1306
-#define SHARED_POWER_PINS
-#define ORIENTATION
-#define 
+    #define ENABLE_SSD1306
+    #define SHARED_POWER_PINS
+    #define ORIENTATION
+
 // Dual power buttons means that clicking AUX will also turn the saber on.
 // If not defined, AUX will go to next preset when off.
-#define DUAL_POWER_BUTTONS
+
+    #define DUAL_POWER_BUTTONS
 
 // Must be 20 characters or less.
-#define BLE_PASSWORD "password"
-#define ENABLE_SERIAL
-#define ENABLE_SERIALFLASH
-#define ENABLE_FASTLED
-#define ENABLE_DEVELOPER_COMMANDS
-#define BLE_NAME
-#define BLE_SHORTNAME
+
+    #define BLE_PASSWORD "password"
+    #define ENABLE_SERIAL
+    #define ENABLE_SERIALFLASH
+    #define ENABLE_FASTLED
+    #define ENABLE_DEVELOPER_COMMANDS
+    #define BLE_NAME
+    #define BLE_SHORTNAME
