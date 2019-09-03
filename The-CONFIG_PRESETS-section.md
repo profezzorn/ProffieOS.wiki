@@ -1,0 +1,1 @@
+The main purpose of the CONFIG_PRESETS section, is to define the blades[] array.
