@@ -10,7 +10,7 @@ A BladeConfig looks something like this:
 
     {
       0,  // blade id resistance
-      blade definitions,   // there are as many blade definitions as specified by NUM_BLADES
+      blade definitions,   // NUM_BLADES specifies how many blade definitions there are
       CONFIGARRAY(presets),
     }
 
