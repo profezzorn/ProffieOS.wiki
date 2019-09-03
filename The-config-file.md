@@ -2,22 +2,22 @@ While EVERYTHING in ProffieOS is possible to change, most of the time, only the 
 
 First, let's take a look at a typical config file:
 
-  #ifdef CONFIG_TOP
-  #include "proffieboard_v1_config.h"
-  #define NUM_BLADES 1
-  #define NUM_BUTTONS 2
-#define VOLUME 1000
-const unsigned int maxLedsPerStrip = 144;
-#define CLASH_THRESHOLD_G 1.0
-#define ENABLE_AUDIO
-#define ENABLE_MOTION
-#define ENABLE_WS2811
-#define ENABLE_SD
-#endif
+    #ifdef CONFIG_TOP
+    #include "proffieboard_v1_config.h"
+    #define NUM_BLADES 1
+    #define NUM_BUTTONS 2
+    #define VOLUME 1000
+    const unsigned int maxLedsPerStrip = 144;
+    #define CLASH_THRESHOLD_G 1.0
+    #define ENABLE_AUDIO
+    #define ENABLE_MOTION
+    #define ENABLE_WS2811
+    #define ENABLE_SD
+    #endif
 
-#ifdef CONFIG_PRESETS
-Preset presets[] = {
-   { "TeensySF", "tracks/venus.wav",
+    #ifdef CONFIG_PRESETS
+    Preset presets[] = {
+       { "TeensySF", "tracks/venus.wav",
     StyleNormalPtr<CYAN, WHITE, 300, 800>(), "cyan"},
    { "SmthJedi", "tracks/mars.wav",
     StylePtr<InOutSparkTip<EASYBLADE(BLUE, WHITE), 300, 800> >(), "blue"},
