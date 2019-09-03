@@ -2,6 +2,7 @@ The CONFIG_TOP section is primarily used to set up defines which enable and disa
 However, it is also used to include a board specific config file. Let's start with the required parts:
 
 First, we must include a board config file, basically, we have to pick one of these lines:
+
     #include "v1_config.h"   // TeensySaber V1
     #include "v2_config.h"   // TeensySaber V2
     #include "v3_config.h"   // TeensySaber V3
