@@ -10,13 +10,44 @@ First, we must include a board config file, basically, we have to pick one of th
     #include "proffieboard_v2_config.h"  // Proffieboard V2
 
 
-#define NUM_BLADES 1
-#define NUM_BUTTONS 2
-#define VOLUME 1000
-const unsigned int maxLedsPerStrip = 144;
-#define CLASH_THRESHOLD_G 1.0
-#define ENABLE_AUDIO
-#define ENABLE_MOTION
-#define ENABLE_WS2811
-#define ENABLE_SD
-#endif
+Next we must defines how many blades there are.
+Note that accent leds, crystal chambers and light-up buttons also counts as blades.
+
+    #define NUM_BLADES 1
+
+And we must also specify how many buttons we have.
+Note that this is just used to change how some of the buttons behave, and nothing
+will actually break if you specify a number different from your actual number of buttons.
+
+    #define NUM_BUTTONS 2
+
+Then we specify the volumes. Generally values between 0 and 3000 are useful, but it may
+depend on what kind of board you have.
+
+    #define VOLUME 1000
+
+I don't remember why, but this next number is a constant instead of a define.
+It specifies how many pixels we can have in a single strip. Note that if you use RGBW pixels,
+this number needs to be 25% bigger than your actual number of pixels. There is no need to make
+this smaller if your strips are not 144 pixels long, but you do need to make it bigger if they
+are more than 144 pixels long.
+
+    const unsigned int maxLedsPerStrip = 144;
+
+Next, we have the clash threshold. When two consecutive accelerometer readings differ by this
+much, a clash is triggered. The unit is in Gs. (About 9.81 newtons.) Larger values will make
+clashes harder to trigger, smaller values will make clashes easier to trigger.
+
+    #define CLASH_THRESHOLD_G 1.0
+
+Finally, we have a set of defines that enable standard features.
+It's on my TODO list to make these not required:
+
+    #define ENABLE_AUDIO
+    #define ENABLE_MOTION
+    #define ENABLE_WS2811
+    #define ENABLE_SD
+
+There are also some OPTIONAL defines that can be added to this section:
+
+
