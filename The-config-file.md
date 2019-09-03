@@ -2,10 +2,10 @@ While EVERYTHING in ProffieOS is possible to change, most of the time, only the 
 
 First, let's take a look at a typical config file:
 
-#ifdef CONFIG_TOP
-#include "proffieboard_v1_config.h"
-#define NUM_BLADES 1
-#define NUM_BUTTONS 2
+  #ifdef CONFIG_TOP
+  #include "proffieboard_v1_config.h"
+  #define NUM_BLADES 1
+  #define NUM_BUTTONS 2
 #define VOLUME 1000
 const unsigned int maxLedsPerStrip = 144;
 #define CLASH_THRESHOLD_G 1.0
