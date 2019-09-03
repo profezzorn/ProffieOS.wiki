@@ -20,11 +20,11 @@ Each blade definition should use one of the following: (click for more info)
 
 * [[WS281XBladePtr]]
 * [[WS2811BladePtr]]
-* [[FASTLEDBladePtr]]
 * [[StringBladePtr]]
 * [[SimpleBladePtr]]
 * [[SubBlade]]
-
+* [[SubBladeReverse]]
+* [[FASTLEDBladePtr]]
 
 The Preset array is made up for Presets, each Preset looks something like this:
 
