@@ -50,11 +50,29 @@ It's on my TODO list to make these not required:
 
 There are also some OPTIONAL defines that can be added to this section:
 
-    #define ENABLE_SSD1306
-    #define SHARED_POWER_PINS
-    #define ORIENTATION
+This define enables the OLED display code.
 
-// Dual power buttons means that clicking AUX will also turn the saber on.
+    #define ENABLE_SSD1306
+
+This code makes it possible to use the same power pins for multiple blades. Note that this is currently EXPERIMENTAL code and may not work properly.
+
+    #define SHARED_POWER_PINS
+
+If your board is installed in a different orientation than normal, you may need to add one of the following lines to make ProffieOS behave properly:
+
+    #define ORIENTATION ORIENTATION_NORMAL
+    #define ORIENTATION ORIENTATION_FETS_TOWARDS_BLADE
+    #define ORIENTATION ORIENTATION_USB_TOWARDS_BLADE
+    #define ORIENTATION ORIENTATION_SDA_TOWARDS_BLADE
+    #define ORIENTATION ORIENTATION_SERIAL_TOWARDS_BLADE
+    #define ORIENTATION ORIENTATION_TOP_TOWARDS_BLADE
+    #define ORIENTATION ORIENTATION_BOTTOM_TOWARDS_BLADE
+
+Note that SERIAL/SDA towards blade was meant for TeensySabers, so I really should make up new names for them.
+// Dual power buttons 
+
+
+means that clicking AUX will also turn the saber on.
 // If not defined, AUX will go to next preset when off.
 
     #define DUAL_POWER_BUTTONS
