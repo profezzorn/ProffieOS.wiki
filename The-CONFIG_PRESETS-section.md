@@ -18,13 +18,13 @@ If there are multiple BladeConfigs, ProffieOS will measure the resistance betwee
 
 Each blade definition should use one of the following: (click for more info)
 
-* [[WS281XBladePtr]]
-* [[WS2811BladePtr]]
-* [[StringBladePtr]]
-* [[SimpleBladePtr]]
-* [[SubBlade]]
-* [[SubBladeReverse]]
-* [[FASTLEDBladePtr]]
+* [[WS281XBladePtr]] - new style pixel blade definition
+* [[WS2811BladePtr]] - old style pixel blade definition
+* [[SimpleBladePtr]] - blade for single LEDs and LED stars
+* [[StringBladePtr]] - blade for old-fashioned 6-segment blades (or more with external FETs)
+* [[SubBlade]] - A blade from a sub-section of a pixel string
+* [[SubBladeReverse]] - Like subblade, but reverses indexing for zig-zag blades
+* [[FASTLEDBladePtr]] - EXPERIMENTAL, used for dotstar blades
 
 The Preset array is made up for Presets, each Preset looks something like this:
 
