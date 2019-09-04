@@ -48,7 +48,7 @@ It's on my TODO list to make these not required:
     #define ENABLE_WS2811
     #define ENABLE_SD
 
-There are also some OPTIONAL defines that can be added to this section:
+# OPTIONAL defines
 
 This define enables the OLED display code.
 
@@ -99,3 +99,7 @@ This is experimental and may not work properly.
 By default, some commands which are only useful for developers are normally not compiled into the final binary, add this define to enable them.
 
     #define ENABLE_DEVELOPER_COMMANDS
+
+To use blade ID in a 3-pin connector, the GND leg of the resistor has to be hooked up to the part that is controlled by FETs. That means that those FETs has to be powered on in order for blade ID to work. This define lets you do that by specifying which FETs needs to be powered while the blade is identified.
+
+    #define ENABLE_POWER_FOR_ID PowerPINS<bladePowerPin1,bladePowerPin2,bladePowerPin3>
