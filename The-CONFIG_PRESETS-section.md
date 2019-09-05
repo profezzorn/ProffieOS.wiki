@@ -74,5 +74,5 @@ Where "StyleTemplate" is the name of the template. Note that the < and > work li
 
     Rgb<R, G, B>
 
-The Rgb template takes three numbers between 0 and 255 and returns the corresponding rgb color. Since none of the three arguments can be other templates, Rgb templates will never grow complicated. Other templates however, can become long and unwieldy because of the nesting of templates. For this reason it's probably best to use the [style editor][https://fredrik.hubbe.net/lightsaber/style_editor.html] to create definitions.
+The Rgb template takes three numbers between 0 and 255 and returns the corresponding rgb color. Since none of the three arguments can be other templates, Rgb templates will never grow complicated. Other templates however, can become long and unwieldy because of the nesting of templates. For this reason it's probably best to use the [style editor](https://fredrik.hubbe.net/lightsaber/style_editor.html) to create definitions.
 
