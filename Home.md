@@ -10,6 +10,7 @@ Main links:
 
 Configuration/Programming instructions:
 * [[Proffieboard Setup]]
+* [[The config file]]
 * [[Blade Configuration]]
 * [[LED Configuration]] - for inhilt LEDs
 * [[LED Channel Selection]] - more about inhilt LEDs
