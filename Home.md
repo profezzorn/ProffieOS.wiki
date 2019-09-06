@@ -5,6 +5,7 @@ Feel free to update and add pages with any useful information you find.
 Main links:
 * ProffieOS: https://fredrik.hubbe.net/lightsaber/proffieos.html
 * Proffieboard: https://fredrik.hubbe.net/lightsaber/v4/
+* Proffieboard V2: https://fredrik.hubbe.net/lightsaber/v5/
 * TeensySaber: http://fredrik.hubbe.net/lightsaber/v3/
 * Support forum: http://therebelarmory.com/board/97/profezzorns-lab
 
