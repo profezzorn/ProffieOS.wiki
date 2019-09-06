@@ -6,6 +6,6 @@ Note the use of () instead of <>, as SuBlade is a regular function, not a templa
 
 Let's say we have a string that has one accent led, one 8-pixel battery indicator and then a 100-led blade. The blades[] array could then look something like this:
 
-    SubBlade(9, 108, WS281XBlade<109, Color8::GRB, bladePin>()),
+    SubBlade(9, 108, WS281XBlade<109, bladePin, Color8::GRB>()),
     SubBlade(0, 0, NULL),
     SubBlade(1, 8, NULL),
