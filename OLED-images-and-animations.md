@@ -8,9 +8,13 @@ During font changes, ProffieOS will look in the font directory for "font.bmp", "
 
 Images can also be animated, and there are two ways to animate an image for the OLED display. Looped, or non-looped. To make a looped animation, simply make the image taller. For instance, if you make your image 128x64, that will be a 2-frame looped animation. 128x96 is a 3-frame looped animation, etc.
 
-To make non-looped animations, save each animation frame as it's own image, then simply concatenate the files together. In linux, this can be done with the "cat" command, like so:
+To make non-looped animations, save each animation frame as it's own image, then simply concatenate the files together. On Linux or OSX, this can be done with the "cat" command, like so:
 
     cat font???.pbm >font.pbm
+
+On windows, this can be done with the "copy" command, like so:
+
+     copy /b ?.bmp font.pbm
 
 Note that the imagemagic "convert" program can do this for you. You can directly convert an mp4 file into a pbm animation by using:
 
