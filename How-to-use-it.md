@@ -8,3 +8,12 @@
 * Force - long-click AUX button
 * Start soundtrack - Long-click the power button.
 * Blaster block - short-click AUX button
+* Enter/Exit Color Change mode - Hold Aux and click power while on.  (ProffieOS 3.x and above)
+
+If you have a zero-button saber:
+* Twist - turns the saber on and off.
+* Point up and shake - next preset.
+
+If you have a one-button saber:
+* Hold power and twist while on - Enters color change mode. (ProffieOS 3.x and above)
+
