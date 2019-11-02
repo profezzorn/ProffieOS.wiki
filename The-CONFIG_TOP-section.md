@@ -100,7 +100,7 @@ To use blade ID in a 3-pin connector, the GND leg of the resistor has to be hook
 
     #define ENABLE_POWER_FOR_ID PowerPINS<bladePowerPin1,bladePowerPin2,bladePowerPin3>
 
-The following defines are available in ProffieOS 3.x and higher:
+# ProffieOS 3.x defines
 
 By default, some commands which are only useful for developers are normally not compiled into the final binary to save memory, if you want them, add this define to enable them.
 
