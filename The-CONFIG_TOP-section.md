@@ -96,10 +96,44 @@ This is experimental and may not work properly.
 
     #define ENABLE_FASTLED
 
-By default, some commands which are only useful for developers are normally not compiled into the final binary, add this define to enable them.
-
-    #define ENABLE_DEVELOPER_COMMANDS
-
 To use blade ID in a 3-pin connector, the GND leg of the resistor has to be hooked up to the part that is controlled by FETs. That means that those FETs has to be powered on in order for blade ID to work. This define lets you do that by specifying which FETs needs to be powered while the blade is identified.
 
     #define ENABLE_POWER_FOR_ID PowerPINS<bladePowerPin1,bladePowerPin2,bladePowerPin3>
+
+The following defines are available in ProffieOS 3.x and higher:
+
+By default, some commands which are only useful for developers are normally not compiled into the final binary to save memory, if you want them, add this define to enable them.
+
+    #define ENABLE_DEVELOPER_COMMANDS
+
+To save even more memory, you can disable some diagnostic commands like "monitor", "top" and "sdtest" using this define:
+
+    #define DISABLE_DIAGNOSTIC_COMMANDS
+
+Proffieboards have some challenges when it comes to BladeID, but it's possible to work around them by adding a bridge to another pin, or by adding a pullup resistor. However, when you do so, you have to use the BLADE_ID_CLASS to specify how the OS should calculate the Blade ID. Chose one of:
+
+    #define BLADE_ID_CLASS BridgedPullupBladeID<bladeIdentifyPin, BRIDGED_PIN>
+    #define BLADE_ID_CLASS ExternalPullupBladeID<bladeIdentifyPin, PULLUP_RESISTANCE>
+
+On-the-fly color changing is new in 3.x. If you want it to save the color change state, add this define to your config file:
+
+    #define SAVE_COLOR_CHANGE
+
+ProffieOS has pretty good standby idle time, but if you have accent leds that glow even when the saber is off, that will make your saber run out of batteries pretty fast. This define lets you specify a timeout for such accent leds (in milliseconds), this example would set it to 10 minutes:
+
+     #define IDLE_OFF_TIME 60 * 10 * 1000
+
+If you think color change is annoying, or you just need to save some memory, you can disable the color change feature with this define:
+
+    #define DISABLE_COLOR_CHANGE
+
+This define lets you use a pin to detect when a blade is present or not. The pin will work kind of like a latching button which is pressed when there is a blade in the saber. When there is no blade in the saber, NO_BLADE (one billion) will be added to the blade ID.
+
+    #define BLADE_DETECT_PIN PIN
+
+With this define, ProffieOS will change which preset your're on and what volume setting you're currently using.
+
+    #define SAVE_STATE
+
+
+
