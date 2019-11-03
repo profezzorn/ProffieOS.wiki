@@ -11,4 +11,6 @@ If everything works, you should see some messages from ProffieOS, such as "Welco
 The first time you use the Serial Monitor, you will need to select the correct line endings in the bottom right corner. The correct line ending is "newline".
 
 You should now be able to type "help" to see a list of available commands.
+There is also a wiki page that lists some of available [[serial monitor commands]].
+
 
