@@ -93,17 +93,6 @@ Show how much dynamic memory is allocated.
 
 Show the ProffieOS version.
 
-## monitor swings
-## monitor gyro
-## monitor samples
-## monitor touch
-## monitor battery
-## monitor pwm
-## monitor clash
-## monitor temp
-## monitor strokes
-## monitor serial
-## monitor fusion
-## monitor var
+## monitor <topic>
 
-Toggle extra debug printouts.
+Toggle extra debug printouts. Topic is one of: swings, gyro, samples, touch, battery, pwm, clash, temp, strokes, serial, fusion, var
