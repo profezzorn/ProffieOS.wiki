@@ -131,9 +131,18 @@ This define lets you use a pin to detect when a blade is present or not. The pin
 
     #define BLADE_DETECT_PIN PIN
 
-With this define, ProffieOS will change which preset your're on and what volume setting you're currently using.
+Save state is the same as SAVE_COLOR_CHANGE, SAVE_VOLUME and SAVE_PRESET
 
     #define SAVE_STATE
+
+Start at the last preset when you turn the saber on:
+
+    #define SAVE_PRESET
+
+Start with the volume used last
+
+    #define SAVE_VOLUME
+
 
 
 
