@@ -10,3 +10,17 @@ Well, the idea is that if you have multiple blades, you can place a resistor bet
 Note that the Blade ID resistor is different from the in-line resistor normally used for WS2811 blades. The resistors are also different sizes. The in-line resistor should be 150-470 ohms, but the blade ID resistor should be somewhere in the 2k to 100k range. Any lower may interfere with the WS2811 data.
 
 The V1 electronics is still one of the best pictures for showing how this can work: [[https://fredrik.hubbe.net/lightsaber/electronics.html]]
+
+Unfortunately, it turns out that Proffieboards are unable to do Blade ID in the same way as TeensySabers do, because there is no way to enable a pullup/pulldown resistor while doing an analog read from the pin. Several workarounds exists for this in ProffieOS 3.x. The default charges up the internal sampling capacitor, then connects the sampling capacitor to the blade ID pin for a *very* short time, and then does the analog-to-digital conversion. This should give consistent values for the same blade, but unfortunately, the values will not reflect the value of the blade ID resistor, so the blades array has to be configured with measured values, not with values based on the resistor in the blade.
+
+Alternatively, an external pull-up resistor can be used. This resistor should be in the 20k to 50k range and placed between the blade pin and 3.3v. Then you add this to the config file:
+
+     #define BLADE_ID_CLASS ExternalPullupBladeID<bladeIdentifyPin, 22000>
+
+(Replace 22000 with the value of your pullup resistor.) With this workaround, blade ID should return values that are close to the blade ID resistor values, which will make configuration easier.
+
+Another option is to bridge the blade pin with another pin and use that pull-up resistor. On a Proffieboard V2.2, the ID pin is right next to the TX pin. If you bridge those two together, and put this is your config file:
+
+    #define BLADE_ID_CLASS BridgedPullupBladeID<bladeIdentifyPin, 9>
+
+(9 is the pin number for the TX pin) Then blade ID should also return the values of the resistors. However, this means that you can't use the TX pin for anything else of course.
