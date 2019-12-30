@@ -1,4 +1,4 @@
-When one or more set of swingl/swingh files are present, TeensySaber will activate the
+When one or more set of swingl/swingh files are present, ProffieOS will activate the
 SmoothSwing V1 or V2 algorithms. To decide which one to use, it will read a file called
 "smoothsw.ini", which can contain the following variables: (listed with their default values)
 
