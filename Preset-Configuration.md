@@ -34,7 +34,7 @@ Music Track invoke is configured to be runned via button combination or with Com
 ## Color Style
 Color style field defines the look and behaviour of the blade itself. If more then one blades ( sub-blades) are used more then one styles have to be defined in the current preset.
 Color styles allows many combinations  with the help of template based prototypes (Colors, animations, statements)
-Color Style can be generated with the help of the **Style Editor**.
+Color Style can be generated with the help of the [Style Editor](https://fredrik.hubbe.net/lightsaber/style_editor.html).
 
 ## Preset Name
 The last element in a preset is the Preset Name. It is in the form of a character string.
