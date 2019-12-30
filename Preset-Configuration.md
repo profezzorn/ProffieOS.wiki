@@ -2,6 +2,7 @@ In Proffie OS the term Preset means the combination of:
 * Sound Font
 * Music Track
 * Color Style
+* A name for the preset
 
 Presets are defined in object array of type _Preset_. A single Preset looks something like this:
 
