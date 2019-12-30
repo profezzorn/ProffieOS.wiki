@@ -31,8 +31,21 @@ Music Track invoke is configured to be runned via button combination or with Com
 
 ## Style definition
 The style definition specifies the look and behavior of the blade itself. If more then one blade is used (NUM_BLADES is greater than 1) then more then one styles have to be defined in the current preset.
-Color styles allows many combinations  with the help of template based prototypes (Colors, animations, statements)
-Color Style can be generated with the help of the [Style Editor](https://fredrik.hubbe.net/lightsaber/style_editor.html).
+
+I won't go into all the possible ways to write a style definition here, but I will explain how the syntax works in general. First of all, the style definition needs to be a pointer to a style factory. The easiest way to create a pointer to a style factory is to use StylePtr. StylePtr is a templated function that takes a template, creates an instance of it and returns a pointer to that instance. If none of that makes sense to you don't worry, all you need to do is that StylePtr looks like this:
+
+    StylePtr<COLOR>()
+
+And COLOR is the interesting part which defines how the blade will behave. There are a lot of possibilities for the COLOR should work. However, in general, the COLOR is either the name of a color, or a style template. Style templates look like this:
+
+    StyleTemplate<Argument1, Argument2, Argument3>
+
+Where "StyleTemplate" is the name of the template. Note that the < and > work like parenthesis, and are not to be interpreted as "less/greater than". The arguments can be either numbers, colors or other templates. Each template will have a list of arguments it expects.  Perhaps the simplest one is the Rgb template:
+
+    Rgb<R, G, B>
+
+The Rgb template takes three numbers between 0 and 255 and returns the corresponding rgb color. Since none of the three arguments can be other templates, Rgb templates will never grow complicated. Other templates however, can become long and unwieldy because of the nesting of templates. For this reason it's probably best to use the [style editor](https://fredrik.hubbe.net/lightsaber/style_editor.html) to create definitions.
+
 
 ## Preset Description
 The last element in a preset is the Preset Name. It is in the form of a character string.
