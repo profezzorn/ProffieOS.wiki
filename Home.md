@@ -18,7 +18,7 @@ Configuration/Programming instructions:
 * [[Preset Configuration]]
 * [[How to use it]]
 * [[WebUSB]]
-* [[Button Actions:  modifying case statements in lightsaber.ino]]
+* [[Button Actions: making your own prop file]]
 
 Configuration/Programming troubleshooting:
 * [[Is it uploading?]]
