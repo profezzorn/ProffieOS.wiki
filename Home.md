@@ -36,3 +36,5 @@ Proffieboard Wiring and hardware pages:
 * [[Resistors]]
 * [[SD Cards]]
 * [[Speakers]]
+
+[Full list of wiki pages](https://github.com/profezzorn/ProffieOS/wiki/_pages)
