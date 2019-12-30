@@ -7,6 +7,7 @@ To configure your program to run on specific hardware make sure to have its incl
 * `#include "v2_config.h"`
 * `#include "v3_config.h"`
 * `#include "proffieboard_v1_config.h"`
+* `#include "proffieboard_v2_config.h"`
 ***
 ## Teensy Saber V1
 ![Teensy + Prop Shield (v1)](https://fredrik.hubbe.net/lightsaber/ratsnest.jpg)
@@ -14,7 +15,9 @@ To configure your program to run on specific hardware make sure to have its incl
 ![TeensySaberV2](https://fredrik.hubbe.net/lightsaber/v2/TeensySaberV2.2.jpg)
 ## Teensy Saber V3
 ![TeensySaberV3](https://fredrik.hubbe.net/lightsaber/v3/TeensySaberV3Front.jpg)
-## ProffieBoard
+## ProffieBoard V1.5
 ![ProffieBoard](https://fredrik.hubbe.net/lightsaber/v4/_DSC1630_CROPPED.JPG)
+## ProffieBoard V2.2
+![ProffieBoard](https://fredrik.hubbe.net/lightsaber/v5/pbv22.jpg)
 
 
