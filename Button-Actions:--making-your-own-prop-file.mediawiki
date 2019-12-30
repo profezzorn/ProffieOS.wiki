@@ -46,6 +46,6 @@ Now a long press of the power button (any press longer than 500 ms) will shut of
         SaberBase::DoForce();
         break;
 
-Now we've changed power off to a long press and moved force effects to long press aux.  Hopefully this example shows how easy it is to change the case statements in lightsaber.ino to customize your buttons to do exactly what you want them to do.  Take care to document your changes, as these button actions will be overwritten when you perform a code update from a new version, so you will have to re-implement these changes.
+Now we've changed power off to a long press and moved force effects to long press aux.  Hopefully this example shows how easy it is to change the case statements in the prop to customize your buttons to do exactly what you want them to do. 
 
 Happy sabering!
