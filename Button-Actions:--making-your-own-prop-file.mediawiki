@@ -33,7 +33,7 @@ Inside the prop file, you'll find case statements that specify how buttons are h
         return true;
 
 
-So we see that there are four separate case statements that have the same action: Off();  That Off() call turns off the saber, and can be triggered by the power button or aux button, depending on config (both momentary and latching.)  Most configs have two buttons: power and aux (both momentary), so we can ignore the three statements regarding latching switches.  
+So we see that there are four separate case statements that have the same action: Turn off color change mode and then call Off();  That Off() call turns off the saber, and can be triggered by the power button or aux button, depending on config (both momentary and latching.)  Most configs have two buttons: power and aux (both momentary), so we can ignore the three statements regarding latching switches.  
 
 To alter the button behavior, we simply change 
       case EVENTID(BUTTON_POWER, EVENT_CLICK_SHORT, MODE_ON):
