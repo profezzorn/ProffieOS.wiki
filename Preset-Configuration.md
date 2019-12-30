@@ -47,6 +47,9 @@ Where "StyleTemplate" is the name of the template. Note that the < and > work li
 
 The Rgb template takes three numbers between 0 and 255 and returns the corresponding rgb color. Since none of the three arguments can be other templates, Rgb templates will never grow complicated. Other templates however, can become long and unwieldy because of the nesting of templates. For this reason it's probably best to use the [style editor](https://fredrik.hubbe.net/lightsaber/style_editor.html) to create definitions.
 
+This wiki currently does not have a list of all possible style templates, but you you can find them in the [styles/ directory](https://github.com/profezzorn/ProffieOS/tree/master/styles). Each file should have an easy-to-read comment in the beginning that explains how to use that particular style template.
+
+Also, you can find lots of pre-made blade styles in the [Style sharing thread on TheRebelArmory.com](http://therebelarmory.com/thread/9273/teensysaber-blade-style-sharing-thread).
 
 ## Preset Description
 The last element in a preset is the Preset Name. It is in the form of a character string.
