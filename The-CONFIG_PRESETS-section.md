@@ -26,7 +26,7 @@ Each blade definition should use one of the following: (click for more info)
 * [[SubBladeReverse]] - Like subblade, but reverses indexing for zig-zag blades
 * [[FASTLEDBladePtr]] - EXPERIMENTAL, used for dotstar blades
 
-The Preset array is made up for Presets, each Preset looks something like this:
+The Preset array is made up of Presets, each Preset looks something like this:
 
     {
       "fontdir",
