@@ -22,34 +22,28 @@ This file name is made up of four main parts:
 ## Sound Effect Names
 The name part of the filename needs to be one that ProffieOS can recognize. Sounds can either be monophonic (Plecter) or polyphonic (Naigon Electronics) style. ProffieOS will automatically decide if a specific sound type is monophonic or polyphonic font based on the filename. Monophonic sounds will smoothly join with the hum when they are finished playing. Polyphonic sounds will automatically mix with the hum sound. Keep in mind that you cannot mix mono and polyphonic sounds for the same effect. For example, if you are using `clash`, you cannot use `clsh` as well. You can, however, mix for different effects. You could use `clash` alongside `blst` in the same font for example.
 
-The following assumes you have a two button saber (PWR and AUX). If you do not, see the main [how to use ProffieOS](How-to-use-it) page for a summary of actions that are available to you and how to trigger them.
+The following assumes you have a two button saber (PWR and AUX), and are using the default saber.h prop config. If you are not, the trigger actions may differ. See the main [How to use ProffieOS](How-to-use-it) page for more details.
 
 #### List of Names and Effects
-| Sound Name             | Polyphonic | Effect |
+| Monophonic | Polyphonic | Effect |
 |---|---|---|
-| `boot`                 | N | Played when ProffieOS boots up |
-| `swing`                | N | Played when you move the saber around |
-| `swng`                 | Y | Played when you move the saber around |
-| `swingl` and `swingh`  | Y | If present, the [SmoothSwing algorithm](#SmoothSwing-Configuration) will be used to generate swing sounds from these files instead |
-| `hum`                  | Y | Played when the saber is on and stationary (looped) |
-| `poweron`              | N | Played when you turn the saber on (Short press PWR button when off) |
-| `out`                  | Y | Played when you turn the saber on (Short press PWR button when off) |
-| `poweroff`             | N | Played when you turn the saber off (Short press PWR button when on) |
-| `pwroff`               | N | Played when you turn the saber off (Short press PWR button when on) |
-| `in`                   | Y | Played when you turn the saber off (Short press PWR button when on) |
-| `clash`                | N | Played when you hit something with the saber |
-| `clsh`                 | Y | Played when you hit something with the saber |
-| `force`                | Y | Force use sound (Long press PWR and release) |
-| `stab`                 | Y | Played when you make a stabbing motion (3.6 beta only) |
-| `blaster`              | N | Played when you short press the AUX button |
-| `blst`                 | Y | Played when you short press the AUX button |
-| `lockup`               | N | Activated by holding PWR, then triggering a clash (looped until PWR is released) |
-| `lock`                 | Y | Activated by holding PWR, then triggering a clash (looped until PWR is released) |
-| `bgnlock`              | Y | Played when lockup starts |
-| `endlock`              | Y | Played when lockup ends (if not present, clash is used) |
-| `drag`                 | Y | Activated by pointing the saber down, holding PWR, and triggering a clash (looped until PWR is released) |
-| `poweronf`             | N | Force power on (not yet implemented) |
-| `font`                 | Y | Played when you switch to this font/preset. |
+| N/A                  | `boot`    | Played when ProffieOS boots up |
+| `swing`              | `swng`    | Played when you move the saber around |
+| N/A                  | `swingl`  | If present with `swingh`, the [SmoothSwing algorithm](#SmoothSwing-Configuration) will be used to generate swing sounds from these files instead |
+| N/A                  | `swingh`  | If present with `swingl`, the [SmoothSwing algorithm](#SmoothSwing-Configuration) will be used to generate swing sounds from these files instead |
+| `hum`                | `hum`     | Played when the saber is on and stationary (looped) |
+| `poweron`            | `out`     | Played when you turn the saber on (Short press PWR button when off) |
+| `poweroff`, `pwroff` | `in`      | Played when you turn the saber off (Short press PWR button when on) |
+| `clash`              | `clsh`    | Played when you hit something with the saber |
+| N/A                  | `force`   | Force use sound (Long press PWR and release) |
+| N/A                  | `stab`    | Played when you make a stabbing motion (3.6 beta only) |
+| `blaster`            | `blst`    | Played when you short press the AUX button |
+| `lockup`             | `lock`    | Activated by holding PWR, then triggering a clash (looped until PWR is released) |
+| N/A                  | `bgnlock` | Played when lockup starts |
+| N/A                  | `endlock` | Played when lockup ends (if not present, clash is used) |
+| N/A                  | `drag`    | Activated by pointing the saber down, holding PWR, and triggering a clash (looped until PWR is released) |
+| `poweronf`           | N/A       | Force power on (not yet implemented) |
+| N/A                  | `font`    | Played when you switch to this font/preset. |
 
 #### Thermal Detonator Props
 * `bgnarm` - when the td is arming
