@@ -20,7 +20,9 @@ This file name is made up of four main parts:
 * The extension (Pink) - This specifies the type of file it is. It is recommended to use .wav files. 11khz, 22khz, and 44khz .wav files are supported, both mono and stereo. You may also use .raw and .usl, but they must be 44khz mono.
 
 ## Sound Effect Names
-The name part of the filename needs to be one that ProffieOS can recognize. Sounds can either be monophonic (Plecter) or polyphonic (Naigon Electronics) style. ProffieOS will automatically decide if a specific sound type is monophonic or polyphonic font based on the filename. Monophonic sounds will smoothly join with the hum when they are finished playing. Polyphonic sounds will automatically mix with the hum sound. The following assumes you have a two button saber (PWR and AUX). If you do not, see the main [how to use ProffieOS](How-to-use-it) page for a summary of actions that are available to you and how to trigger them.
+The name part of the filename needs to be one that ProffieOS can recognize. Sounds can either be monophonic (Plecter) or polyphonic (Naigon Electronics) style. ProffieOS will automatically decide if a specific sound type is monophonic or polyphonic font based on the filename. Monophonic sounds will smoothly join with the hum when they are finished playing. Polyphonic sounds will automatically mix with the hum sound. Keep in mind that you cannot mix mono and polyphonic sounds for the same effect. For example, if you are using `clash`, you cannot use `clsh` as well. You can, however, mix for different effects. You could use `clash` alongside `blst` in the same font for example.
+
+The following assumes you have a two button saber (PWR and AUX). If you do not, see the main [how to use ProffieOS](How-to-use-it) page for a summary of actions that are available to you and how to trigger them.
 
 #### List of Names and Effects
 | Sound Name             | Polyphonic | Effect |
