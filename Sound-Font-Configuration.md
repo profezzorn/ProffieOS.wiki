@@ -25,13 +25,13 @@ The name part of the filename needs to be one that ProffieOS can recognize. Soun
 The following assumes you have a two button saber (PWR and AUX), and are using the default saber.h prop config. If you are not, the trigger actions may differ. See the main [How to use ProffieOS](How-to-use-it) page for more details.
 
 #### List of Names and Effects
-| Monophonic | Polyphonic | Effect |
+| Monophonic Filename | Polyphonic Filename | Effect |
 |---|---|---|
 | N/A                  | `boot`    | Played when ProffieOS boots up |
 | `swing`              | `swng`    | Played when you move the saber around |
 | N/A                  | `swingl`  | If present with `swingh`, the [SmoothSwing algorithm](#SmoothSwing-Configuration) will be used to generate swing sounds from these files instead |
 | N/A                  | `swingh`  | If present with `swingl`, the [SmoothSwing algorithm](#SmoothSwing-Configuration) will be used to generate swing sounds from these files instead |
-| `hum`                | `hum`     | Played when the saber is on and stationary (looped) |
+| N/A                  | `hum`     | Played when the saber is on and stationary (looped) |
 | `poweron`            | `out`     | Played when you turn the saber on (Short press PWR button when off) |
 | `poweroff`, `pwroff` | `in`      | Played when you turn the saber off (Short press PWR button when on) |
 | `clash`              | `clsh`    | Played when you hit something with the saber |
