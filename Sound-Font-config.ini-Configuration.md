@@ -12,7 +12,7 @@ Each parameter should be on its own new line.
 | volHum                              | 0-16        | 15  | The volume of the hum sound. Can be 0-16, where 0 is muted. |
 | volEff                              | 0-16        | 16  | The volume of all effect sounds. Can be 0-16, where 0 is muted. |
 | ProffieOSSwingSpeedThreshold        | ??          | 250 | How fast (degrees per second) we have to swing before a swing effect is triggered. |
-| ProffieOSSwingVolumeSharpness       | 0.01-2.0    | 1.0 | How much to bend the response curve between swing speed and swing volume. The default of 1.0 means no bending will occur. |
+| ProffieOSSwingVolumeSharpness       | 0.01-2.0    | 0.5 | How much to bend the response curve between swing speed and swing volume. A value of 1.0 means no bending will occur. |
 | ProffieOSMaxSwingVolume             | 1.0-3.0     | 2.0 | The volume multiplier when swings are at the swing speed threshold. |
 | ProffieOSSwingOverlap               | 0.0-1.0     | 0.5 | Specify what fraction of swing that must be played before a new swing can be started. Defaults to 0.5 (50%) |
 | ProffieOSSmoothSwingDucking         | 0.0-1.0?    | 0.2 | ?? |
@@ -42,8 +42,8 @@ volEff=16
 ProffieOSSwingSpeedThreshold=250
 
 # How much to bend the response curve between swing speed and swing volume.
-# Default 1.0 (No bending)
-ProffieOSSwingVolumeSharpness=1.0
+# A value of 1.0 will result in no bending. Default 0.5
+ProffieOSSwingVolumeSharpness=0.5
 
 # The volume multiplier when swings are at the swing speed threshold.
 # Default 2.0
