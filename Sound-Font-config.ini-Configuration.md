@@ -67,4 +67,5 @@ ProffieOSSlashAccelerationThreshold=260
 
 # For OLED displays. This specifies the frame rate of animations.
 # Default 0
-ProffieOSAnimationFrameRate=0.0`
+ProffieOSAnimationFrameRate=0.0
+```
