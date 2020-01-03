@@ -45,6 +45,8 @@ ProffieOSSwingLowerThreshold=200
 ProffieOSSlashAccelerationThreshold=260
 
 # For OLED displays. This specifies the frame rate of animations.
-# Default 0
+# If not specified (or set to zero) the frame rate will be 24 frames
+# per second for non-looped animations. For looped animations, the
+# frame rate will be set so that the loop takes one second.
 ProffieOSAnimationFrameRate=0.0
 ```
