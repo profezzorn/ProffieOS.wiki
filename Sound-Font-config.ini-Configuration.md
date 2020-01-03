@@ -32,7 +32,7 @@ ProffieOSMaxSwingVolume=2.0
 ProffieOSSwingOverlap=0.5
 
 # How much to duck the hum when the swing is playing.                        
-# Defauls to 0.2 (hum volume is decreased by 20% of swing volume)      
+# Defaults to 0.2 (hum volume is decreased by 20% of swing volume)      
 ProffieOSSmoothSwingDucking=0.2
 
 # How slow (degrees per second) the swing has to be before it's not considered a
