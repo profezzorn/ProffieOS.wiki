@@ -4,8 +4,8 @@
 # Customization
   * [Main Configuration](The-config-file)
     * [CONFIG_TOP](The-CONFIG_TOP-section)
-    * [CONFIG_PRESETS](The-CONFIG_PRESETS-section)
     * [CONFIG_PROP](The-CONFIG_PROP-section)
+    * [CONFIG_PRESETS](The-CONFIG_PRESETS-section)
     * [CONFIG_BUTTONS](The-CONFIG_BUTTONS-section)
   * [Preset Configuration](Preset-Configuration)
   * [Blade Configuration](Blade-Configuration)
