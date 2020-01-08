@@ -33,6 +33,7 @@
   * [StringBladePtr](StringBladePtr)
   * [SubBlade](SubBlade)
     * [SubBladeReverse](SubBladeReverse)
+  * [[DimBlade]]
 # Additional Info
   * [Blade ID](Blade-ID)
   * [Contacting Profezzorn](Contacting-Profezzorn)
