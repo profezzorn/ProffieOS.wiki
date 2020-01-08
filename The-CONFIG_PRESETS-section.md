@@ -25,7 +25,7 @@ Each blade definition should use one of the following: (click for more info)
 * [[SubBlade]] - A blade from a sub-section of a pixel string
 * [[SubBladeReverse]] - Like subblade, but reverses indexing for zig-zag blades
 * [[FASTLEDBladePtr]] - EXPERIMENTAL, used for dotstar blades
-
+* [[DimBlade]] - Similar to SubBlade, but reduces the brightness of the blade.
 
 The Preset array is made up of Presets, see [[Preset Configuration]] for details.
 
