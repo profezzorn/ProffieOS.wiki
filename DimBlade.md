@@ -1,4 +1,4 @@
-DimBlade is used to split a string of pixels into multiple blades which can have their own styles. It takes three arguments:
+DimBlade is used to reduce the brightness of a blade, usually to save battery.
 
      DimBlade(percentage, blade_definition)
 
