@@ -21,3 +21,6 @@ SmoothSwing V1 or V2 algorithms. To decide which one to use, it will read a file
     # If not zero, SWINGNNN.WAV will be played when we reach this swing speed.
     # Unit is degrees per second, 450 is a reasonable value. 
     AccentSwingSpeedThreshold=0.0
+    # If not zero AND accent swings are on, this defines he threshold for when
+    # a swing is considered a slash. Unit is degrees per second per second.
+    AccentSlashAccelerationThreshold=260.0
