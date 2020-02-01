@@ -24,3 +24,7 @@ Another option is to bridge the blade pin with another pin and use that pull-up 
     #define BLADE_ID_CLASS BridgedPullupBladeID<bladeIdentifyPin, 9>
 
 (9 is the pin number for the TX pin) Then blade ID should also return the values of the resistors. However, this means that you can't use the TX pin for anything else of course.
+
+Another quirk of blade ID is that unpowered neopixels throws it off. When the neopixels are powered. the inputs are high impedance, which means that it doesn't affect the blade ID, but when not powered, they leech power from the data line, which it what throws off the blade ID. The solution is to turn the power on while we're doing blade ID by using the ENABLE_POWER_FOR_ID define. If your blade is hooked up to the LED2 and LED3 pads, it would look like this:
+
+    #define ENABLE_POWER_FOR_ID PowerPINS<bladePowerPin2,bladePowerPin3>
