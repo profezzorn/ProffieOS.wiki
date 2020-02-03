@@ -18,13 +18,8 @@ It looks complete at a quick glance. However, the Rgb has it's own closing > but
 The second most common issue is a mismatch of number of blades defined in the CONFIG_TOP section and the number of blade styles contained in the preset(s). Each LED wired to an LED pin on the board counts as a "blade", even if it's a single accent LED. If you have 1 main blade and 2 accent LEDs, 3 "blades" must be defined with #define NUM_BLADES 3, and all of the presets must contain 3 complete blade styles. 
 
 The error message in Arduino gives the best clue as to where the problem exists in the form of a line number of the config file causing the problem. For this reason, it is highly suggested to use a text editor that uses line numbering for troubleshooting the problem with the config file.
-In the following example error message, Just before the first occurance of the word "error" is the line number, and there's a carrot symbol pointing up to the issue. They're bolded below::
-
-> In file included from /HardDrive/Lightsabers/ProffieOS/ProffieOS.ino:631:0: 
->/var/arduino_build_915026/sketch/config/default_proffieboard_config.h:**47**:5: error: expected '}' before >'StyleNormalPtr'
->     StyleNormalPtr<WHITE, RED, 300, 800, RED>(), "white"},
->     **^**
-
+In the following example error message, Just before the first occurance of the word "error" is the line number, and there's a carrot symbol pointing up to the issue. They're bolded in green below::
+![](https://i.imgur.com/Hw5PqL3.jpg)
 
 
  allafter ittry just pasting it into google and see what it tells you.
