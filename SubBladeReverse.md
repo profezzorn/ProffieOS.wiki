@@ -6,3 +6,4 @@ Example, if you have a 100-pixel zig-zag blade:
     SubBladeReverse(100, 199, NULL)
 
 Note that you'll need to increase maxLedsPerString to 200.
+Also, the first LED in the string is counted as zero, so there's always a -1 offset to your numbers to the actual pixels as you'd count them.
