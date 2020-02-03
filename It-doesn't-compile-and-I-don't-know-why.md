@@ -18,7 +18,7 @@ It looks complete at a quick glance. However, the Rgb has it's own closing > but
 The second most common issue is a mismatch of number of blades defined in the CONFIG_TOP section and the number of blade styles contained in the preset(s). Each LED wired to an LED pin on the board counts as a "blade", even if it's a single accent LED. If you have 1 main blade and 2 accent LEDs, 3 "blades" must be defined with #define NUM_BLADES 3, and all of the presets must contain 3 complete blade styles. 
 
 The error message in Arduino gives the best clue as to where the problem exists in the form of a line number of the config file causing the problem. For this reason, it is highly suggested to use a text editor that uses line numbering for troubleshooting the problem with the config file.
-In the following example error message, Just before the first occurance of the word "error" is the line number, and there's a carrot symbol pointing up to the issue. They're bolded in green below::
+In the following example error message, Just before the first occurance of the word "error" is the line number, and there's a caret symbol pointing up to the issue. They're bolded in green below::
 ![](https://i.imgur.com/DDeMm7j.jpg)
 This tells you that when the compiler got to line 47, it was expecting a closing bracket. So we can go look at why. Here's the section with line 47 from the config:
 ![](https://i.imgur.com/VI0Dd74.jpg)
