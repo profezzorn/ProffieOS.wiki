@@ -6,7 +6,7 @@ Blade selection works with resistance measurement on the ID pin of the board. If
 Example:
 The following code defines two blade configurations. 
 If you connect 2.6k Resistor between ID and GND pin, the saber board will be configured to use neopixel setup with style configuration in the _presets_ array. Similarly the second configuration switches to Tri-Cree setup.
-To learn how to configure presets array check out the [[Style Configuration]] page.
+To learn how to configure presets array check out the [[Preset Configuration]] page.
 ```cpp
 BladeConfig blades[] = {
   {2600, WS2811BladePtr<144, WS2811_ACTUALLY_800kHz | WS2811_GRB>(), CONFIGARRAY(presets) },
