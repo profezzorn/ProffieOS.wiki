@@ -4,7 +4,7 @@ If you see this error:
 `#error Tools->DOSFS should be set to SDCARD (SPI)`
 Go to the Tools menu, find DOSFS and set it to "SDCARD (SPI)" and try again.
 
-If you see a lot of red text compile errors, don't be discouraged thinking there's a lot of things wrong. Usually, just the first error shown is the actual problem, and all of the following messages are just a result of a cascade effect from the problem. 
+If you see a lot of red text compile errors, don't be discouraged thinking there's a lot of things wrong. Usually, just the first error shown is the actual problem, and all of the following messages are just a result of a cascade effect. 
 The most common errors are in the presets section of the config file (my_saber.h for example) where edits to presets have occured. It's quite easy to make a typo, specifically leaving out a code punctuation (comma, < or >, a parenthesis,  a bracket etc...). Many times styles can be copied from the [Style Editor] or elsewhere and pasted in the config file without having a comma added, or the whole line to be replaced was selected, including the comma, and then pasted over.
 Each blade style must be followed by a **comma**, unless the preset description at the end is being omitted, leaving the blade style as the last element, where it then just gets followed by a closing bracket comma **},** 
 Each style's arguments must open with < and close with >. Again, missing just one of these punctuations will cause the compile to fail. This is easy to miss once looking at multiple nested templates, such as:
