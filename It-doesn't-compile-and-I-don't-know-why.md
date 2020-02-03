@@ -19,7 +19,7 @@ The second most common issue is a mismatch of number of blades defined in the CO
 
 The error message in Arduino gives the best clue as to where the problem exists in the form of a line number of the config file causing the problem. For this reason, it is highly suggested to use a text editor that uses line numbering for troubleshooting the problem with the config file.
 In the following example error message, Just before the first occurance of the word "error" is the line number, and there's a caret symbol pointing up to the issue. They're bolded in green below::
-![](https://i.imgur.com/DDeMm7j.jpg)
+[[images/compile_error.jpg]]
 This tells you that when the compiler got to line 47, it was expecting a closing bracket. So we can go look at why. Here's the section with line 47 from the config:
 ![](https://i.imgur.com/VI0Dd74.jpg)
 This config file uses 2 blade styles per preset, and line 47 looks fine, _and it is_. But the problem is that there is no comma after the style ABOVE it, so when the compiler got to the end of the first style and found no comma, it assumed it was the end of the preset, and expected a closing bracket }
