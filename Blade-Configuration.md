@@ -9,20 +9,20 @@ If you connect 2.6k Resistor between ID and GND pin, saber board will be configu
 To learn how to configure presets array check out the **Style Configuration** page.
 ```cpp
 BladeConfig blades[] = {
-  {   2600, WS2811BladePtr<144, WS2811_ACTUALLY_800kHz | WS2811_GRB>(), CONFIGARRAY(presets) },
-  { 13000, SimpleBladePtr<CreeXPL, CreeXPL, CreeXPL, NoLED>(), CONFIGARRAY(white_presets) },
+  {2600, WS2811BladePtr<144, WS2811_ACTUALLY_800kHz | WS2811_GRB>(), CONFIGARRAY(presets) },
+  {13000, SimpleBladePtr<CreeXPL, CreeXPL, CreeXPL, NoLED>(), CONFIGARRAY(white_presets) },
 };
 ```
 ## LED Support
 Most major LEDs that are used in the saber practice are already defined as templates
-(CreeXPE2White, CreeXPE2Blue and etc.), their current and voltage values are defined so that the pwm engine can drive them accordingly.
+(CreeXPE2White, CreeXPE2Blue and etc.), and their current and voltage values are defined so that the PWM engine can drive them accordingly.
 
-**Note**: For direct drive it is still good practice to have resistor to prolong the LED dye lifespan.
+**Note**: For direct drive it is still good practice to use a resistor to prolong the LED dye lifespan.
 
-## Sub-Blade
-When using addressable LED strip, single strip can be separated into a couple of sub blades with their own style configuration and behaviour. This is really usefull, when you want to use only one data pin, for all the addressable LEDs in your setup.
+## SubBlade
+When using addressable LED strip, a single strip can be separated into a couple of sub blades with their own style configuration and behaviour. This is really useful when you want to use only one data pin for all the addressable LEDs in your setup.
 
-Example for sub-blade usage:
+Example for SubBlade usage:
 ```cpp
 BladeConfig blades[] = {
 { 0,
