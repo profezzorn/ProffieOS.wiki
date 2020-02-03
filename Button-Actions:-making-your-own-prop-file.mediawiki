@@ -2,13 +2,13 @@ By default, the Proffieboard has a wide array of button actions, based on your c
 
 So, how do we fix this?  Easy.
 
-Button actions are handled by a prop file. The default prop file is called saber.h and can be found in the "props/" directory. While you can modify saber.h directly, the recommended way is to make a copy of saber.h, then add the following to your config file:
+Button actions are handled by a prop file. The default prop file is called saber.h and can be found in the "ProffieOS/props/" directory. While you can modify saber.h directly, the recommended way is to make a copy of saber.h, then add the following to your config file:
 
     #ifdef CONFIG_PROP
     #include "../props/yourfile.h"   // this assumes your copy is called "yourfile.h"
     #endif
 
-Inside the prop file, you'll find case statements that specify how buttons are handled. Case statements are a condition and an action, followed by "return true".  The condition is what needs to happen to trigger the action and the break stops other actions from firing in separate case statements.  Here's the example of the power off case statement from line 72 in props/saber.h:
+Inside the prop file, you'll find case statements that specify how buttons are handled. Case statements are a condition and an action, followed by "return true".  If the condition is met, then the action is triggered and the break stops other actions from firing in separate case statements.  Here's an example of the power off case statement from line 72 in props/saber.h:
 
       case EVENTID(BUTTON_POWER, EVENT_CLICK_SHORT, MODE_ON):
       case EVENTID(BUTTON_POWER, EVENT_LATCH_OFF, MODE_ON):
