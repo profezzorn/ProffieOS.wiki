@@ -56,3 +56,5 @@ Sample Preset that works with sub-blades:
  }
 };
 ```
+For more details check out the **[SubBlade section](https://github.com/profezzorn/ProffieOS/wiki/SubBlade)**
+
