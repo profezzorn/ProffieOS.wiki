@@ -11,7 +11,7 @@ First, we must include a board config file, basically, we have to pick one of th
 
 
 Next we must defines how many blades there are.
-Note that accent leds, crystal chambers and light-up buttons also counts as blades.
+Note that accent LEDs, crystal chambers and light-up buttons also counts as blades.
 
     #define NUM_BLADES 1
 
@@ -91,7 +91,7 @@ This is only for TeensySaber V1 and enables the serialflash chip on the PJRC pro
 
     #define ENABLE_SERIALFLASH
 
-This enables the Fastled blade driver, which can be used to drive dotstar blades.
+This enables the FastLED blade driver, which can be used to drive dotstar blades.
 This is experimental and may not work properly.
 
     #define ENABLE_FASTLED
@@ -119,7 +119,7 @@ On-the-fly color changing is new in 3.x. If you want it to save the color change
 
     #define SAVE_COLOR_CHANGE
 
-ProffieOS has pretty good standby idle time, but if you have accent leds that glow even when the saber is off, that will make your saber run out of batteries pretty fast. This define lets you specify a timeout for such accent leds (in milliseconds), this example would set it to 10 minutes:
+ProffieOS has pretty good standby idle time, but if you have accent LEDs that glow even when the saber is off, that will make your saber run out of batteries pretty fast. This define lets you specify a timeout for such accent LEDs (in milliseconds), this example would set it to 10 minutes:
 
      #define IDLE_OFF_TIME 60 * 10 * 1000
 
