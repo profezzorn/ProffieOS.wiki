@@ -13,6 +13,8 @@ BladeConfig blades[] = {
   {13000, SimpleBladePtr<CreeXPL, CreeXPL, CreeXPL, NoLED>(), CONFIGARRAY(white_presets) },
 };
 ```
+For more information about the blades array, see the [[CONFIG_PRESET Section]] page.
+
 ## LED Support
 Most major LEDs that are used in the saber practice are already defined as templates
 (CreeXPE2White, CreeXPE2Blue and etc.), and their current and voltage values are defined so that the PWM engine can drive them accordingly.
