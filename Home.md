@@ -38,3 +38,4 @@ Proffieboard Wiring and hardware pages:
 * [[Speakers]]
 
 [Full list of wiki pages](https://github.com/profezzorn/ProffieOS/wiki/_pages)
+[Wiki change history](https://github.com/profezzorn/ProffieOS/wiki/_history)
