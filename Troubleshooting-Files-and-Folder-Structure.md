@@ -3,8 +3,8 @@ Short version first:
 The ProffieOS.ino file must be in a folder named ProffieOS.
 Your config file (my_saber_config.h or however you named yours) must be in the config folder that is inside the SAME ProffieOS folder as the ProffieOS.ino file you are using in Arduino.
 So the paths to these files would look like this in Windows:
->C:\Users\Fredrick\Desktop\ProffieOS\ProffieOS.ino
->C:\Users\Fredrick\Desktop\ProffieOS\config\my_saber_config.h
+>C:\Users\Fredrik\Desktop\ProffieOS\ProffieOS.ino
+>C:\Users\Fredrik\Desktop\ProffieOS\config\my_saber_config.h
 
 Or graphically in MacOS:
 ![](https://i.imgur.com/CpmKh0x.jpg)
