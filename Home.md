@@ -37,5 +37,6 @@ Proffieboard Wiring and hardware pages:
 * [[SD Cards]]
 * [[Speakers]]
 
-[Full list of wiki pages](https://github.com/profezzorn/ProffieOS/wiki/_pages)
-[Wiki change history](https://github.com/profezzorn/ProffieOS/wiki/_history)
+Wiki management:
+* [All wiki pages](https://github.com/profezzorn/ProffieOS/wiki/_pages)
+* [Wiki change history](https://github.com/profezzorn/ProffieOS/wiki/_history)
