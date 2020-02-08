@@ -26,4 +26,28 @@ ProffieOS code is using files which it expects to be in a certain place. It uses
 The root folder for the software (top level folder) must be named ProffieOS. The ProffieOS.ino file that you open in Arduino must live in this folder. Subfolders of the ProffieOS folder contain the files the code needs (blades, common, config, props, and so on).
 When you have downloaded multiple versions and copies of the software, including forks and prop files, you need to keep everything organized to avoid mixing up which files you're currently using and working with.
 
+It is recommended that you create a folder somewhere, either on the Desktop or in "Documents" where you keep lightsaber stuff. Then inside that, have one directory per ProffieOS version, and inside that, it would be ProffieOS/ProffieOS.ino, so something like:
+![](https://i.imgur.com/TljvE6l.jpg)
+The written path in full could look like this:
+C:\Users\Hubbe\Documents\Lightsaber Stuff\ProffieOS-2.8\ProffieOS\ProffieOS.ino
+
+Another reasonable alternative is to organize things by saber, which could look like:
+C:\Users\Hubbe\Documents\Lightsabers\Graflex\ProffieOS\ProffieOS.ino
+
+Or, if you have multiple versions of ProffieOS for each saber (like I do):
+C:\Users\Hubbe\Documents\Lightsabers\Graflex\ProffieOS 3.9\ProffieOS\ProffieOS.ino
+
+Let's say you currently have everything contained in a folder named ProffieOS-2.8 and you try top open the ProffieOS.ino file in Arduino.
+![](https://i.imgur.com/yXSHaww.jpg)
+
+You get a message saying "The file "ProffieOS.ino" needs to be inside a sketch folder named "ProffieOS". Create this folder, move the file, and continue?" 
+![](https://i.imgur.com/nccbtgR.jpg)
+
+If you agree, the ProffieOS.ino file you tried to open gets moved into a newly created subfolder called ProffieOS, and the sketch opens. However, this only moved the .ino and left all of the files that the software needs outside the new folder.
+![](https://i.imgur.com/nxR9KOH.jpg)
+
+You need to structure this folder correctly before you can compile the code. 
+Take all the folders next to ProffieOS and place them inside with ProffieOS.ino.
+![](https://i.imgur.com/8egon9s.jpg) ![](https://i.imgur.com/WfLt4Pg.jpg)
+
 The usual problem is that the wrong version of ProffieOS/config/my_saber_config.h is being edited, one from an older version folder, while the newer ProffieOS.ino is being used in Arduino. The relative paths are the same from the ProffieOS folder and down, but the path prior is different. It's hard to put into words, but just make sure you edit the correct config file, and that you #define it in Arduino.
