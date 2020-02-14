@@ -1,7 +1,7 @@
-# [Home](Home)
-# [ProffieBoard Setup Guide](ProffieBoard-Setup)
-# [How to use ProffieOS](How-to-use-it)
-# Customization
+## [Home](Home)
+## [ProffieBoard Setup Guide](ProffieBoard-Setup)
+ [How to use ProffieOS](How-to-use-it)
+## Customization
   * [Main Configuration](The-config-file)
     * [CONFIG_TOP](The-CONFIG_TOP-section)
     * [CONFIG_PROP](The-CONFIG_PROP-section)
@@ -13,19 +13,19 @@
   * [LED Configuration](LED-configuration)
   * [LED Channel Selection](LED-channel-selection)
   * [Smoothswing Configuration](smoothsw.ini)
-# Troubleshooting
+## Troubleshooting
   * [ProffieOS Upload Issues](Is-it-uploading%3F)
   * [Compile Errors](It-doesn't-compile-and-I-don't-know-why)
   * [USB Connection Issues](USB-connection-issues)
   * [Voice Error Codes](What-is-it-saying%3F)
   * [Missing Port](Where's-my-port%3F)
-# Hardware Information
+## Hardware Information
   * [Supported Hardware](Supported-Hardware)
   * [Addressable LED Strips](Addressable-LED-Strips)
   * [Resistors](Resistors)
   * [SD Cards](SD-cards)
   * [Speakers](Speakers)
-# Blade Information
+## Blade Information
   * [SimpleBladePtr](SimpleBladePtr)
   * [WS2811BladePtr](WS2811BladePtr)
   * [WS281XBladePtr](WS281XBladePtr)
@@ -34,7 +34,7 @@
   * [SubBlade](SubBlade)
     * [SubBladeReverse](SubBladeReverse)
   * [[DimBlade]]
-# Additional Info
+## Additional Info
   * [Blade ID](Blade-ID)
   * [Contacting Profezzorn](Contacting-Profezzorn)
   * [GND vs BATT](GND-vs-BATT)
