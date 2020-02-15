@@ -39,10 +39,17 @@ This formula is not well suited for color accuracy. A matrix multiplication coul
 ## Overheat protection
 ProffieOS will use MaxAmps, MaxVolts, P2Amps, P2Volts and R to estimate the current flowing through the LED, based on the current battery voltage. This is done using a fairly simplistic affine model of the LED. Basically, imagine that you draw draw an current/voltage graph for the LED, locate the MaxAmps/MaxVolts and P2Amps/P2Volts points and draw a straight line through them. Based on this line, and R, the current can be estimated. If the estimated current comes out to be 20% higher than what is recommended for the LED, the activation value calculated above will be reduced by 20% to compensate. This works well enough that resistors are not always required to drive LEDs using ProffieOS, however, it may reduce the life span of the LED.
 
+Stated differently, if the above algorithm shows that the led would end up using more power than the LED struct specifies, the PWM ratio (the fraction of time that the FET is ON for each 800Hz cycle) is adjusted downwards to try to protect the LED.
+
 Note that if any of the values are not specified correctly, the LED may dim because ProffieOS thinks the LED is going to overheat. Or, overheat-protection might not work. If you don't want the overheat protection, because it is too difficult to configure, just specify a very high R and MaxVolts values and ProffieOS will always assume the LED will be fine.
 
 ## Templated LED configuration
 Many popular LEDs already have LED configuration structs in blades/leds.h. Since people have their own preferences for what resistors to use, they are generally specified as templates, which lets you specify what resistor you actually used as a parameter in milliohms. (Unfortunately, specifying it in Ohms was not an option as templates cannot handle floating-point values.)  For example, using `CreeXPE2PCAmberTemplate<240>` specifies that you have a CREE XP-E2 amber LED, and you have it hooked up in series with a 0.24 ohm resistor.
+
+## Implications
+* If you specify the wrong led struct, or the wrong resistor, the above doesn't work the way it should.
+* If you tell ProffieOS that you have less resistance than you really have, ProffieOS will dim the LED when it shouldn't.
+* If you don't need or want overheat-protection (perhaps because your resistors take care of that part) then you can disable it by putting in a large resistor value, like for instance 100000.
 
 ## Calculating resistor values
 Calculating resistor values for LEDs is very simple.
