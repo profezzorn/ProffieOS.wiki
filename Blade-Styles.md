@@ -1,0 +1,68 @@
+Blade styles specifies the look and behavior of the "blade". I put "blade" in double quotes, because every accent led, motor or other thing you can control is generally also a "blade".
+
+## Syntax
+Blade styles are made by combining style templates. Style templates are sort of mix between layers in gimp and "functions" from high school math. When you use one, it looks like this:
+
+    StyleTemplateName<FirstArgument, SecondArgument, ThirdArgument>
+
+As you can see, it looks just like using a function, but with < > instead of ( ). The interesting part is that these can be nested, so the arguments can also be use functions, like this:
+
+    StyleTemplateName<SomeOtherTemplate<Arg1, Arg2>, YetAnotherTemplate<Arg>, ThirdArgument>
+
+A style template that takes no arguments, can be written in two ways:
+
+    Rainbow<>
+    Rainbow 
+
+Now, there is one more thing we need to know, which is that not all arguments are the same. For instance, if you have a template that expects that the first argument is a number, you can't just put a color there and have it work. For our purposes, these are the categories we care about:
+
+* COLOR: Most common type of argument, these sort of work like layers in gimp
+* INTEGER: A simple number
+* FUNCTION: A style template that returns a number.
+* TRANSITION: Defines how to go from one color to another
+
+So if a template expects an argument of a particular type, you must give it an argument of that type, and not some other type, or it won't work. Here are some basic examples:
+
+    Rgb<255,0,0>   // COLOR (red), takes three INTEGERs as arguments
+    10             // INTEGER
+    Int<10>        // FUNCTION (this function always returns 10)
+    TrFade<100>    // TRANSITION (fade from one color to next in 100ms)
+    Rainbow        // COLOR (always changing)
+
+Finally, in order to actually _use_ a blade style, we have to wrap it in something that will create the style and return a pointer to it. This might not make any sense unless you know C++, but all you need to really know is that once you have made a blade style, you have to wrap it in SylePtr<YOUR STYLE HERE>() to actually use it.
+There are other ways to do this, like StyleNormalPtr(), but ultimately, they are just shorthands for a longer style that uses StylePtr<>.
+
+Now, let's dissect a very simple blade style to understand what it does:
+
+    StylePtr<InOutHelper<SimpleClash<Lockup<Blast<Blue,White>,AudioFlicker<Blue,White>>,White>, 300, 800>>()
+
+To better see how the arguments work, we can re-format it like this:
+
+    StylePtr<
+      InOutHelper<
+        SimpleClash<
+          Lockup<
+            Blast<Blue,White>,
+            AudioFlicker<Blue,White>
+          >,     // end of lockup
+        White>,  // second argument to SimpleClash  
+      300,       // second argument to InOutHelper
+      800>       // third argument to InOutHelper
+    >()
+
+This is a still a valid blade style, which can be placed in your config file as is. The config file will not care if there are some extra spaces or newlines or comments inside your style. Let's walk through it from inside to out.
+
+* Blast<Blue, White>: Blue is the base color of this blade. Blast<> adds a white effect to it when the blast effect is triggered.
+* Lockup<..., AudioFlicker<Blue, White>>: This adds the lockup (and drag) effects to the blade. The color used for the lockup uses AudioFlicker<Blue, White> to produce an unstable flickering effect between white and blue.
+* SimpleClash<..., White>: This adds a white clash effect
+* InOutHelper<...., 300, 800>: This adds extension (300ms) and retraction (800ms)
+
+
+Here is where you can find all the possible style templates:
+* COLOR https://github.com/profezzorn/ProffieOS/tree/master/styles
+* FUNCTIONS https://github.com/profezzorn/ProffieOS/tree/master/functions
+* TRANSITIONS https://github.com/profezzorn/ProffieOS/tree/master/transitions
+
+To experiment with them and figure out how to use them, I recommend using the [style editor](https://fredrik.hubbe.net/lightsaber/style_editor.html).
+
+Also, you can find lots of pre-made blade styles in the [Style sharing thread on TheRebelArmory.com](http://therebelarmory.com/thread/9273/teensysaber-blade-style-sharing-thread).
