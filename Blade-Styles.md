@@ -69,13 +69,13 @@ Here is where you can find all the possible style templates:
 
 Note - There are default values for style templates. These can be found in the files located in the styles folder. Arguments with that have default values can be left out, which makes it easier and shorter to write out the style, however, it can be difficult to know that those arguments are available if you are trying to change something in an existing blade style. The style editor will show all arguments for a style, so you can use it find arguments that you otherwise cannot see.
  
-For example, SimpleClash has a default duration of 40. If you wanted a longer clash duration for example, you would need to know that the full template is:
+For example, SimpleClash has a default duration of 40. In the example above, that argument is not shown, but it is nevertheless there. If you use the style editor you will see it, or if you look up the [documentation for SimpleClash](https://github.com/profezzorn/ProffieOS/blob/094b3f482d1981d47235bb40773c6424214f2b69/styles/clash.h#L6) you can see that the full template is:
 
-`SimpleClash<BASE, CLASH_COLOR, CLASH_MILLIS>`
+    SimpleClash<BASE, CLASH_COLOR, CLASH_MILLIS>
 
 So for a Red blade that clashes White for 80 milliseconds, you would need to add the 80 (non default) value in the appropriate argument's position in the template, like so:
 
-`SimpleClash<Red, White, 80>`
+    SimpleClash<Red, White, 80>`
  
 For a working list of many templates, some with default values included, along with Functions and Transition syntax, see here:
 [TEMPLATES SYNTAX SUMMARY](http://therebelarmory.com/thread/11489/templates-syntax-summary)
