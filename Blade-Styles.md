@@ -6,7 +6,7 @@ Blade styles are made by combining style templates. Style templates are sort of 
 
 As you can see, it looks just like using a function, but with < > instead of ( ). The interesting part is that these can be nested, so the arguments can also be used as functions, like this:
 
-    StyleTemplateName<SomeOtherTemplate<Arg1, Arg2>, YetAnotherTemplate<Arg>, ThirdArgument>
+    StyleTemplateName<OtherTemplate<Arg1, Arg2>, AnotherTemplate<Arg>, ThirdArgument>
 
 Important - always check that you have not forgotten to close every opening < with a > and that there's a comma used in between each argument.
 
