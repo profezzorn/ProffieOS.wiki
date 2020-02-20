@@ -8,7 +8,7 @@ As you can see, it looks just like using a function, but with < > instead of ( )
 
     StyleTemplateName<SomeOtherTemplate<Arg1, Arg2>, YetAnotherTemplate<Arg>, ThirdArgument>
 
-Important - always check that you have not forgotten to close every opening < with a > and that there's a comma used if there's anything to follow.
+Important - always check that you have not forgotten to close every opening < with a > and that there's a comma used in between each argument.
 
 A style template that takes no arguments, can be written in two ways:
 
