@@ -67,7 +67,7 @@ Here is where you can find all the possible style templates:
 * FUNCTIONS https://github.com/profezzorn/ProffieOS/tree/master/functions
 * TRANSITIONS https://github.com/profezzorn/ProffieOS/tree/master/transitions
 
-Note - There are default values for style templates. These can be found in the files located in the styles folder. Default value arguments do not need to be written and are not necessarily shown in the style unless you want to specify a different value.
+Note - There are default values for style templates. These can be found in the files located in the styles folder. Arguments with that have default values can be left out, which makes it easier and shorter to write out the style, however, it can be difficult to know that those arguments are available if you are trying to change something in an existing blade style. The style editor will show all arguments for a style, so you can use it find arguments that you otherwise cannot see.
  
 For example, SimpleClash has a default duration of 40. If you wanted a longer clash duration for example, you would need to know that the full template is:
 
