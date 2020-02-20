@@ -4,9 +4,11 @@ Blade styles are made by combining style templates. Style templates are sort of 
 
     StyleTemplateName<FirstArgument, SecondArgument, ThirdArgument>
 
-As you can see, it looks just like using a function, but with < > instead of ( ). The interesting part is that these can be nested, so the arguments can also be use functions, like this:
+As you can see, it looks just like using a function, but with < > instead of ( ). The interesting part is that these can be nested, so the arguments can also be used as functions, like this:
 
     StyleTemplateName<SomeOtherTemplate<Arg1, Arg2>, YetAnotherTemplate<Arg>, ThirdArgument>
+
+Important - always check that you have not forgotten to close every opening < with a > and that there's a comma used if there's anything to follow.
 
 A style template that takes no arguments, can be written in two ways:
 
@@ -22,7 +24,7 @@ Now, there is one more thing we need to know, which is that not all arguments ar
 
 So if a template expects an argument of a particular type, you must give it an argument of that type, and not some other type, or it won't work. Here are some basic examples:
 
-    Rgb<255,0,0>   // COLOR (red), takes three INTEGERs as arguments
+    Rgb<255,0,0>   // COLOR (red value between 0-255, green 0-255, blue 0-255), takes three INTEGERs as arguments
     10             // INTEGER
     Int<10>        // FUNCTION (this function always returns 10)
     TrFade<100>    // TRANSITION (fade from one color to next in 100ms)
@@ -38,15 +40,17 @@ Now, let's dissect a very simple blade style to understand what it does:
 To better see how the arguments work, we can re-format it like this:
 
     StylePtr<
-      InOutHelper<
-        SimpleClash<
-          Lockup<
-            Blast<Blue,White>,
-            AudioFlicker<Blue,White>
-          >,     // end of lockup
-        White>,  // second argument to SimpleClash  
-      300,       // second argument to InOutHelper
-      800>       // third argument to InOutHelper
+         InOutHelper<
+               SimpleClash<
+                      Lockup<
+                          Blast<
+                              Blue,              // base blade color
+                          White>,                // blast color
+                      AudioFlicker<Blue,White>   // lockup color
+                      >,     // end of lockup
+               White>,       // second argument to SimpleClash  
+         300,                // second argument to InOutHelper
+         800>                // third argument to InOutHelper
     >()
 
 This is a still a valid blade style, which can be placed in your config file as is. The config file will not care if there are some extra spaces or newlines or comments inside your style. Let's walk through it from inside to out.
@@ -61,6 +65,19 @@ Here is where you can find all the possible style templates:
 * COLOR https://github.com/profezzorn/ProffieOS/tree/master/styles
 * FUNCTIONS https://github.com/profezzorn/ProffieOS/tree/master/functions
 * TRANSITIONS https://github.com/profezzorn/ProffieOS/tree/master/transitions
+
+Note - There are default values for style templates. These can be found in the files located in the styles folder. Default value arguments do not need to be written and are not necessarily shown in the style unless you want to specify a different value.
+ 
+For example, SimpleClash has a default duration of 40. If you wanted a longer clash duration for example, you would need to know that the full template is:
+
+`SimpleClash<BASE, CLASH_COLOR, CLASH_MILLIS>`
+
+So for a Red blade that clashes White for 80 milliseconds, you would need to add the 80 (non default) value in the appropriate argument's position in the template, like so:
+
+`SimpleClash<Red, White, 80>`
+ 
+For a working list of many templates, some with default values included, along with Functions and Transition syntax, see here:
+[TEMPLATES SYNTAX SUMMARY](http://therebelarmory.com/thread/11489/templates-syntax-summary)
 
 To experiment with them and figure out how to use them, I recommend using the [style editor](https://fredrik.hubbe.net/lightsaber/style_editor.html).
 
