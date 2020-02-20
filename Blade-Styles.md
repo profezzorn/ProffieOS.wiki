@@ -75,7 +75,7 @@ For example, SimpleClash has a default duration of 40. In the example above, tha
 
 So for a Red blade that clashes White for 80 milliseconds, you would need to add the 80 (non default) value in the appropriate argument's position in the template, like so:
 
-    SimpleClash<Red, White, 80>`
+    SimpleClash<Red, White, 80>
  
 For a working list of many templates, some with default values included, along with Functions and Transition syntax, see here:
 [TEMPLATES SYNTAX SUMMARY](http://therebelarmory.com/thread/11489/templates-syntax-summary)
