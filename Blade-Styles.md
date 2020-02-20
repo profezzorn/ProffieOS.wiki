@@ -24,7 +24,7 @@ Now, there is one more thing we need to know, which is that not all arguments ar
 
 So if a template expects an argument of a particular type, you must give it an argument of that type, and not some other type, or it won't work. Here are some basic examples:
 
-    Rgb<255,0,0>   // COLOR (red value between 0-255, green 0-255, blue 0-255), takes three INTEGERs as arguments
+    Rgb<255,0,0>   // COLOR (red in this case), takes three INTEGERs as arguments
     10             // INTEGER
     Int<10>        // FUNCTION (this function always returns 10)
     TrFade<100>    // TRANSITION (fade from one color to next in 100ms)
