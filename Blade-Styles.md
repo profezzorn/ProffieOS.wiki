@@ -44,10 +44,10 @@ To better see how the arguments work, we can re-format it like this:
                SimpleClash<
                       Lockup<
                           Blast<
-                              Blue               // base blade color
+                              Blue,               // base blade color
+                          White                   // blast color
                           >,                     // end of blast
-                          White>,                // blast color
-                      AudioFlicker<Blue,White>   // lockup color
+                      AudioFlicker<Blue,White>    // lockup color
                       >,     // end of lockup
                White>,       // second argument to SimpleClash  
          300,                // second argument to InOutHelper
