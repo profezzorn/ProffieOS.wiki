@@ -45,7 +45,7 @@ To better see how the arguments work, we can re-format it like this:
                       Lockup<
                           Blast<
                               Blue,               // base blade color
-                          White                   // blast color
+                              White               // blast color
                           >,                      // end of blast
                       AudioFlicker<Blue,White>    // lockup color
                       >,     // end of lockup
