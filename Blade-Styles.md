@@ -42,13 +42,13 @@ To better see how the arguments work, we can re-format it like this:
     StylePtr<
          InOutHelper<
                SimpleClash<
-                      Lockup<
-                          Blast<
-                              Blue,               // base blade color
-                              White               // blast color
-                          >,                      // end of blast
-                      AudioFlicker<Blue,White>    // lockup color
-                      >,     // end of lockup
+                   Lockup<
+                       Blast<
+                           Blue,               // base blade color
+                           White               // blast color
+                       >,                      // end of blast
+                   AudioFlicker<Blue,White>    // lockup color
+                   >,     // end of lockup
                White>,       // second argument to SimpleClash  
          300,                // second argument to InOutHelper
          800>                // third argument to InOutHelper
