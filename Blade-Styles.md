@@ -46,7 +46,7 @@ To better see how the arguments work, we can re-format it like this:
                           Blast<
                               Blue,               // base blade color
                           White                   // blast color
-                          >,                     // end of blast
+                          >,                      // end of blast
                       AudioFlicker<Blue,White>    // lockup color
                       >,     // end of lockup
                White>,       // second argument to SimpleClash  
