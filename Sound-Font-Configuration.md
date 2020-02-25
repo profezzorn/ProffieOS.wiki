@@ -42,6 +42,8 @@ The following assumes you have a two button saber (PWR and AUX), and are using t
 | `bgnlock`            | `bgnlock` | Played when lockup starts |
 | `endlock`            | `endlock` | Played when lockup ends (if not present, clash is used) |
 | `drag`               | `drag`    | Activated by pointing the saber down, holding PWR, and triggering a clash (looped until PWR is released) |
+| `bgndrag`            | `bgndrag` | begin drag |
+| `enddrag`            | `enddrag` | end drag |
 | `poweronf`           | N/A       | Force power on (not yet implemented) |
 | `font`               | `font`    | Played when you switch to this font/preset. |
 |  N/A                 | `ccbegin` | Played when entering color change mode |
