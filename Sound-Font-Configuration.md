@@ -27,23 +27,26 @@ The following assumes you have a two button saber (PWR and AUX), and are using t
 #### List of Names and Effects
 | Monophonic Filename | Polyphonic Filename | Effect |
 |---|---|---|
-| N/A                  | `boot`    | Played when ProffieOS boots up |
+| `boot`               | `boot`    | Played when ProffieOS boots up |
 | `swing`              | `swng`    | Played when you move the saber around |
 | N/A                  | `swingl`  | If present with `swingh`, the [SmoothSwing algorithm](#SmoothSwing-Configuration) will be used to generate swing sounds from these files instead |
 | N/A                  | `swingh`  | If present with `swingl`, the [SmoothSwing algorithm](#SmoothSwing-Configuration) will be used to generate swing sounds from these files instead |
-| N/A                  | `hum`     | Played when the saber is on and stationary (looped) |
+| `hum`                | `hum`     | Played when the saber is on and stationary (looped) |
 | `poweron`            | `out`     | Played when you turn the saber on (Short press PWR button when off) |
 | `poweroff`, `pwroff` | `in`      | Played when you turn the saber off (Short press PWR button when on) |
 | `clash`              | `clsh`    | Played when you hit something with the saber |
-| N/A                  | `force`   | Force use sound (Long press PWR and release) |
-| N/A                  | `stab`    | Played when you make a stabbing motion (3.6 beta only) |
+| `force`              | `force`   | Force use sound (Long press PWR and release) |
+| `stab`               | `stab`    | Played when you make a stabbing motion (3.6 beta only) |
 | `blaster`            | `blst`    | Played when you short press the AUX button |
 | `lockup`             | `lock`    | Activated by holding PWR, then triggering a clash (looped until PWR is released) |
-| N/A                  | `bgnlock` | Played when lockup starts |
-| N/A                  | `endlock` | Played when lockup ends (if not present, clash is used) |
-| N/A                  | `drag`    | Activated by pointing the saber down, holding PWR, and triggering a clash (looped until PWR is released) |
+| `bgnlock`            | `bgnlock` | Played when lockup starts |
+| `endlock`            | `endlock` | Played when lockup ends (if not present, clash is used) |
+| `drag`               | `drag`    | Activated by pointing the saber down, holding PWR, and triggering a clash (looped until PWR is released) |
 | `poweronf`           | N/A       | Force power on (not yet implemented) |
-| N/A                  | `font`    | Played when you switch to this font/preset. |
+| `font`               | `font`    | Played when you switch to this font/preset. |
+|  N/A                 | `ccbegin` | Played when entering color change mode |
+|  N/A                 | `ccend`   | Played when exiting color change mode |
+|  N/A                 | `ccchange` | Played when changing color in "stepped" color change mode |
 
 #### Thermal Detonator Props
 * `bgnarm` - when the td is arming
