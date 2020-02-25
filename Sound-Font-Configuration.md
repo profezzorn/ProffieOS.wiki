@@ -53,6 +53,8 @@ The following assumes you have a two button saber (PWR and AUX), and are using t
 |  N/A                 | `ccbegin` | Played when entering color change mode |
 |  N/A                 | `ccend`   | Played when exiting color change mode |
 |  N/A                 | `ccchange` | Played when changing color in "stepped" color change mode |
+| `preon`              | `preon`    | Played before the saber turns on |
+| `pstoff`             | `pstoff`   | Played after the saber turns off |
 
 #### Thermal Detonator Props
 * `bgnarm` - when the td is arming
