@@ -39,7 +39,8 @@ The following assumes you have a two button saber (PWR and AUX), and are using t
 | `poweroff`, `pwroff` | `in`      | Played when you turn the saber off (Short press PWR button when on) |
 | `clash`              | `clsh`    | Played when you hit something with the saber |
 | `force`              | `force`   | Force use sound (Long press PWR and release) |
-| `stab`               | `stab`    | Played when you make a stabbing motion (3.6 beta only) |
+| `slsh`               | `slsh`    | Played when you make a swing that is accelerating faster than the threshold set in either config.ini or smoothsw.ini (3.x and up) |
+| `stab`               | `stab`    | Played when you make a stabbing motion (3.x and up) |
 | `blaster`            | `blst`    | Played when you short press the AUX button |
 | `lockup`             | `lock`    | Activated by holding PWR, then triggering a clash (looped until PWR is released) |
 | `bgnlock`            | `bgnlock` | Played when lockup starts |
