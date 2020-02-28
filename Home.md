@@ -8,6 +8,7 @@ Main links:
 * Proffieboard V2: https://fredrik.hubbe.net/lightsaber/v5/
 * TeensySaber: http://fredrik.hubbe.net/lightsaber/v3/
 * Support forum: http://therebelarmory.com/board/97/profezzorns-lab
+* Proffieboard V2 manual by Dmitry: https://drive.google.com/file/d/1vn9vRk-CNZSUHL4xm_hHwS6UgkfKXdO2/view
 
 Configuration/Programming instructions:
 * [[Proffieboard Setup]]
