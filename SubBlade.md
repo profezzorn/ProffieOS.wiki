@@ -11,3 +11,6 @@ Let's say we have a string that has one accent LED, one 8-pixel battery indicato
     SubBlade(1, 8, NULL),
 
 Note that the first LED in the string is counted as zero, so there's always a -1 offset to your numbers to the actual pixels as you'd count them.
+Also, The code doesn't really know what the "main blade" is.
+The first style simply matches up with the first blade in the blades[] array,
+second style matches the second blade in the blades[] array, etc.
