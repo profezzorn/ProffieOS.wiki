@@ -12,5 +12,25 @@ Let's say we have a string that has one accent LED, one 8-pixel battery indicato
 
 Note that the first LED in the string is counted as zero, so there's always a -1 offset to your numbers to the actual pixels as you'd count them.
 Also, The code doesn't really know what the "main blade" is.
+They do not need to be in sequential order either.
 The first style simply matches up with the first blade in the blades[] array,
 second style matches the second blade in the blades[] array, etc.
+
+
+Some more clarification and example:<br/>The data travels in series, one direction starting from the board, usually through accents and crystal chambers, and lastly the main blade.
+This is why it's important to wire your LED strips following the arrows' direction.<br/>
+For a blade with 130 pixels, the _first_led_ is 0, the _last_led_ is 129.<br/>
+For a "blade" with 5 pixels (such as a NPXL hilt PCB connector), the _first_led_ is 0, the _last_led_ is 4.<br/>
+
+Below we have a total of 135 pixels.<br/>
+The first SubBlade is for the main blade which has 134 pixels.  It starts at 1 and ends at 134.<br/>
+The second SubBlade is for the accent led / crystal chamber which has 1 pixel.  It starts and ends at 0.<br/>
+
+They both use bladePin (data pad 1) and run in series
+
+     BladeConfig blades[] = {
+     { 0,
+        SubBlade(1, 134, WS281XBladePtr<135, bladePin, Color8::GRB, PowerPINS<bladePowerPin2, bladePowerPin3, bladePowerPin5>>()),	
+        SubBlade(0, 0, NULL),
+     CONFIGARRAY(presets),
+     }
