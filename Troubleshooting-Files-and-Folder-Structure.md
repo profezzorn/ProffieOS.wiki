@@ -14,7 +14,7 @@ Longer detailed version:
 
  Some common problems often heard in the forums and saber board pages:
 
-- "After making some changes to my config (such as a new preset, blade style, or a font etc...) everything compiles and uploads successfully to the board. However, when powering on the saber, it seems nothing has changed."
+- "After making some changes to my config (such as a new preset, blade style, or a font etc...) everything compiles and uploads successfully to the board. However, when powering on the saber, it seems nothing has changed."<br/>NOTE - If you use #define SAVE_STATE in your config, you might not have changes take effect until you try deleting the generated files from the root level of your SD card named curstate and global. It's OK, they get replaced next time you run a preset. 
 - "After downloading and unzipping the ProffieOS package, Arduino says something about a ProffieOS folder and offers to create one and move something, and after clicking OK, nothing compiles."
 
 Issues like these are a very simple fix, but some basic understanding of file and folder hierarchy is needed.
