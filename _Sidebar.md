@@ -36,6 +36,7 @@
   * [[DimBlade]]
 ## Additional Info
   * [Blade ID](Blade-ID)
+  * [Blade Detect]
   * [Contacting Profezzorn](Contacting-Profezzorn)
   * [GND vs BATT](GND-vs-BATT)
   * [OLED Images and Animations](OLED-images-and-animations)
