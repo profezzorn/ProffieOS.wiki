@@ -96,3 +96,7 @@ Show the ProffieOS version.
 ## monitor <topic>
 
 Toggle extra debug printouts. Topic is one of: swings, gyro, samples, touch, battery, pwm, clash, temp, strokes, serial, fusion, var
+
+##  RebootDFU 
+
+Reboot the board into bootloader mode.
