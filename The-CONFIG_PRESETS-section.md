@@ -31,10 +31,10 @@ The Preset array is made up of Presets, see [[Preset Configuration]] for details
 
 Note that that there can be multiple preset arrays, and the name of the preset array is not important, as long as the blade array uses the right name. Example:
 
-    Presets p1[] = {
+    Preset p1[] = {
       {"font1", "track1.wav", StyleNormalPtr<BLUE, WHITE, 800, 300>(), "blue preset"}
     };
-    Presets p2[] = {
+    Preset p2[] = {
       {"font2", "track2.wav", StyleNormalPtr<RED, WHITE, 800, 300>(), "red preset"}
     };   
 
