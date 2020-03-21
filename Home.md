@@ -31,6 +31,7 @@ Configuration/Programming troubleshooting:
 * [[What is it saying?]]
 * [[smoothsw.ini]]
 * [[Saving Memory]]
+* [[How many LEDS does my blade have?]]
 
 Proffieboard Wiring and hardware pages:
 * [GND vs BATT-](https://github.com/profezzorn/ProffieOS/wiki/GND-vs-BATT)
