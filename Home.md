@@ -38,6 +38,7 @@ Proffieboard Wiring and hardware pages:
 * [[Resistors]]
 * [[SD Cards]]
 * [[Speakers]]
+* [[Touch Buttons]]
 
 Wiki management:
 * [All wiki pages](https://github.com/profezzorn/ProffieOS/wiki/_pages)
