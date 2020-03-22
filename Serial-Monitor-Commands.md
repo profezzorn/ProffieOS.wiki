@@ -100,3 +100,7 @@ Toggle extra debug printouts. Topic is one of: swings, gyro, samples, touch, bat
 ##  RebootDFU 
 
 Reboot the board into bootloader mode.
+
+##  scanid
+
+Have the board deactivate all current blades, check the BladeID and pick a BladeConfig [] array based on the new detected BladeID.
