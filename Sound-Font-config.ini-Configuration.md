@@ -39,7 +39,7 @@ ProffieOSSmoothSwingDucking=0.2
 # swing anymore. Default 200.
 ProffieOSSwingLowerThreshold=200
 
-# Specifies how aggressive a swing has to be to be considered a slash. Once we
+# Only used for non-smoothswing fonts. Specifies how aggressive a swing has to be to be considered a slash. Once we
 # reach the ProffieOSSwingSpeedThreshold, rate of swing speed change is used to
 # determine if it's a swing or a slash. Default 260
 ProffieOSSlashAccelerationThreshold=260
