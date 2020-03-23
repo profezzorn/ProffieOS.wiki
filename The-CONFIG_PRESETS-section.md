@@ -14,7 +14,17 @@ A BladeConfig looks something like this:
       CONFIGARRAY(presets),
     }
 
-If there are multiple BladeConfigs, ProffieOS will measure the resistance between the **blade data pin and GND** and use the BladeConfig that has the closest Blade ID. This decides what blade definitions and config arrays to use.
+If there are multiple BladeConfigs, ProffieOS will measure the resistance between the **blade data pin and GND** and use the BladeConfig that has the closest Blade ID. This decides what blade definitions and preset arrays to use.<br/>
+Also, if you use #define SAVE_STATE in your config, you can save states in a subfolder on your SD card for each blade array by adding a quoted save name to the end of the BladeConfig [] array, similar to the quoted "name" at the end of a preset.  For example:
+
+    BladeConfig blades[] = {
+    { 0, WS281XBladePtr<0, bladePin, Color8::GRB, PowerPINS<bladePowerPin2, bladePowerPin3> >(), CONFIGARRAY(NBpresets), 
+    "No_Blade_save", },
+    { 33000, WS281XBladePtr<123, bladePin, Color8::GRB, PowerPINS<bladePowerPin2, bladePowerPin3> >(), 
+    CONFIGARRAY(34presets), "My34inch_blade_save", },
+    };
+
+will create 2 folders on the SD card named No_Blade_save and My34inch_blade_save, each containing the last used preset, color change state, and last used volume with each blade.
 
 Each blade definition should use one of the following: (click for more info)
 
