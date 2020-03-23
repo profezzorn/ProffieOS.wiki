@@ -1,10 +1,10 @@
-When one or more set of swingl/swingh files are present, ProffieOS will activate the
+When one or more set of swingl/swingh (or lswing/hswing) files are present, ProffieOS will activate the
 SmoothSwing V1 or V2 algorithms. To decide which one to use, it will read a file called
 "smoothsw.ini", which can contain the following variables: (listed with their default values)
 
     # SmoothSwing algorithm version, you probably want to set this to 2.
-    Version=1
-    # Swing sensetivity, degrees of rotations per second required to reach full volume.
+    Version=2
+    # Swing sensitivity, degrees of rotations per second required to reach full volume.
     SwingSensitivity=450
     # How many percent the hum sound will decrease as swing increases.
     MaximumHumDucking=75
@@ -21,6 +21,6 @@ SmoothSwing V1 or V2 algorithms. To decide which one to use, it will read a file
     # If not zero, SWINGNNN.WAV will be played when we reach this swing speed.
     # Unit is degrees per second, 450 is a reasonable value. 
     AccentSwingSpeedThreshold=0.0
-    # If not zero AND accent swings are on, this defines he threshold for when
+    # If not zero AND accent swings are on, this defines the threshold for when
     # a swing is considered a slash. Unit is degrees per second per second.
     AccentSlashAccelerationThreshold=260.0
