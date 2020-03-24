@@ -24,7 +24,8 @@ The PIN is the pad wired to the button. Most of the time it will be one of these
     auxPin
     aux2Pin
 
-These symbolic names are mapped to numbers by the board config file which is normally included in the CONFIG_TOP section.
+These symbolic names are mapped to numbers by the proffieboard config file which is normally included in the CONFIG_TOP section.<br/>
+Button pins, data pins and rx/tx pins could all be used as buttons.
 
 The "name" is not very important, but is used to identify the button in error messages, top and commands.
 
