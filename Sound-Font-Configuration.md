@@ -22,6 +22,20 @@ This file name is made up of four main parts:
 ## Alternative font file naming
 Instead of font1/NameNNN.wav, you can also use font1/Name/NNN.wav, which lets you have more files and better organization. font1/Name/NameNNN.wav is also supported for compatibility with Igniter boards.
 
+## Font Search Paths.
+You can have ProffieOS look in multiple directories for font and animation files.
+Primarily, this is meant to make it easier to share files like "ccbegin" and "ccend" between fonts, but it can also be used for more advanced things, like adding different quotes to a font. 
+So how do you use this? Basically, you just specify a list of directories with a semicolon in between.
+
+So if your current preset says "font1", you could change it to "font1;common" to have it first search "font1", and any files found there will be used first. After that ProffieOS will search "common" and add any files not already found.
+A prime example of how this can be used is he "hero" font pack. You could have one "hero/font;hero/obiwan;common" preset, and another "hero/font;hero/luke;common" preset, without having to duplicate the files in the "hero/font" directory.
+<br/>Currently, the only limit on how many directories you can search is that the whole list of directories must be less than 127 characters.<br/>
+One caveat, you can't mix files with the same base name.
+Let's say hero/font contains preon01.wav. Even if hero/obiwan contains preon02.wav, it will not be used.
+The decision of which directory to use is done _once_ for all files with the same "name", individually for each numbered file. 
+
+**Note** that since this is a new feature, it will no be available in ProffieOS 3.x, it will be released in ProffieOS 4.x.
+
 ## Sound Effect Names
 The name part of the filename needs to be one that ProffieOS can recognize. Sounds can either be monophonic (Plecter) or polyphonic (Naigon Electronics) style. ProffieOS will automatically decide if a specific sound type is monophonic or polyphonic font based on the filename. Monophonic sounds will smoothly join with the hum when they are finished playing. Polyphonic sounds will automatically mix with the hum sound. Keep in mind that you cannot mix mono and polyphonic sounds for the same effect. For example, if you are using `clash`, you cannot use `clsh` as well. You can, however, mix for different effects. You could use `clash` alongside `blst` in the same font for example.
 
