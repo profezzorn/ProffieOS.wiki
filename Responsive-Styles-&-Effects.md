@@ -6,7 +6,16 @@ Defaults are included to make implementation as easy as adding just the COLOR or
 
 Example:
  
-> StylePtr<InOutHelper<Layers<BASE, ResponsiveClashL< COLOR >, ResponsiveBlastL< COLOR >, ResponsiveStabL< COLOR >, ResponsiveLockupL< COLOR >, ResponsiveDragL< COLOR >, ResponsiveLightningBlockL< COLOR >, ResponsiveMeltL< > >, OUT_MILLIS, IN_MILLIS, OFF_COLOR>>()
+> `StylePtr<InOutHelper<Layers<`
+`BASE, `
+`ResponsiveClashL< COLOR >, `
+`ResponsiveBlastL< COLOR >, `
+`ResponsiveStabL< COLOR >, `
+`ResponsiveLockupL< COLOR >, `
+`ResponsiveDragL< COLOR >, `
+`ResponsiveLightningBlockL< COLOR >, `
+`ResponsiveMeltL< > >, `
+`OUT_MILLIS, IN_MILLIS, OFF_COLOR>>()`
 
 Responsive Styles can also be mixed with Standard styles, you do not need to use only Responsive styles, however, you probably only want one version of any effect otherwise Layer order will control which shows or both may show and conflict if one is partial blade and one is full blade.
 
