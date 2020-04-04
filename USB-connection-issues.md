@@ -7,7 +7,7 @@ Here is how to check connected devices on...
 
 ## Windows 10
 
-Go to Settings->Devices or  Settings->Devices->Devices and Printers
+Go to Start Menu->Control Panel->Devices and Printers
 
 ## Windows 7
 
