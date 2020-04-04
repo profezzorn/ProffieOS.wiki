@@ -4,7 +4,7 @@ Make a preset in your config something like this:
 
      { "fontname", "",
      StylePtr<LengthFinder<>>(),
-     "Length\nFinder"},
+     "LengthFinder"},
 
 Upload.<br/>
 Turn saber on, goto that preset, enter Colorchange mode. This will light up exactly one led which moves as you rotate your hilt. It speaks the number of which led is lit up every 3 seconds or so. Rotate until the lit LED reaches the tip and then off the blade. <br/>
