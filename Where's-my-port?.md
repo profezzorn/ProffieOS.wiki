@@ -21,3 +21,5 @@ If it still doesn't work, it's possible that some other software has messed thin
 
 It's possible that usbser.sys lives in a different location, and that's probably fine.
 However, if you see "winusb.sys" or some completely different driver, you probably ran zadig on the wrong device at some point. Here is how you undo it: https://github.com/pbatard/libwdi/wiki/FAQ#Help_Zadig_replaced_the_driver_for_the_wrong_device_How_do_I_restore_it
+
+Here is a video that shows how to check and fix the serial port driver: https://www.youtube.com/watch?v=XgT8dq4rhPk
