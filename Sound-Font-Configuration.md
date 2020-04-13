@@ -23,7 +23,7 @@ This file name is made up of four main parts:
 Instead of font1/NameNNN.wav, you can also use font1/Name/NNN.wav, which lets you have more files and better organization. font1/Name/NameNNN.wav is also supported for compatibility with Igniter boards.
 
 ## Font Search Paths.
-You can have ProffieOS look in multiple directories for font and animation files.
+You can have ProffieOS look in multiple directories for font and animation files, as well as config.ini and smoothsw.ini files.
 Primarily, this is meant to make it easier to share files like "ccbegin" and "ccend" between fonts, but it can also be used for more advanced things, like adding different quotes to a font. 
 So how do you use this? Basically, you just specify a list of directories with a semicolon in between.
 
