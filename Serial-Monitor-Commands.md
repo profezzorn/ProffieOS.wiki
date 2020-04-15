@@ -1,6 +1,6 @@
 This is an incomplete list, but it contains some of the most useful commands you can use in the serial monitor.
 
-Note, many of these will not work if you have #define DSABLE_DIAGNOSTIC_COMMANDS in your config file.
+Note, many of these will not work if you have #define DISABLE_DIAGNOSTIC_COMMANDS in your config file.
 
 ## sdtest
 
