@@ -1,5 +1,7 @@
 This is an incomplete list, but it contains some of the most useful commands you can use in the serial monitor.
 
+Note, many of these will not work if you have #define DSABLE_DIAGNOSTIC_COMMANDS in your config file.
+
 ## sdtest
 
 Tests the speed of the sd card. From ProffieOS 3.x and forward, this will read all the files in the current
@@ -104,3 +106,7 @@ Reboot the board into bootloader mode.
 ##  scanid
 
 Have the board deactivate all current blades, check the BladeID and pick a BladeConfig [] array based on the new detected BladeID.
+
+##  whatison
+
+Shows all the wav players, whether they are currently on or off, and what is loaded into each of them.
