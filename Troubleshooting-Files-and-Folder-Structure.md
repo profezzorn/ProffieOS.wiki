@@ -39,9 +39,9 @@ Or, if you have multiple versions of ProffieOS for each saber (like I do):
 C:\Users\Hubbe\Documents\Lightsabers\Graflex\ProffieOS-2.8\ProffieOS\ProffieOS.ino
 
 Let's say you currently have everything contained in a folder named ProffieOS-2.8
- and you try top open the ProffieOS.ino file in Arduino.
+ and you try to open the ProffieOS.ino file in Arduino.
 
-![](https://i.imgur.com/p0fvnj7.jpg)
+![](https://i.imgur.com/UIWu7z9.jpg)
 
 You get a message saying "The file "ProffieOS.ino" needs to be inside a sketch folder named "ProffieOS". Create this folder, move the file, and continue?"
 
