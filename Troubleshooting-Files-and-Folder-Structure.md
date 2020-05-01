@@ -7,7 +7,7 @@ So the paths to these files would look like this in Windows:
 >C:\Users\Fredrik\Desktop\ProffieOS\config\my_saber_config.h
 
 Or graphically in MacOS:
-![](https://i.imgur.com/jYuyCkf.jpg)
+![](https://i.imgur.com/UIWu7z9.jpg)
 
 
 Longer detailed version:
