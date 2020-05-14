@@ -24,8 +24,8 @@ Templates (only COLOR is required to implement - all values are defaulted for si
 ### ResponsiveLockupL<LOCKUP COLOR, TRANSITION1, TRANSITION2, TOP, BOTTOM, SIZE>
 Implements LocalizedLockup that will move based on the angle of the blade
 * TRANSITION1 & TRANSITION2 = transition Begin & End
-* TOP = uppermost lockup position limit, BOTTOM = lowermost lockup position limit, 32768 = tip, 0 = hilt
-* SIZE controls LOCKUP area size 0 ~ 32768
+* TOP = uppermost lockup position limit, BOTTOM = lowermost lockup position limit, Int<32768> = tip, Int<0> = hilt
+* SIZE controls LOCKUP area size Int<0> ~ Int<32768>
 
 ### ResponsiveDragL<DRAG COLOR, TRANSTION1, TRANSITION2, SIZE1, SIZE2>
 Implements Drag that will increase or decrease in size based on turning hilt
@@ -45,15 +45,15 @@ Implements hybrid Force Lightning Block with animation, intensity responds to tu
 ### ResponsiveClashL<CLASH COLOR, TRANSITION1, TRANSITION2, TOP, BOTTOM, SIZE>
 Implements LocalizedClash effect that mimics ResponsiveLockup location and size (unless changed by user)
 * TRANSITION1 & TRANSITION2 = transition Begin & End
-* TOP = uppermost Clash position limit, BOTTOM = lowermost Clash position limit, 32768 = tip, 0 = hilt
-* SIZE controls Clash area size 0 ~ 32768
+* TOP = uppermost Clash position limit, BOTTOM = lowermost Clash position limit, Int<32768> = tip, Int<0> = hilt
+* SIZE controls Clash area size Int<0> ~ Int<32768>
 
 ### ResponsiveBlastL<BLAST COLOR, FADEOUT_MS, WAVE_SIZE, WAVE_SPEED, TOP, BOTTOM, EFFECT>
 Implements Blast effect that will move based on angle of the blade instead of random location Blast will impact and disperse along the blade from original position
 * FADE = fade time ms
 * WAVE_SIZE = size
 * WAVE MS = speed ms
-* TOP = uppermost Blast position limit, BOTTOM = lowermost Blast position limit, 32768 = tip, 0 = hilt
+* TOP = uppermost Blast position limit, BOTTOM = lowermost Blast position limit, Int<32768> = tip, Int<0> = hilt
 * EFFECT = effect type, defaults to EFFECT_BLAST
 
 ### ResponsiveBlastWaveL<BLAST COLOR, FADEOUT_MS, WAVE_SIZE, WAVE_SPEED, TOP, BOTTOM, EFFECT>
@@ -61,18 +61,18 @@ Implements Blast effect that will move based on angle of the blade instead of ra
 * FADE = fade time ms
 * WAVE_SIZE = size
 * WAVE MS = speed ms
-* TOP = uppermost Blast position limit, BOTTOM = lowermost Blast position limit, 32768 = tip, 0 = hilt
+* TOP = uppermost Blast position limit, BOTTOM = lowermost Blast position limit, Int<32768> = tip, Int<0> = hilt
 * EFFECT = effect type, defaults to EFFECT_BLAST
 
 ### ResponsiveBlastFadeL<BLAST COLOR, SIZE, FADE, TOP, BOTTOM, EFFECT>
 Implements Blast effect that will move based on angle of the blade instead of random location Blast will impact and Fade in position
 * SIZE controls blast size bump 0 ~ 32768
 * FADE = fade time ms
-* TOP = uppermost Blast position limit, BOTTOM = lowermost Blast position limit, 32768 = tip, 0 = hilt
+* TOP = uppermost Blast position limit, BOTTOM = lowermost Blast position limit, Int<32768> = tip, Int<0> = hilt
 * EFFECT = effect type, defaults to EFFECT_BLAST
 
 ### ResponsiveStabL<STAB COLOR, TRANSITION1, TRANSITION2, SIZE1, SIZE2>
 Stab effect
 Implements Stab effect that will change in size based on angle of the blade
 * TRANSITION1 & TRANSITION2 = transition Begin & End
-* SIZE1 & SIZE2 control Stab area limits for BladeAngle, 0 ~ 32768
+* SIZE1 & SIZE2 control Stab area limits for BladeAngle, Int<0> ~ Int<32768>
