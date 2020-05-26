@@ -11,6 +11,10 @@ font, then present an average speed and a histogram of how long it took to read 
 
 Like the "sdtest" command, but reads every file on the SD card, this can take a while.
 
+## set_volume xxxx
+
+Sets the current volume of the board. Overrides the value uploaded in your config.h file
+
 ## beep
 
 Plays a few beeps, great for testing if your speaker is working.
