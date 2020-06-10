@@ -34,7 +34,7 @@ One caveat, you can't mix files with the same base name.
 Let's say hero/font contains preon01.wav. Even if hero/obiwan contains preon02.wav, it will not be used.
 The decision of which directory to use is done _once_ for all files with the same "name", individually for each numbered file. 
 
-**Note** that since this is a new feature, it will no be available in ProffieOS 3.x, it will be released in ProffieOS 4.x.
+**Note** This feature is only available in ProffieOS 4.x. and later.
 
 ## Sound Effect Names
 The name part of the filename needs to be one that ProffieOS can recognize. Sounds can either be monophonic (Plecter) or polyphonic (Naigon Electronics) style. ProffieOS will automatically decide if a specific sound type is monophonic or polyphonic font based on the filename. Monophonic sounds will smoothly join with the hum when they are finished playing. Polyphonic sounds will automatically mix with the hum sound. Keep in mind that you cannot mix mono and polyphonic sounds for the same effect. For example, if you are using `clash`, you cannot use `clsh` as well. You can, however, mix for different effects. You could use `clash` alongside `blst` in the same font for example.
