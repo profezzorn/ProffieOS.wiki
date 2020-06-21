@@ -13,6 +13,7 @@
   * [LED Configuration](LED-configuration)
   * [LED Channel Selection](LED-channel-selection)
   * [Smoothswing Configuration](smoothsw.ini)
+  * [Presets.ini customization](Editing-presets.ini-by-hand)
 ## Troubleshooting
   * [ProffieOS Upload Issues](Is-it-uploading%3F)
   * [Compile Errors](It-doesn't-compile-and-I-don't-know-why)
