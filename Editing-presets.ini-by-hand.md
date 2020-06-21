@@ -1,5 +1,7 @@
 Ok folks, so here is how you can use the ini files stored on the SD card to update your installed fonts and blade presets.
 
+IMPORTANT: to use presets.ini, you have to flash the saber with the #define SAVE_STATE in your config file, so the saber knows to look at the SD card for preset information.
+
 first, open your presets.ini on the SD card. It has a very basic structure:
 
 First line is the 'installed date,' which is when the saber was last programmed
