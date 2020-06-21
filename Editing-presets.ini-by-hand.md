@@ -5,7 +5,7 @@ first, open your presets.ini on the SD card. It has a very basic structure:
 First line is the 'installed date,' which is when the saber was last programmed
 Then we have blocks of statements that look like this:
 
-`new_preset
+``new_preset
 
 font=TFAFlex
 
