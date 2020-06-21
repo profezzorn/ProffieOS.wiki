@@ -2,7 +2,7 @@ Ok folks, so here is how you can use the ini files stored on the SD card to upda
 
 IMPORTANT: to use presets.ini, you have to flash the saber with the #define SAVE_STATE in your config file, so the saber knows to look at the SD card for preset information.
 
-first, open your presets.ini on the SD card. It has a very basic structure:
+First, open your presets.ini on the SD card using a text editor like Notepad ++ on PC or Preview on Mac. It has a very basic structure:
 
 First line is the 'installed date,' which is when the saber was last programmed
 Then we have blocks of statements that look like this:
@@ -33,7 +33,7 @@ So for this saber, the config file entry for this preset looks like this:
 
 So you can see how the config file entry matches what we see in the presets.ini style statements: builtin style, entry 0 (the first entry) and blade style 1 / 2
 
-You will see several of these blocks, corresponding to the number of presets in your config file. At the end of the file, there is a single line with the word 'end' which tells the saber that there are no more presets to use.
+You will see several of these blocks, corresponding to the number of presets in your config file. At the end of the file, there is a single line with the word `end` which tells the saber that there are no more presets to use.
 
 Now, if you want to alter your presets, you can change any of the lines in the block that describe a preset AND you can add new blocks. Here's how we would change this preset to use a new font:
 
@@ -99,7 +99,7 @@ You could even use a blade style from one preset and a crystal chamber style fro
 
 `variation=23299`
 
-So as you can see, the presets.ini can be modified by editing a couple lines and totally change how that preset functions when the saber is used. You can also insert as many preset blocks as you like, so long as they reference the blade styles in your config file and there is a single line at the end of presets.ini with the word 'end' to tell the saber that the list of presets is finished.
+So as you can see, the presets.ini can be modified by editing a couple lines and totally change how that preset functions when the saber is used. You can also insert as many preset blocks as you like, so long as they reference the blade styles in your config file and there is a single line at the end of presets.ini with the word `end` to tell the saber that the list of presets is finished.
 
 For anyone struggling with 'running out of memory' or if you want to tinker with the saber without reflashing, take a look at the presets.ini file and try out some modifications. You can add fonts and tracks to the SD card and update your saber to use those fonts without reflashing, or re-order/increase/decrease your presets list without ever needing to open Arduino.
 
