@@ -72,3 +72,5 @@ So as you can see, the presets.ini can be modified by editing a couple lines and
 For anyone struggling with 'running out of memory' or if you want to tinker with the saber without reflashing, take a look at the presets.ini file and try out some modifications. You can add fonts and tracks to the SD card and update your saber to use those fonts without reflashing, or re-order/increase/decrease your presets list without ever needing to open Arduino.
 
 If for some reason you mess up the file, the saber will read from the backup .tmp file and boot up normally.
+
+Of course, if you prefer to use a UI to do all of these changes, you can use the [[WebUSB]] interface.
