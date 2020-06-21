@@ -20,6 +20,7 @@ Configuration/Programming instructions:
 * [[How to use it]]
 * [[WebUSB]]
 * [[Button Actions: making your own prop file]]
+* [[Editing-presets.ini-by-hand]]
 
 Configuration/Programming troubleshooting:
 * [[Is it uploading?]]
