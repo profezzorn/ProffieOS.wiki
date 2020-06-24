@@ -19,3 +19,7 @@ to your config file. Note that this define is only available in ProffieOS 3.x an
 
 ### Reduce number of presets, or use simpler styles.
 If all else fails, you'll need to reduce the number of presets you use, or use less complicated blade styles.
+
+### Use the same, or similar style for multiple presets
+Using the same style multiple times in your config file uses no extra memory. This means that you can have multiple presets, with different fonts and tracks, but with identical blade styles, and it will use very little memory. Since ProffieOS 4.x, this short of memory saving also applies when making minor changes, like changing the base color of a blade. Basically: Having similar blade styles, but with different colors uses less memory than having unique blade styles for each preset.
+
