@@ -54,12 +54,7 @@ A missing comma at the end of a blade style error can look like this:
 The pointer is indicating the first character of the second blade style. Here, you should look for what’s wrong just before this character.
 In this case, even though the compiler says it was looking for a bracket, it was actually a missing comma after the first blade style as seen here: 
 
-```
-17  { "JediFont", "tracks/GoodGuys.wav",
-18	StylePtr<Cylon<SpringGreen,5,5,DeepSkyBlue,5,50,200>>()
-19	StylePtr<InOutHelper<DeepSkyBlue,100,100>>(),
-20  ”jedi" }, 
-```
+![](https://i.imgur.com/LYWsEqI.jpg)
 
 This is a case where the compiler got to the end of the first style and found no comma, so it assumed it was the end of the preset, and expected a closing bracket }<br>
 
