@@ -25,17 +25,19 @@ This is another reason I highly suggest using SublimeText instead, as it uses pr
 
 Here's an example:<br>
 
-`{ "KyberTROS", "tracks/TwoThemes.wav”,`<br>
+```{ "KyberTROS", "tracks/TwoThemes.wav”,```
 
 Notice the last quotation mark is fancy/italicized.
 
 Hard to catch, but nonetheless it is the problem.
-Here's what the error would look like:
+Here's what the error would look like:<br>
 
-`In file included from /User/Desktop/ProffieOS/ProffieOS.ino:556:0:`<br>
-`sketch/config/my_config.h:17:1: error: missing terminating " character`<br>
- `{ "KyberTROS", "tracks/TwoThemes.wav”,`<br>
- `^`
+```
+In file included from /User/Desktop/ProffieOS/ProffieOS.ino:556:0:
+sketch/config/my_config.h:17:1: error: missing terminating " character
+ { "KyberTROS", "tracks/TwoThemes.wav”,
+ ^
+```
 
 If you look, you can see that it didn’t like something about the file my_config.h, line 17, character 1, and in this case that’s the opening bracket. Now this is not a great example because the problem lies AFTER the reported character, but this happens, and sometimes you need to look before AND after the little pointer to see what’s wrong, but it’s always close by. 
 However, in this case, it DOES tell you in plain English that there’s a missing terminating " character. That’s because the ” is not the same as " . 
@@ -47,26 +49,32 @@ Alternately, selecting the whole body of the file and Make Plain Text should wor
 ## Example for the next few sections:
 A config file named my_config.h that contains 2 blades, therefore 2 blade styles per preset. Here’s the preset:
 
-`17  { "JediFont", "tracks/GoodGuys.wav",`<br>
-`18	StylePtr<Cylon<SpringGreen,5,5,DeepSkyBlue,5,50,200>>(),`<br>
-`19	StylePtr<InOutHelper<DeepSkyBlue,100,100>>(),`<br>
-`20  ”jedi" }, `<br>
+```
+17  { "JediFont", "tracks/GoodGuys.wav",
+18	StylePtr<Cylon<SpringGreen,5,5,DeepSkyBlue,5,50,200>>(),
+19	StylePtr<InOutHelper<DeepSkyBlue,100,100>>(),
+20  ”jedi" }, 
+```
 
 # **Missing comma after a blade style:**
 
 A missing comma at the end of a blade style error can look like this:
 
-`In file included from /User/Desktop/ProffieOS/ProffieOS.ino:556:0:`<br>
-`sketch/config/my_config.h:19:2: error: expected '}' before 'StylePtr'`<br>
-  `StylePtr<InOutHelper<DeepSkyBlue,100,100>>(),`<br>
-  `^`<br>
+```
+In file included from /User/Desktop/ProffieOS/ProffieOS.ino:556:0:
+sketch/config/my_config.h:19:2: error: expected '}' before 'StylePtr'
+  StylePtr<InOutHelper<DeepSkyBlue,100,100>>(),
+  ^
+```
 The pointer is indicating the first character of the second blade style. Here, you should look for what’s wrong just before this character.
 In this case, even though the compiler says it was looking for a bracket, it was actually a missing comma after the first blade style as seen here: 
 
-`17  { "JediFont", "tracks/GoodGuys.wav",`<br>
-`18	StylePtr<Cylon<SpringGreen,5,5,DeepSkyBlue,5,50,200>>()`<br>
-`19	StylePtr<InOutHelper<DeepSkyBlue,100,100>>(),`<br>
-`20  ”jedi" }, `<br>
+```
+17  { "JediFont", "tracks/GoodGuys.wav",
+18	StylePtr<Cylon<SpringGreen,5,5,DeepSkyBlue,5,50,200>>()
+19	StylePtr<InOutHelper<DeepSkyBlue,100,100>>(),
+20  ”jedi" }, 
+```
 
 This is a case where the compiler got to the end of the first style and found no comma, so it assumed it was the end of the preset, and expected a closing bracket }<br>
 
@@ -74,21 +82,26 @@ This is a case where the compiler got to the end of the first style and found no
 
 An extra > error usually looks like this:
 
-`In file included from /User/Desktop/ProffieOS/ProffieOS.ino:556:0:`<br>
-`sketch/config/my_config.h:18:57: error: expected primary-expression before ')' token`<br>
-  `StylePtr<Cylon<SpringGreen,5,5,DeepSkyBlue,5,50,200>>>(),`<br>
-                                                        ` ^`
+```
+In file included from /User/Desktop/ProffieOS/ProffieOS.ino:556:0:
+sketch/config/my_config.h:18:57: error: expected primary-expression before ')' token
+  StylePtr<Cylon<SpringGreen,5,5,DeepSkyBlue,5,50,200>   >   >(),
+                                                               ^
+```
 The pointer is indicating a StylePtr’s close, but that’s because the compiler got to that and said…whut?? 
-The problem here is that there’s an extra > before it at the end of the style (I bolded it for visibility) and it’s messing up the order of things.
+The problem here is that there’s an extra > before it at the end of the style (I spaced it out for visibility) and it’s messing up the order of things.
 If you read the file line and character number, you’ll see it’s line 18, character 57, which is indeed the extra >.
 
 Conversely, a MISSING > at the end of the same style, so StylePtr<Cylon<SpringGreen,5,5,DeepSkyBlue,5,50,200>(),     
 makes this error:
 
-`In file included from /User/Desktop/ProffieOS/ProffieOS.ino:556:0:`<br>
-`sketch/config/my_config.h:19:45: error: call to non-constexpr function 'StyleFactory* StylePtr() [with STYLE = Layers<Rgb<0, 135, 255>, AlphaL<Rgb<0, 0, 0>, InOutHelperF<InOutFuncX<Int<100>, Int<100> >, true> > >]'`<br>
-  `StylePtr<InOutHelper<DeepSkyBlue,100,100>>(),`<br>
-                                             `^`<br>
+```
+In file included from /User/Desktop/ProffieOS/ProffieOS.ino:556:0:
+sketch/config/my_config.h:19:45: error: call to non-constexpr function 'StyleFactory* StylePtr() [with STYLE = Layers<Rgb<0, 135, 255>, AlphaL<Rgb<0, 0, 0>, InOutHelperF<InOutFuncX<Int<100>, Int<100> >, true> > >]'
+  StylePtr<InOutHelper<DeepSkyBlue,100,100>>(),
+                                             ^
+```
+
 Notice how now the pointer is indicating a StylePtr’s close again, but THIS time, it’s at the NEXT style’s ending on line 19.
 The missing closing > for the first style’s Cylon effect has thrown off the correct formatting, and the compiler thought the whole next line was still part of the first style.
 
@@ -96,11 +109,16 @@ The missing closing > for the first style’s Cylon effect has thrown off the co
 
 The error should be pretty clear about this, just look at the thing it’s telling you “was not declared in this scope”, for example, an extra e in Green seen here:
 
-`In file included from /User/Desktop/ProffieOS/ProffieOS.ino:556:0:`<br>
-`sketch/config/my_config.h:18:17: error: 'SpringGreeen' was not declared in this scope`<br>
-  `StylePtr<Cylon<SpringGreeen,5,5,DeepSkyBlue,5,50,200>>(),`<br>
-                 `^`<br>
+```
+In file included from /User/Desktop/ProffieOS/ProffieOS.ino:556:0:
+sketch/config/my_config.h:18:17: error: 'SpringGreeen' was not declared in this scope
+  StylePtr<Cylon<SpringGreeen,5,5,DeepSkyBlue,5,50,200>>(),
+                 ^
+```
 # **Wrong Board version Selected:**
 
-`#error Please select Proffieboard V2 in Tools->Board`<br>
+```C++
+#error Please select Proffieboard V2 in Tools->Board
+```
+
 Self explainitory.
