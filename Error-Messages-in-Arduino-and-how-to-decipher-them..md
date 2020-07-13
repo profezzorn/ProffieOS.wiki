@@ -32,12 +32,7 @@ Notice the last quotation mark is fancy/italicized.
 Hard to catch, but nonetheless it is the problem.
 Here's what the error would look like:<br>
 
-```
-In file included from /User/Desktop/ProffieOS/ProffieOS.ino:556:0:
-sketch/config/my_config.h:17:1: error: missing terminating " character
- { "KyberTROS", "tracks/TwoThemes.wav”,
- ^
-```
+![](https://i.imgur.com/tgOexmZ.jpg)
 
 If you look, you can see that it didn’t like something about the file my_config.h, line 17, character 1, and in this case that’s the opening bracket. Now this is not a great example because the problem lies AFTER the reported character, but this happens, and sometimes you need to look before AND after the little pointer to see what’s wrong, but it’s always close by. 
 However, in this case, it DOES tell you in plain English that there’s a missing terminating " character. That’s because the ” is not the same as " . 
@@ -49,23 +44,13 @@ Alternately, selecting the whole body of the file and Make Plain Text should wor
 ## Example for the next few sections:
 A config file named my_config.h that contains 2 blades, therefore 2 blade styles per preset. Here’s the preset:
 
-```
-17  { "JediFont", "tracks/GoodGuys.wav",
-18	StylePtr<Cylon<SpringGreen,5,5,DeepSkyBlue,5,50,200>>(),
-19	StylePtr<InOutHelper<DeepSkyBlue,100,100>>(),
-20  ”jedi" }, 
-```
+![](https://i.imgur.com/bpGVHPZ.jpg)
 
 # **Missing comma after a blade style:**
 
 A missing comma at the end of a blade style error can look like this:
 
-```
-In file included from /User/Desktop/ProffieOS/ProffieOS.ino:556:0:
-sketch/config/my_config.h:19:2: error: expected '}' before 'StylePtr'
-  StylePtr<InOutHelper<DeepSkyBlue,100,100>>(),
-  ^
-```
+![](https://i.imgur.com/PrWvY4I.jpg)
 The pointer is indicating the first character of the second blade style. Here, you should look for what’s wrong just before this character.
 In this case, even though the compiler says it was looking for a bracket, it was actually a missing comma after the first blade style as seen here: 
 
