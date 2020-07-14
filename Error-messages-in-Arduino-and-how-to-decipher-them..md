@@ -10,42 +10,6 @@ It could also be pointing at a Closing bracket that it came to without having re
 In that case, back at the beginning of a section, a preset, or higher up in the config, there's a missing opening bracket somewhere. In other words, it's missing it's paired bracket and it's saying....close? Close what? Nothing told me to open (missing open bracket)
 
 
-
-# **Weird Unicode character errors :**
-
-The error message will say  something like: " error: stray '\342' ", or “stray '\200' ", or “stray '\234' "
-
-It seems that lately this is mostly a specific problem encountered by using a newer MacOS version of Textedit, but it could happen to anyone, including even straight copy/pasting from the Proffieboard Configurator page or using Windows Notepad.
-
-Everything will appear fine in your config file on the surface, but this error means it contains one or more stylized characters, like fancy quotation marks, italicized looking brackets etc... that are not valid characters to the Arduino compiler.
-
-The fix is to delete the offending character(s) and retype them. Sometimes it can even be a return character (invisible) so deleting back to the last character in the previous line and typing a new return sometimes is needed.
-That being said, you need to make sure your text editing software is set to PLAIN TEXT. In MacOS's Textedit, this option has changed defaults lately, so go to the menubar>Format>Make Plain Text before re-typing the characters. 
-This is another reason I highly suggest using SublimeText instead, as it uses proper unicode for coding, numbered lines, is color coded, and can even "spell-check" your code using linting if you want.
-
-Here's an example:<br>
-
-```{ "KyberTROS", "tracks/TwoThemes.wav”,```
-
-Notice the last quotation mark is fancy/italicized.
-
-Hard to catch, but nonetheless it is the problem.
-Here's what the error would look like:<br>
-
-```
-In file included from /User/Desktop/ProffieOS/ProffieOS.ino:556:0:
-sketch/config/my_config.h:17:1: error: missing terminating " character
- { "KyberTROS", "tracks/TwoThemes.wav”,
- ^
-```
-
-If you look, you can see that it didn’t like something about the file my_config.h, line 17, character 1, and in this case that’s the opening bracket. Now this is not a great example because the problem lies AFTER the reported character, but this happens, and sometimes you need to look before AND after the little pointer to see what’s wrong, but it’s always close by. 
-However, in this case, it DOES tell you in plain English that there’s a missing terminating " character. That’s because the ” is not the same as " . 
-So there’s your problem. 
-Delete the fancy/italicized weird Unicode ” with a nice plain text " , save the file, and then try Verify again.
-Alternately, selecting the whole body of the file and Make Plain Text should work as well (shift+cmd+F in MacOS Textedit)
-
-
 ## Example for the next few sections:
 A config file named my_config.h that contains 2 blades, therefore 2 blade styles per preset. Here’s the preset:
 
@@ -120,3 +84,41 @@ sketch/config/my_config.h:18:17: error: 'SpringGreeen' was not declared in this 
 ```
 
 Self explainitory.
+
+
+
+# **Weird Unicode character errors :**
+
+The error message will say  something like: " error: stray '\342' ", or “stray '\200' ", or “stray '\234' "
+
+It seems that lately this is mostly a specific problem encountered by using a newer MacOS version of Textedit, but it could happen to anyone, including even straight copy/pasting from the Proffieboard Configurator page or using Windows Notepad.
+
+Everything will appear fine in your config file on the surface, but this error means it contains one or more stylized characters, like fancy quotation marks, italicized looking brackets etc... that are not valid characters to the Arduino compiler.
+
+The fix is to delete the offending character(s) and retype them. Sometimes it can even be a return character (invisible) so deleting back to the last character in the previous line and typing a new return sometimes is needed.
+That being said, you need to make sure your text editing software is set to PLAIN TEXT. In MacOS's Textedit, this option has changed defaults lately, so go to the menubar>Format>Make Plain Text before re-typing the characters. 
+This is another reason I highly suggest using SublimeText instead, as it uses proper unicode for coding, numbered lines, is color coded, and can even "spell-check" your code using linting if you want.
+
+Here's an example:<br>
+
+```{ "KyberTROS", "tracks/TwoThemes.wav”,```
+
+Notice the last quotation mark is fancy/italicized.
+
+Hard to catch, but nonetheless it is the problem.
+Here's what the error would look like:<br>
+
+```
+In file included from /User/Desktop/ProffieOS/ProffieOS.ino:556:0:
+sketch/config/my_config.h:17:1: error: missing terminating " character
+ { "KyberTROS", "tracks/TwoThemes.wav”,
+ ^
+```
+
+If you look, you can see that it didn’t like something about the file my_config.h, line 17, character 1, and in this case that’s the opening bracket. Now this is not a great example because the problem lies AFTER the reported character, but this happens, and sometimes you need to look before AND after the little pointer to see what’s wrong, but it’s always close by. 
+However, in this case, it DOES tell you in plain English that there’s a missing terminating " character. That’s because the ” is not the same as " . 
+So there’s your problem. 
+Delete the fancy/italicized weird Unicode ” with a nice plain text " , save the file, and then try Verify again.
+Alternately, selecting the whole body of the file and Make Plain Text should work as well (shift+cmd+F in MacOS Textedit)
+
+
