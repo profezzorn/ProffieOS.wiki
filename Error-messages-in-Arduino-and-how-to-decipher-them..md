@@ -5,7 +5,7 @@ If the first one gets repaired, all the others will not occur.
 
 Fortunately, Arduino error messages indicate a line number AND character number in the message, AND give you a little caret symbol underneath one of the characters. (little upward pointing arrow, pointing at a character).
 Understand that it is not necessarily pointing at the problem, but is actually pointing at the part of the code it "choked" on. 
-So for example, if it was pointing at a closing bracket at the end of a preset, the problem likely a PREVIOUS character, like a missing or extra comma in the line before.
+So for example, if it was pointing at a closing bracket at the end of a preset, the problem is likely a PREVIOUS character, like a missing or extra comma in the line before.
 It could also be pointing at a Closing bracket that it came to without having read an Opening bracket first. 
 In that case, back at the beginning of a section, a preset, or higher up in the config, there's a missing opening bracket somewhere. In other words, it's missing it's paired bracket and it's saying....close? Close what? Nothing told me to open (missing open bracket)
 
