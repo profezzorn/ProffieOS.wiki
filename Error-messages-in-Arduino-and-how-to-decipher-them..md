@@ -83,7 +83,7 @@ sketch/config/my_config.h:18:17: error: 'SpringGreeen' was not declared in this 
 #error Please select Proffieboard V2 in Tools->Board
 ```
 
-Self explainitory.
+Self explanatory.
 
 
 
