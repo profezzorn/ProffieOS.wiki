@@ -9,6 +9,15 @@ So for example, if it was pointing at a closing bracket at the end of a preset, 
 It could also be pointing at a Closing bracket that it came to without having read an Opening bracket first. 
 In that case, back at the beginning of a section, a preset, or higher up in the config, there's a missing opening bracket somewhere. In other words, it's missing it's paired bracket and it's saying....close? Close what? Nothing told me to open (missing open bracket)
 
+# **Incorrect number of blade styles in preset**
+You have to have a blade style for every "blade" defined in the Bladeconfig section at the bottom of your config file.
+If you have 3 blades (a main blade, a crystal chamber LED, and another LED pixel accent for example), then there needs to be 3 blade styles in each preset.
+This error, pointing to the last closing bracket of the CONFIG_PRESETS section usually indicates you have a preset with too little or too many styles.
+```
+error: cannot convert 'const char*' to 'StyleFactory*' in initialization
+ };
+ ^
+```
 
 ## Example for the next few sections:
 A config file named my_config.h that contains 2 blades, therefore 2 blade styles per preset. Here’s the preset:
