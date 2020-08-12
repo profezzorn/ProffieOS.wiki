@@ -144,6 +144,10 @@ Start with the volume used last
 
     #define SAVE_VOLUME
 
+From OS4.7 onward after uploading all .INI file will be deleted, which may contain some alteration to you presets from colorcahngemode, volume etc.
+To retain this additional information even after re-flashing of you ProffieOS use;
+
+    #define KEEP_SAVEFILES_WHEN_PROGRAMMING
 
 
 
