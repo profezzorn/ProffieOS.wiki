@@ -14,8 +14,13 @@ To make non-looped animations, save each animation frame as it's own image, then
 
 On windows, this can be done with the "copy" command, like so:
 
-     copy /b ?.bmp font.pbm
+     copy /b ?.bmp font.pbm 
 
-Note that the imagemagic "convert" program can do this for you. You can directly convert an mp4 file into a pbm animation by using:
+Note that the Imagemagik "convert" program can do this for you. You can directly convert an mp4 file into a pbm animation by using:
 
     convert file.mp4 font.pbm
+
+To convert multiple .bmp files to one long animated vertical strip, use -append: (? is a wildcard, but is # of character specific)
+
+    convert -append ????.bmp font.bmp
+    
