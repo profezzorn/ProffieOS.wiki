@@ -149,5 +149,35 @@ To retain this additional information even after re-flashing of you ProffieOS us
 
     #define KEEP_SAVEFILES_WHEN_PROGRAMMING
 
+If your board is not mounted at 90 degree angles to the hilt, you can use this define
 
+    #define ORIENTATION_ROTATION X,Y,Z
+
+The X, Y and Z are floating point numbers which specify how many degrees to rotate all measurements.
+
+OS5.x defines:
+
+Add an RFID reader. To configure the RFID reader, you will need an RFID_Commands array in the [[CONFIG_PRESETS]] section.
+
+    #define RFID_SERIAL Serial3
+
+To calibrate your touch buttons, you can temporarily add this to your config to have ProffieOS say the touch values out loud. Can be confusing if you have more than one touch button. If you have more than one, calibrate one at a time and comment out the rest temporarily.
+
+    #define SPEAK_TOUCH_VALUES
+
+This enables I2S output, Data3 is SCK, Data4 is FS and Button2/aux is DATA
+
+    #define ENABLE_I2S_OUT
+
+This enables SPDIF output. The SPDIF signal will come out at 3.3 volts on Button2/AUX.
+
+    #define ENABLE_SPDIF_OUT
+
+If you use ENABLE_I2S_OUT or ENABLE_SPDIF_OUT, you can control the volume with this define:
+
+    #define LINE_OUT_VOLUME 2000
+
+The default is 2000. If you want the line out volume to follow the master volume, you do:
+
+    #define LINE_OUT_VOLUME dynamic_mixer.get_volume()
 
