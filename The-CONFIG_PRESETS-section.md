@@ -64,10 +64,10 @@ In this example, the Blade ID is used to select between the red and blue presets
 If you have RFID_SERIAL in [[the CONFIG_TOP section]], then you will also need to have a RFID_Commands array, which could look like this:
 
     RFID_Command RFID_Commands[] = {
-      { 0x0000000C04ULL /* green */, "change_preset", "0" },
-      { 0x09003A8CDCULL,             "change_preset", "1" },
+      { 0x0000000C04ULL,    "change_preset", "0" },
+      { 0x09003A8CDCULL,    "change_preset", "1" },
     };
 
-This will change preset to 0 when the RFID reader sees a green crystal, change to preset 1 when it sees something with a card ID of 3a8cdc. Any serial monitor command can be used.
+This will change preset to 0 when the RFID reader sees card with ID C04 (which happens to be a green crystal) and change to preset 1 when it sees something with a card ID of 3a8cdc. Any serial monitor command can be used.
 
 
