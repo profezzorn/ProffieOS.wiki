@@ -144,6 +144,8 @@ Start with the volume used last
 
     #define SAVE_VOLUME
 
+# ProffieOS 4.x defines
+
 From OS4.7 onward after uploading all .INI file will be deleted, which may contain some alteration to you presets from colorcahngemode, volume etc.
 To retain this additional information even after re-flashing of you ProffieOS use;
 
@@ -155,7 +157,7 @@ If your board is not mounted at 90 degree angles to the hilt, you can use this d
 
 The X, Y and Z are floating point numbers which specify how many degrees to rotate all measurements.
 
-OS5.x defines:
+# ProffieOS 5.x defines:
 
 Add an RFID reader. To configure the RFID reader, you will need an RFID_Commands array in [[the CONFIG_PRESETS section]].
 
