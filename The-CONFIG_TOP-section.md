@@ -55,6 +55,10 @@ This define enables the OLED display code.
 
     #define ENABLE_SSD1306
 
+This code will flip the OLED displayed content 180 degrees.
+
+    #define OLED_FLIP_180
+
 This code makes it possible to use the same power pins for multiple blades. Note that this is currently EXPERIMENTAL code and may not work properly.
 
     #define SHARED_POWER_PINS
