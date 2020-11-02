@@ -49,4 +49,5 @@ ProffieOSSlashAccelerationThreshold=260
 # per second for non-looped animations. For looped animations, the
 # frame rate will be set so that the loop takes one second.
 ProffieOSAnimationFrameRate=0.0
+
 ```
