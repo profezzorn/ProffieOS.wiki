@@ -50,4 +50,23 @@ ProffieOSSlashAccelerationThreshold=260
 # frame rate will be set so that the loop takes one second.
 ProffieOSAnimationFrameRate=0.0
 
+# For OLED displays, the time a static BMP or loop will play when saber is off
+ProffieOSFontImageDuration=5000.0
+
+# For OLED displays, the time an on.bmp will play
+ProffieOSOnImageDuration=5000.0
+
+# For OLED displays, the time a blst.bmp will play
+ProffieOSBlastImageDuration=1000.0
+
+# For OLED displays, the time a clsh.bmp will play
+ProffieOSClashImageDuration=500.0
+
+# For OLED displays, the time a force.bmp will play
+ProffieOSForceImageDuration=1000.0
+
+# If #define ENABLE_SPINS is defined. Number of degrees the blade must travel while staying above the
+# swing threshold in order to trigger a spin sound.  Default is 360 or
+# one full rotation.
+ProffieOSSpinDegrees=360.0
 ```
