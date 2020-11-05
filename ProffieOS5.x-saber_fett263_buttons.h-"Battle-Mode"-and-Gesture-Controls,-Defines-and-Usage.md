@@ -223,6 +223,7 @@ To enable gesture controlled Force Push full time, (will use push.wav or force.w
 
 
 **### #define FETT263_FORCE_PUSH_LENGTH 5**
+
 Allows for adjustment to Push gesture length in millis needed to trigger Force Push
 Recommended range 1 ~ 10, 1 = shortest, easiest to trigger, 10 = longest
 
