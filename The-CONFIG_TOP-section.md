@@ -72,8 +72,13 @@ If your board is installed in a different orientation than normal, you may need 
     #define ORIENTATION ORIENTATION_SERIAL_TOWARDS_BLADE
     #define ORIENTATION ORIENTATION_TOP_TOWARDS_BLADE
     #define ORIENTATION ORIENTATION_BOTTOM_TOWARDS_BLADE
-
 Note that SERIAL/SDA towards blade was meant for TeensySabers, so I really should make up new names for them.
+
+For Curved hilts, or where the board is not parallel with the blade (for Twist on/off particularly)
+This will rotate the orientation of the board 20 degrees around the Y axis.
+Depending on the orientation of the board, you might need -20 degrees instead. (Or 15 degrees? or 30?)
+
+    #define ORIENTATION_ROTATION 0,20,0
 
 This one means that clicking the AUX will also turn the saber on.
 If not defined, AUX will go to next preset when off.
