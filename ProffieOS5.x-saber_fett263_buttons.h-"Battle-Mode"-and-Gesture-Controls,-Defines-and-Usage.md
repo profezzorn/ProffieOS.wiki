@@ -152,89 +152,89 @@ Disables Fast On ignition for Swing On so Preon is used (cannot be used with #de
 To enable Swing On Ignition control but not activate Battle Mode, (Combine with #define FETT263_SWING_ON or FETT263_SWING_ON_PREON to enable, cannot be used with #define FETT263_BATTLE_MODE_ALWAYS_ON or #define FETT263_BATTLE_MODE_START_ON)
 
 
-**### #define FETT263_SWING_ON_SPEED 250**
+**#define FETT263_SWING_ON_SPEED 250**
 
 Adjust Swing Speed required for Ignition 250 ~ 500 recommended
 
 
-**### #define FETT263_TWIST_OFF**
+**#define FETT263_TWIST_OFF**
 
 To enable Twist Off Retraction control
 
 
-**### #define FETT263_TWIST_ON**
+**#define FETT263_TWIST_ON**
 
 To enable Twist On Ignition control (automatically enters Battle Mode, uses Fast On)
 
 or
 
 
-**### #define FETT263_TWIST_ON_PREON**
+**#define FETT263_TWIST_ON_PREON**
 
 Disables Fast On ignition for Twist On so Preon is used (cannot be used with #define FETT263_TWIST_ON)
 
 
-**### #define FETT263_TWIST_ON_NO_BM**
+**#define FETT263_TWIST_ON_NO_BM**
 
 To enable Twist On Ignition control but not activate Battle Mode, (Combine with #define FETT263_TWIST_ON or FETT263_TWIST_ON_PREON to enable, cannot be used with #define FETT263_BATTLE_MODE_ALWAYS_ON or #define FETT263_BATTLE_MODE_START_ON)
 
 
-**### #define FETT263_STAB_ON**
+**#define FETT263_STAB_ON**
 
 To enable Stab On Ignition control (automatically enters Battle Mode, uses Fast On)
 
 or
 
 
-**### #define FETT263_STAB_ON_PREON**
+**#define FETT263_STAB_ON_PREON**
 
 Disables Fast On ignition for Stab On so Preon is used (cannot be used with #define FETT263_STAB_ON)
 
 
-**### #define FETT263_STAB_ON_NO_BM**
+**#define FETT263_STAB_ON_NO_BM**
 
 To enable Stab On Ignition control but not activate Battle Mode, (Combine with #define FETT263_STAB_ON or FETT263_STAB_ON_PREON, cannot be used with #define FETT263_BATTLE_MODE_ALWAYS_ON or #define FETT263_BATTLE_MODE_START_ON)
 
 
-**### #define FETT263_THRUST_ON**
+**#define FETT263_THRUST_ON**
 
 To enable Thrust On Ignition control (automatically enters Battle Mode, uses Fast On)
 
 or
 
 
-**### #define FETT263_THRUST_ON_PREON**
+**#define FETT263_THRUST_ON_PREON**
 
 Disables Fast On ignition for Thrust On so Preon is used (cannot be used with #define FETT263_THRUST_ON)
 
 
-**### #define FETT263_THRUST_ON_NO_BM**
+**#define FETT263_THRUST_ON_NO_BM**
 
 Combine with #define FETT263_THRUST_ON or FETT263_THRUST_ON_PREON, (cannot be used with #define FETT263_BATTLE_MODE_ALWAYS_ON or #define FETT263_BATTLE_MODE_START_ON)
 
 
-**### #define FETT263_FORCE_PUSH**
+**#define FETT263_FORCE_PUSH**
 
 To enable gesture controlled Force Push during Battle Mode, (will use push.wav or force.wav if not present)
 
 
-**### #define FETT263_FORCE_PUSH_ALWAYS_ON**
+**#define FETT263_FORCE_PUSH_ALWAYS_ON**
 
 To enable gesture controlled Force Push full time, (will use push.wav or force.wav if not present)
 
 
-**### #define FETT263_FORCE_PUSH_LENGTH 5**
+**#define FETT263_FORCE_PUSH_LENGTH 5**
 
 Allows for adjustment to Push gesture length in millis needed to trigger Force Push
 Recommended range 1 ~ 10, 1 = shortest, easiest to trigger, 10 = longest
 
 
-**### #define FETT263_MULTI_PHASE**
+**#define FETT263_MULTI_PHASE**
 
 This will enable a preset change while ON to create a "Multi-Phase" saber effect
 
 
-**### #define MOTION_TIMEOUT 60 * 15 * 1000**
+**#define MOTION_TIMEOUT 60 * 15 * 1000**
 
 This extends the motion timeout to 15 minutes to allow gesture ignition to remain active, Increase/decrease the "15" value as needed
 
