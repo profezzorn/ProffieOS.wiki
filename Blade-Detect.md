@@ -2,7 +2,7 @@ Blade detection is activated by using the BLADE_DETECT_PIN define in the top sec
 
     #define BLADE_DETECT_PIN 8
 
-The pin number can either be just a number, or a symbolic name like "blade2Pin". With blade detection enabled, you can can have separate blade configurations for when there is no blade present, like this:
+The pin number can either be just a number, or a symbolic name like "blade2Pin". With blade detection enabled, you can have separate blade configurations for when there is no blade present, like this:
 
     BladesConfig blades[] = {
       { 5000,
