@@ -43,7 +43,7 @@ It's mostly intended for using with the KR "Pixel Stick" blades which have 264 p
 By using SubBladeWithStride, you can make each side behave as it's own blade.
 This alleviates the issue of animations rendering slower than intended due to the extra distance the blade presents within the same overall length.
 Blade styles that have something like fire or stripes that move along the blade will appear slow travelling along 264 pixels.
-So instead of editing every single argument that pertains to speed throughout the presets, we can make the blade appear as standard back-to-back 132 pixel strips by using SubBladeWithStride, and use blade styles 
+So instead of editing every single argument that pertains to speed throughout the presets, we can make the blade appear as standard back-to-back 132 pixel strips by using SubBladeWithStride, and use blade styles as they are written for standard blades.
 
 ## SubBladeWithStride usage
 
