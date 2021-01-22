@@ -1,18 +1,18 @@
 While a bit lengthy, and hard to put into typed words, hopefully this helps you understand how to read error messages and what they are caused by.<br>
 First, understand that a long list of errors does not necessarily mean there’s a ton of errors. They are just a cascade effect from the first problem.
-If the compiler comes across something it doesn’t like, let’s say a bracket that should be part of an open-close pair but there’s only an opening one without a closing bracket, it will continue through the rest of the code trying to pair the remaining odd number of brackets, finding each one mis-matched, and will spit out an error for ALL of those problems. 
+If the compiler comes across something it doesn’t like, let’s say a brace that should be part of an open-close pair but there’s only an opening one without a closing brace, it will continue through the rest of the code trying to pair the remaining odd number of braces, finding each one mis-matched, and will spit out an error for ALL of those problems. 
 If the first one gets repaired, all the others will not occur.
 
 Fortunately, Arduino error messages indicate a line number AND character number in the message, AND give you a little caret symbol underneath one of the characters. (little upward pointing arrow, pointing at a character).
 Understand that it is not necessarily pointing at the problem, but is actually pointing at the part of the code it "choked" on. 
-So for example, if it was pointing at a closing bracket at the end of a preset, the problem is likely a PREVIOUS character, like a missing or extra comma in the line before.
-It could also be pointing at a Closing bracket that it came to without having read an Opening bracket first. 
-In that case, back at the beginning of a section, a preset, or higher up in the config, there's a missing opening bracket somewhere. In other words, it's missing it's paired bracket and it's saying....close? Close what? Nothing told me to open (missing open bracket)
+So for example, if it was pointing at a closing brace at the end of a preset, the problem is likely a PREVIOUS character, like a missing or extra comma in the line before.
+It could also be pointing at a Closing brace that it came to without having read an Opening brace first. 
+In that case, back at the beginning of a section, a preset, or higher up in the config, there's a missing opening brace somewhere. In other words, it's missing it's paired brace and it's saying....close? Close what? Nothing told me to open (missing open brace)
 
 # **Incorrect number of blade styles in preset**
 You have to have a blade style for every "blade" defined in the Bladeconfig section at the bottom of your config file.
 If you have 3 blades (a main blade, a crystal chamber LED, and another LED pixel accent for example), then there needs to be 3 blade styles in each preset.
-This error, pointing to the last closing bracket of the CONFIG_PRESETS section usually indicates you have a preset with too little or too many styles.
+This error, pointing to the last closing brace of the CONFIG_PRESETS section usually indicates you have a preset with too little or too many styles.
 ```
 error: cannot convert 'const char*' to 'StyleFactory*' in initialization
  };
@@ -40,7 +40,7 @@ sketch/config/my_config.h:19:2: error: expected '}' before 'StylePtr'
   ^
 ```
 The pointer is indicating the first character of the second blade style. Here, you should look for what’s wrong just before this character.
-In this case, even though the compiler says it was looking for a bracket, it was actually a missing comma after the first blade style as seen here: 
+In this case, even though the compiler says it was looking for a brace, it was actually a missing comma after the first blade style as seen here: 
 
 ```
 17 { "JediFont", "tracks/GoodGuys.wav",
@@ -49,7 +49,7 @@ In this case, even though the compiler says it was looking for a bracket, it was
 20 "jedi" },
 ```
 
-This is a case where the compiler got to the end of the first style and found no comma, so it assumed it was the end of the preset, and expected a closing bracket }<br>
+This is a case where the compiler got to the end of the first style and found no comma, so it assumed it was the end of the preset, and expected a closing brace }<br>
 
 # **Missing or an extra < or > in a blade style:**
 
@@ -102,7 +102,7 @@ The error message will say  something like: " error: stray '\342' ", or “stray
 
 It seems that lately this is mostly a specific problem encountered by using a newer MacOS version of Textedit, but it could happen to anyone, including even straight copy/pasting from the Proffieboard Configurator page or using Windows Notepad.
 
-Everything will appear fine in your config file on the surface, but this error means it contains one or more stylized characters, like fancy quotation marks, italicized looking brackets etc... that are not valid characters to the Arduino compiler.
+Everything will appear fine in your config file on the surface, but this error means it contains one or more stylized characters, like fancy quotation marks, italicized looking braces etc... that are not valid characters to the Arduino compiler.
 
 The fix is to delete the offending character(s) and retype them. Sometimes it can even be a return character (invisible) so deleting back to the last character in the previous line and typing a new return sometimes is needed.
 That being said, you need to make sure your text editing software is set to PLAIN TEXT. In MacOS's Textedit, this option has changed defaults lately, so go to the menubar>Format>Make Plain Text before re-typing the characters. 
@@ -124,7 +124,7 @@ sketch/config/my_config.h:17:1: error: missing terminating " character
  ^
 ```
 
-If you look, you can see that it didn’t like something about the file my_config.h, line 17, character 1, and in this case that’s the opening bracket. Now this is not a great example because the problem lies AFTER the reported character, but this happens, and sometimes you need to look before AND after the little pointer to see what’s wrong, but it’s always close by. 
+If you look, you can see that it didn’t like something about the file my_config.h, line 17, character 1, and in this case that’s the opening brace. Now this is not a great example because the problem lies AFTER the reported character, but this happens, and sometimes you need to look before AND after the little pointer to see what’s wrong, but it’s always close by. 
 However, in this case, it DOES tell you in plain English that there’s a missing terminating " character. That’s because the ” is not the same as " . 
 So there’s your problem. 
 Delete the fancy/italicized weird Unicode ” with a nice plain text " , save the file, and then try Verify again.
