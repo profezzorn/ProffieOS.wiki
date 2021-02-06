@@ -28,7 +28,7 @@ Primarily, this is meant to make it easier to share files like "ccbegin" and "cc
 So how do you use this? Basically, you just specify a list of directories with a semicolon in between.
 
 So if your current preset says "font1", you could change it to "font1;common" to have it first search "font1", and any files found there will be used first. After that ProffieOS will search "common" and add any files not already found.
-A prime example of how this can be used is he "hero" font pack. You could have one "hero/font;hero/obiwan;common" preset, and another "hero/font;hero/luke;common" preset, without having to duplicate the files in the "hero/font" directory.
+A prime example of how this can be used is the "hero" font pack. You could have one "hero/font;hero/obiwan;common" preset, and another "hero/font;hero/luke;common" preset, without having to duplicate the files in the "hero/font" directory.
 <br/>Currently, the only limit on how many directories you can search is that the whole list of directories must be less than 127 characters.<br/>
 One caveat, you can't mix files with the same base name.
 Let's say hero/font contains preon01.wav. Even if hero/obiwan contains preon02.wav, it will not be used.
