@@ -12,9 +12,9 @@ To get started, save each animation frame as it's own image file, 128x32, and an
 # **Looped Animations**  
 To make a looped animation, simply make the image taller, stacking frames vertically. For instance, if we make our image 128x64, that will be a 2-frame looped animation. 128x96 is a 3-frame looped animation, etc. This can be done manually in an image editor like Paint or Photoshop, and can be saved as either bmp or pbm, but remember to save as 1bpp monochrome. You may need to use a combination of different applications to process the image down to this format. 
 
-We can make the process more automated by using command line tools mentioned below.
-Download Imagemagick here : https://imagemagick.org/script/download.php  
-Once installed, using the "convert" command, we can stack the images appropriately, and convert to 1bpp monochrome in one step. 
+We can make the process more automated by using multiple images (exported layers from Photoshop for example) and process them with command line tools mentioned below.
+First, download Imagemagick here : https://imagemagick.org/script/download.php  
+Once installed, open a command prompt, and by using the "convert" command, we can stack the images appropriately, and convert to 1bpp monochrome in one step. 
 To stitch the files into one long animated vertical strip, use -append to stack them, and -monochrome to make them 1bpp, like this: (? is a wildcard so all numbered files will be processed)
 
     convert -append -monochrome font???.bmp font.pbm  
