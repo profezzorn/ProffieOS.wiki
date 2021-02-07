@@ -10,7 +10,7 @@ During preset changes, ProffieOS will look in the font directory for "font.bmp",
 Images can be single frame stills, or they can be animated, and there are two ways to animate an image for the OLED display; looped, or non-looped.  
 To get started, save each animation frame as it's own image file, 128x32, and and name the files sequentially like font001.bmp font002.bmp font003.bmp etc... We'll use that naming convention for the following examples. 
 # **Looped Animations**  
-To make a looped animation, simply make the image taller, stacking frames vertically. For instance, if we make our image 128x64, that will be a 2-frame looped animation. 128x96 is a 3-frame looped animation, etc. This can be done manually in an image editor like Paint or Photoshop, and can be saved as either bmp or pbm, but remember to save as 1bpp monochrome.   
+To make a looped animation, simply make the image taller, stacking frames vertically. For instance, if we make our image 128x64, that will be a 2-frame looped animation. 128x96 is a 3-frame looped animation, etc. This can be done manually in an image editor like Paint or Photoshop, and can be saved as either bmp or pbm, but remember to save as 1bpp monochrome. You may need to use a combination of different applications to process the image down to this format. 
 
 We can make the process more automated by using command line tools mentioned below.
 Download Imagemagick here : https://imagemagick.org/script/download.php  
