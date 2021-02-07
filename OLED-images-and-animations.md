@@ -12,9 +12,9 @@ To get started, save each animation frame as it's own image file, 128x32, and an
 # **Looped Animations**  
 To make a looped animation, simply make the image taller, stacking frames vertically. For instance, if we make our image 128x64, that will be a 2-frame looped animation. 128x96 is a 3-frame looped animation, etc. This can be done manually in an image editor like Paint or Photoshop, and can be saved as either bmp or pbm, but remember to save as 1bpp monochrome. You may need to use a combination of different applications to process the image down to this format. 
 
-We can make the process more automated by using multiple images (exported layers from Photoshop for example) and process them with command line tools mentioned below.
+We can make the process more automated by using multiple images (exported layers from Photoshop for example) and process them with command line tools mentioned below.  
 First, download Imagemagick here : https://imagemagick.org/script/download.php  
-Once installed, open a command prompt, and by using the "convert" command, we can stack the images appropriately, and convert to 1bpp monochrome in one step. 
+Once installed, open a command prompt and navigate to the directory containing your bmp files with the cd command.  Then, by using the "convert" command, we can stack the images appropriately, and convert to 1bpp monochrome in one step.   
 To stitch the files into one long animated vertical strip, use -append to stack them, and -monochrome to make them 1bpp, like this: (? is a wildcard so all numbered files will be processed)
 
     convert -append -monochrome font???.bmp font.pbm  
@@ -23,7 +23,7 @@ This file is now ready to play. The same format applies for on, boot, and the re
 We can also use "convert" to break out an mp4 video file to individual bmp frames for stacking and looping
 
     convert file.mp4 font.bmp
-
+The result here will be one bmp file for each frame of the movie clip, numbered sequentially.
 
     
 # **Non-looped Animations**  
