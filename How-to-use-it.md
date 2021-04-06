@@ -1,4 +1,4 @@
-If you're using the standard "saber.h" prop file, this is how the buttons will work:
+If no other prop file has been set manually in the config file, then the default file gets used, which is the "saber.h" prop file, and this is how the buttons will work:
 
 * On/Off - Assuming you have at least one button, pressing it briefly should turn the saber on or off. If you have an AUX button, pressing it briefly should *also* turn the saber on and off, and power and AUX becomes swapped while the saber is on. If you have no buttons, you can turn the saber on and off by twisting your wrist back and forth. Note that the motion has to be done long enough to count, so a very quick flick of the wrist will not work.
 * Turn on muted - double-click power button
