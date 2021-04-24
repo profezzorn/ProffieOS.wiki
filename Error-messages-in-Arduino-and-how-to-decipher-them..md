@@ -130,4 +130,14 @@ So there’s your problem.
 Delete the fancy/italicized weird Unicode ” with a nice plain text " , save the file, and then try Verify again.
 Alternately, selecting the whole body of the file and Make Plain Text should work as well (shift+cmd+F in MacOS Textedit)
 
+# **Base layer can't have transparency**
+
+If you have an AlphaL as the base layer in a blade style, you'll see this error:
+
+```
+ error: conversion from 'RGBA_nod' to non-scalar type 'OverDriveColor' requested
+```
+The base color needs to be a non-Alpha color. Depending on the desired look, even just adding a base layer of Black will suffice.
+
+
 
