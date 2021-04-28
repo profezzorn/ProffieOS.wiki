@@ -1,3 +1,5 @@
+![](https://i.postimg.cc/rdhqdD6K/Screen-Shot-2021-04-28-at-1-44-51-PM.jpg)
+
 If the Proffieboard Port doesn't show up in Arduino->Tools->Port, don't worry, most of the time you just need to press BOOT+RESET and hit upload. After the board is programmed, the port will show up again.
 
 If programming works, but the port still doesn't show up, it's possible that you you need to install a driver.
