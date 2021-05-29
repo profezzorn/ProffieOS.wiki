@@ -139,5 +139,12 @@ If you have an AlphaL as the base layer in a blade style, you'll see this error:
 ```
 The base color needs to be a non-Alpha color. Depending on the desired look, even just adding a base layer of Black will suffice.
 
+# **Proffieboard plug-in not selected correctly**
+
+This is a typical error message you'll see if you don't have the board selected in Arduino menu Tools>Board>Proffieboard>Proffieboard (Version)
+```
+FS.h No such file or directory
+```
+
 
 
