@@ -50,7 +50,8 @@ ProffieOSSlashAccelerationThreshold=260
 # frame rate will be set so that the loop takes one second.
 ProffieOSAnimationFrameRate=0.0
 
-# For OLED displays, the time a static BMP or loop will play when saber is off
+# For OLED displays, the time a blade style's "message", 
+# static BMP, or loop animation will play when changing presets.
 ProffieOSFontImageDuration=5000.0
 
 # For OLED displays, the time an on.bmp will play
