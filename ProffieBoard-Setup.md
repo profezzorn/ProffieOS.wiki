@@ -27,9 +27,10 @@
  7. Verify that the USB ID is ```0483 df11```, if it is not, do not proceed!
  8. Select ```WinUSB (v6.1.7600.16385)``` as new driver 
  9. Click ```Install Driver``` or ```Replace Driver```
-10. At this point, just hit upload in Arduino with a known good config file declared (default_proffieboard_config.h is a good choice) even though the board does not show up on Arduino menu Tools>Port (it's still in Bootloader mode).
+10. At this point, you can either do step 11 below, or:
+- just hit upload in Arduino with a known good config file declared (default_proffieboard_config.h is a good choice) even though the board does not show up on Arduino menu Tools>Port (it's still in Bootloader mode).
 - After upload is successful (1-100% progress bar and "done uploading" showing) the board should appear under Tools->Port as (Proffieboard).
-
+11. Power off the board by unplugging USB and killing battery power. When reconnected, the board should appear under Tools->Port as (Proffieboard).
 ##### USB Serial driver setup for STM32L4 based boards (Windows 7/XP only, not for Windows 8 or 10)
 
  1. Go to ~/AppData/Local/Arduino15/packages/profezzorn/hardware/stm32l4/```<VERSION>```/drivers/windows
