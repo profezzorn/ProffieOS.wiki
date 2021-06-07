@@ -8,7 +8,7 @@
  4. Add ```https://profezzorn.github.io/arduino-proffieboard/package_proffieboard_index.json``` as an "Additional Board Manager URL"
  5. Open Arduino menu Tools->Board->Boards Manager and type "Proffie" in the search box. Install the latest version "Proffieboard Plugin"
  6. Select your board version from Arduino menu Tools->Board->Proffieboard-> menu 
- 7. Set Tools -> DOSFS: to "SDCARD (SPI)".  For Proffieboard V3, choose "SDCARD (SDIO High Speed)" 
+ 7. Set Tools->DOSFS: to "SDCARD (SPI)".  For Proffieboard V3, choose "SDCARD (SDIO High Speed)" 
 
 ### OS Specific Setup
 
@@ -28,7 +28,7 @@
  8. Select ```WinUSB (v6.1.7600.16385)``` as new driver 
  9. Click ```Install Driver``` or ```Replace Driver```
 10. At this point, just hit upload in Arduino with a known good config file declared (default_proffieboard_config.h is a good choice) even though the board does not show up on Arduino menu Tools>Port (it's still in Bootloader mode).
-- After upload is successful (1-100% progress bar and "done uploading" showing) the board should appear under port as (Proffieboard).
+- After upload is successful (1-100% progress bar and "done uploading" showing) the board should appear under Tools->Port as (Proffieboard).
 
 ##### USB Serial driver setup for STM32L4 based boards (Windows 7/XP only, not for Windows 8 or 10)
 
