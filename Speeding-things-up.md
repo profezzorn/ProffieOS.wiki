@@ -9,7 +9,7 @@ Note that "top" will not be available if you have `#define DISABLE_DIAGNOSTICS_C
 
 Lots of things gets faster when you turn on optimization. However, they also get bigger, so you may run out of flash memory. See the [[Saving Memory]] page for how to reduce flash memory usage.
 
-### Use ProffieOS 5.x
+### Use ProffieOS 5.x or later
 
 ProffieOS 5.x has a better WS281X driver which is both faster and uses less RAM. In addition, if you set maxLedsPerStrip to a number a little higher than it needs to be, ProffieOS 5.x will be able to run styles and feed out data more effectively in parallel.
 
