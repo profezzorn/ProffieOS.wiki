@@ -1,6 +1,6 @@
 # **ColorChange<> in a blade style**  
 The template is `ColorChange<TRANSITION, COLOR1, COLOR2, ...>`   
-ProffieOS will detect if the style uses ColorChange<> or not.
+ProffieOS will detect if the style uses ColorChange<> or not.  
 If it does NOT use ColorChange<>, the "color wheel" will be activated, which has 32768 steps per rotation.  
 If it does contain ColorChange<>, the OS will let the ColorChange<> template handle the change. When you activate color change mode, there will be up to 12 steps per rotation with a little sound at each step (ccchange.wav)  
 The prop file used will determine the button combinations to Enter and Exit Color Change mode, as well as save a chosen color, or Exit without changing anything.  
