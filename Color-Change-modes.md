@@ -9,7 +9,7 @@ IF the style uses ColorChange<>, AND you have `#define COLOR_CHANGE_DIRECT` in y
 If the style does not use ColorChange<>, having `#define COLOR_CHANGE_DIRECT` active has no effect.
 
 # **RotateColorsX<Variation,COLOR>**
-If you use this in a blade stlye, the "color wheel" colorchange will only affect the colors in a RotateColorsX, and the other colors will not change.
+If you use this in a blade style, the "color wheel" colorchange will only affect the colors in a RotateColorsX, and the other colors will not change.
 This is useful if you want your base blade color to change, but leave all of the effects like clash, blast, lockup etc... unchanged.
 It is also a good way to prevent other blade's styles in the preset (like an accent LED) from changing with the main blade.
 If you want to prevent ANY color change on a style, you could just insert a single ColorChange<> value, like `ColorChange<TrInstant,Blue>`, or make a non-changing Black or White to be `RotateColorsX<Variation,Black>`
