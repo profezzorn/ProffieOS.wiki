@@ -77,6 +77,9 @@ The following assumes you have a two button saber (PWR and AUX), and are using t
 * `boom` - when the td blows up
 
 #### Blaster Props
+* `bgnauto`
+* `auto`
+* `endauto`
 * `blast`
 * `clipin`
 * `clipout`
