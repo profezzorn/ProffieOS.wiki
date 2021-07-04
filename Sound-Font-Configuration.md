@@ -89,7 +89,11 @@ The following assumes you have a two button saber (PWR and AUX), and are using t
 * `plion`
 * `range`
 * `stun`
-* `reload`
+* `reload`  
+As of OS6:
+* `mdkill`
+* `mdstun`
+* `mdauto`
 
 ## SmoothSwing Configuration
 When one or more set of `swingl`/`swingh` files are present, ProffieOS will activate the SmoothSwing algorithms. To decide if it should use V1 or V2, it will read a file called "smoothsw.ini". More information on how to configure this file can be found on its [wiki page](smoothsw.ini)
