@@ -84,6 +84,7 @@ The following assumes you have a two button saber (PWR and AUX), and are using t
 * `clipin`
 * `clipout`
 * `empty`
+* `fire`
 * `full`
 * `jam`
 * `unjam`
