@@ -4,10 +4,17 @@ If you have a proffieboard, there is no popup. Instead the progress of the uploa
 
 First, if a serial port attached to a proffieboard is detected, it will signal the board to reboot into bootloader mode.  This doesn't always work properly, and the port may need to be configured manually in Tools->Port. Note that the correct port may say "butterfly" or "proffieboard". Note that on Windows 7, a special driver is needed for the port to work.
 
-While the code is waiting for the board to reboot into bootloader mode, it will write out the numbers 1 to 10, once per second. If it gets to 10 without finding the bootloader it just gives up. If that happens, press BOOT+RESET on the board and it upload again, this time it should work.
+While the code is waiting for the board to reboot into bootloader mode, it will write out the numbers 1 to 10, once per second. If it gets to 10 without finding the bootloader it just gives up. If that happens, try these directions:
+
+1. Connect proffieboard to computer.
+2. Hold the BOOT button.
+3. Press and release the RESET button.
+4. Check that the computer can see your board as STM32  BOOTLOADER. (See this page for how to find all USB devices connected to your computer: [[USB Connection Issues]])
+5. If the board was not recognized by your computer, try a different cable, port, computer, etc. Ultimately, if the board cannot be found, it may be broken.
+6. Once the board is found, press the upload button in Arduino. Note that there will be no port listed under Arduino->Tools->Port, but if your board is already in bootloader mode, upload should work anyways.
 
 Once the bootloader is found, it will start uploading, which will take ~30 seconds or so.
-During the upload, progress bars will be printed. Unfortunately the arduino program doesn't handle this well, so it doesn't automatically scroll down to show you the progress. You can make the window bigger or scroll down manually to see how it's doing. What you should see is a bunch of lines that look like this:
+During the upload, progress bars will be printed.  What you should see is a bunch of lines that look like this:
 
 `Download  [=======                            ]   30%        123128 bytes`
 
