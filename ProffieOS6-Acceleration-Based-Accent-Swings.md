@@ -2,7 +2,7 @@ In ProffieOS6 you can set your font up to use Accent Swings (swng.wav or swing.w
 
 To do so your swng.wav sound files should be ordered sequentially with lowest file numbers for slower acceleration swings and highest numbers for fastest acceleration.
 
-Example:
+Example (files must be numbered sequentially you cannot skip a number or you will get "error in font directory"):
 * swng01.wav - slowest Accent swing sound
 * swng02.wav
 * swng03.wav
