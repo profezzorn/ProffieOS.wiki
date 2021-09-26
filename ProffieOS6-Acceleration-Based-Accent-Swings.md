@@ -1,0 +1,30 @@
+In ProffieOS6 you can set your font up to use Accent Swings (swng.wav or swing.wav) based on swing acceleration.
+
+To do so your swng.wav sound files should be ordered sequentially with lowest file numbers for slower acceleration swings and highest numbers for fastest acceleration.
+
+Example:
+* swng01.wav - slowest Accent swing sound
+* swng02.wav
+* swng03.wav
+* ...
+* swng16.wav - fastest Accent swing sound
+
+
+Then in the font config.ini you will add these variables:
+
+> `ProffieOSMinSwingAcceleration=20.0`
+
+> `#Minimum acceleration for Accent Swing file Selection`
+
+> `#recommended value is 20.0 ~ 30.0`
+
+
+> `ProffieOSMaxSwingAcceleration=100.0`
+
+> `#Maximum acceleration for Accent Swing file Selection`
+
+> `#must be higher than Min value to enable selection`
+
+> `#recommended value is 100.0 ~ 150.0`
+
+When these variables are present in the font config.ini -and- the MaxSwingAcceleration is greater than the MinSwingAcceleration the swng.wav files will be selected based on the actual acceleration of the swing event.
