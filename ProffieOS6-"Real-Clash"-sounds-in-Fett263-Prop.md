@@ -5,6 +5,7 @@ To enable use /props/saber_fett263_buttons.h
 Your config should include the following define(s)
 
 `#define FETT263_CLASH_STRENGTH_SOUND // enables Clash Strength selection for sounds`
+
 `#define FETT263_MAX_CLASH 16 // optional define to set the hardest clash on saber range 8 ~ 16, defaults to 16 if not defined`
 
 Then in your fonts you will set up your clsh.wav, bgnlock.wav and endlock.wav (if more than one file) sequentially with the sounds for the lightest clashes as the lowest file numbers and the hardest clashes as the highest numbers.
