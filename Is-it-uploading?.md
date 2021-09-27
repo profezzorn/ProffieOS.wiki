@@ -1,15 +1,15 @@
-When you upload to a teensy, you should get a small pop-up window with a progress bar that moves as the program is uploaded.
+When you upload to a Teensy, you should get a small pop-up window with a progress bar that moves as the program is uploaded.
 
-If you have a proffieboard, there is no popup. Instead the progress of the upload is shown in the same window as compile errors, in the bottom section of the Arduino program. There are a couple of stages, and each one can fail.
+If you have a Proffieboard, there is no popup. Instead the progress of the upload is shown in the same window as compile errors, in the bottom section of the Arduino program. There are a couple of stages, and each one can fail.
 
-First, if a serial port attached to a proffieboard is detected, it will signal the board to reboot into bootloader mode.  This doesn't always work properly, and the port may need to be configured manually in Tools->Port. Note that the correct port may say "butterfly" or "proffieboard". Note that on Windows 7, a special driver is needed for the port to work.
+First, if a serial port attached to a Proffieboard is detected, it will signal the board to reboot into bootloader mode.  This doesn't always work properly, and the port may need to be configured manually in Tools->Port. Note that the correct port may say "butterfly" or "Proffieboard". Note that on Windows 7, a special driver is needed for the port to work. See: https://zadig.akeo.ie/
 
 While the code is waiting for the board to reboot into bootloader mode, it will write out the numbers 1 to 10, once per second. If it gets to 10 without finding the bootloader it just gives up. If that happens, try these directions:
 
-1. Connect proffieboard to computer.
+1. Connect Proffieboard to computer.
 2. Hold the BOOT button.
 3. Press and release the RESET button.
-4. Check that the computer can see your board as STM32  BOOTLOADER. (See this page for how to find all USB devices connected to your computer: [[USB Connection Issues]])
+4. Check that the computer can see your board as STM32 BOOTLOADER. (See this page for how to find all USB devices connected to your computer: [[USB Connection Issues]])
 5. If the board was not recognized by your computer, try a different cable, port, computer, etc. Ultimately, if the board cannot be found, it may be broken.
 6. Once the board is found, press the upload button in Arduino. Note that there will be no port listed under Arduino->Tools->Port, but if your board is already in bootloader mode, upload should work anyways.
 
