@@ -141,7 +141,7 @@ Example:
 *   GLACIER = "clrlst21.wav"
 *   ICEWHITE = "clrlst22.wav"
 *   LIGHTCYAN = "clrlst23.wav"   
-*   MOCCASIN = "clrlst04.wav"
+*   MOCCASIN = "clrlst24.wav"
 *   LEMONCHIFFON = "clrlst25.wav"
 *   NAVAJOWHITE = "clrlst26.wav"
 *   WHITE = "clrlst27.wav"
