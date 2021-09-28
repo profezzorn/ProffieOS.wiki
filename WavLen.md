@@ -28,7 +28,14 @@ TrFade<500> has 500 as a NUMBER.
 WavLen needs to replace an INTEGER.   
 To expand TrFade<500> out to a format that takes an Int (so we can swap in WavLen)   
 TrFade<> becomes TrFadeX<> and 500 Becaomes Int<500>, so it is now `TrFadeX<Int<500>>`   
-It can be easy to forget there is now a new set of internal brackets around the Int<> value, so be sure to keep track of what you're writing.
+It can be easy to forget there is now a new set of internal brackets around the Int<> value, so be sure to keep track of what you're writing.   
+## Using WavLen in a TransitionEffectL   
+
+When used inside a TransitionEffectL whose EFFECT is already specified at the end, WavLen<> will automatically use the right effect, so one does not need to be specified. This means it would be written as just `WavLen<>` like this:
+```
+TransitionEffectL<TrConcat<TrWipex<WavLen<>>,White,TrWipeX<WavLen<>>>,EFFECT_BLAST>
+```
+
 ## Using Percentage<> with WavLen<>   
 To use WavLen for an animation containing a chain of events in a TrConcat for example,
 the time can be calculated and a Percentage of the wav can be used in each transition.
