@@ -1,5 +1,5 @@
 ## What is WavLen<>?  
-WavLen (length of wav file) takes the duration of a wav file sound and can be used to replace time integer arguments in a blade style.
+WavLen (length of wav file) takes the duration of a wav file sound and can be used to replace time integer arguments in a blade style.   
 For example, this is a simple InOutTrL that animates the ignition and retraction of the blade:
 ```
   InOutTrL<TrWipe<300>,TrWipeIn<500>>  
@@ -22,7 +22,7 @@ ResponsiveClashL<White,TrInstant,TrFadeX<WavLen<EFFECT_CLASH>>,Int<26000>>,
 ```
 
 ## Syntax - Integer not number
-Most transitions used in blade styles are aliased templates that have been shortcut to keep things a bit simpler.
+Most transitions used in blade styles are aliased templates that have been shortcut to keep things a bit simpler.   
 "Under the hood" though, they have an expanded syntax which needs to be understood a little to start substituting in WavLen for timings.   
 TrFade<500> has 500 as a NUMBER.    
 WavLen needs to replace an INTEGER.   
