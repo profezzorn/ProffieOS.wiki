@@ -21,7 +21,7 @@ For a fade time of a clash for example:
 ResponsiveClashL<White,TrInstant,TrFadeX<WavLen<EFFECT_CLASH>>,Int<26000>>,
 ```
 
-## Syntax   
+## Syntax - Integer not number
 Most transitions used in blade styles are aliased templates that have been shortcut to keep things a bit simpler.
 "Under the hood" though, they have an expanded syntax which needs to be understood a little to start substituting in WavLen for timings.   
 TrFade<500> has 500 as a NUMBER.    
@@ -30,7 +30,6 @@ To expand TrFade<500> out to a format that takes an Int (so we can swap in WavLe
 TrFade<> becomes TrFadeX<> and 500 Becaomes Int<500>, so it is now `TrFadeX<Int<500>>`   
 It can be easy to forget there is now a new set of internal brackets around the Int<> value, so be sure to keep track of what you're writing.   
 ## Using WavLen in a TransitionEffectL   
-
 When used inside a TransitionEffectL whose EFFECT is already specified at the end, WavLen<> will automatically use the right effect, so one does not need to be specified. This means it would be written as just `WavLen<>` like this:
 ```
 TransitionEffectL<TrConcat<TrWipex<WavLen<>>,White,TrWipeX<WavLen<>>>,EFFECT_BLAST>
@@ -46,7 +45,7 @@ TransitionEffectL<TrConcat<TrFade<1000>,BrownNoiseFlicker<Red,Rgb<150,0,0>,500>,
 Since it's a 2 part effect, we can keep the half and half ratio of fade in/fade out equal to the sound duration time, even though the force.wav lengths may vary. In this case, we'd want each fade to take 1/2 the sound's duration. This is where Percentage gets applied.   
 It gets wrapped around the WavLen, so in plain English it caould rad as "Get the percentage< of the <wav length of <the current force effect sound>> that is equal to 50"
 ```
-TransitionEffectL<TrConcat<TrFadeX<Percentage<WavLen<EFFECT_FORCE>,50>>,BrownNoiseFlicker<Red,Rgb<150,0,0>,500>,TrFadeX<Percentage<WavLen<EFFECT_FORCE>,50>>>,EFFECT_FORCE>
+TransitionEffectL<TrConcat<TrFadeX<Percentage<WavLen<>,50>>,BrownNoiseFlicker<Red,Rgb<150,0,0>,500>,TrFadeX<Percentage<WavLen<>,50>>>,EFFECT_FORCE>
 ```
 Percentage can also be >100, so to have a transition take twice as long as the sound for example, the Percentage would be 200.
 
