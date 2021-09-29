@@ -4,6 +4,8 @@ Accent swings are played to give more life to faster swings on top of the normal
 
 To do so your swng.wav sound files should be ordered sequentially with lowest file numbers for slower acceleration swings and highest numbers for fastest acceleration.
 
+Acceleration Based Accent Swings will replace the need for Slashes, remove slsh.wav sounds from font or rename the slsh.wav files to swng.wav (or swing.wav) and use as the higher file numbers and combine with your Accent Swings to use this set up.
+
 Example (files must be numbered sequentially you cannot skip a number or you will get "error in font directory"):
 * swng01.wav - slowest Accent swing sound
 * swng02.wav
@@ -31,5 +33,3 @@ Then in the font config.ini you will add these variables:
 > `ProffieOSMaxSwingAcceleration=100.0`
 
 When these variables are present in the font config.ini -and- the MaxSwingAcceleration is greater than the MinSwingAcceleration the swng.wav files will be selected based on the actual acceleration of the swing event.
-
-Acceleration based Accent Swings will replace the need for Slashes, remove slsh.wav sounds from font or rename to swng.wav (or swing.wav) as the higher file numbers and combine with your Accent Swings to use this set up.
