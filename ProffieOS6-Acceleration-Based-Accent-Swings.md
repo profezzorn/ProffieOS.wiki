@@ -32,4 +32,4 @@ Then in the font config.ini you will add these variables:
 
 When these variables are present in the font config.ini -and- the MaxSwingAcceleration is greater than the MinSwingAcceleration the swng.wav files will be selected based on the actual acceleration of the swing event.
 
-Acceleration based Accent Swings will replace the need for Slashes, remove slsh.wav sounds from font to use this set up.
+Acceleration based Accent Swings will replace the need for Slashes, remove slsh.wav sounds from font or rename to swng.wav (or swing.wav) as the higher file numbers and combine with your Accent Swings to use this set up.
