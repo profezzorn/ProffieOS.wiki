@@ -49,4 +49,4 @@ TransitionEffectL<TrConcat<TrFadeX<Percentage<WavLen<>,50>>,BrownNoiseFlicker<Re
 ```
 Percentage can also be >100, so to have a transition take twice as long as the sound for example, the Percentage would be 200.
 
-An expanded how-to video on this subject here: https://www.youtube.com/watch?v=Wd5Ain8LQHA
+An expanded how-to video on this subject here: https://www.youtube.com/watch?v=5_Mn9KOyLb4
