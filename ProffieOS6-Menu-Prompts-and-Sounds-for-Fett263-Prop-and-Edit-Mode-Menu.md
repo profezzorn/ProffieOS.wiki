@@ -162,5 +162,6 @@ Example:
 *   Hundred = "hundred.wav"
 *   Thousand = "thousand.wav"
 *   Milliseconds = "mmillis.wav"
+*   Percent = "mpercent.wav"
 *   Point (decimal) = "mpoint.wav"
 *   Volts = "mvolts.wav"
