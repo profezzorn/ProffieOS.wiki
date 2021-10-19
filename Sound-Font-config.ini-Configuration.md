@@ -92,4 +92,5 @@ ProffieOS.SFX.EFFECTNAME.paired=0
 # Maximum allowed value is currently 255. The default is 100.
 # EFFECTNAME can be "clash", “preon”, “out”, “pstoff”, etc.
 ProffieOS.SFX.EFFECTNAME.volume=100
+
 ```
