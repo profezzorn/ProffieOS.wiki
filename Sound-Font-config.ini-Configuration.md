@@ -70,4 +70,26 @@ ProffieOSForceImageDuration=1000.0
 # swing threshold in order to trigger a spin sound.  Default is 360 or
 # one full rotation.
 ProffieOSSpinDegrees=360.0
+
+### ---- These below as of OS6 only ---- ###
+
+# Minimum acceleration for Accent Swing file Selection
+#recommended value is 20.0 ~ 30.0
+ProffieOSMinSwingAcceleration=20.0
+
+# Maximum acceleration for Accent Swing file Selection
+#must be higher than Min value to enable selection
+#recommended value is 100.0 ~ 150.0
+ProffieOSMaxSwingAcceleration=100.0
+
+# Match sequential effects such as preon->out.wav files
+# EFFECTNAME can be “preon”, “out”, “pstoff”, etc.
+# Set to 1 AND have the same number of files in the second effect to activate this feature.
+ProffieOS.SFX.EFFECTNAME.paired=0
+
+# Set the volume for each effect individually, in percent.
+# 50 makes it half as loud. 200 makes it twice as loud. 
+# Maximum allowed value is currently 255. The default is 100.
+# EFFECTNAME can be "clash", “preon”, “out”, “pstoff”, etc.
+ProffieOS.SFX.EFFECTNAME.volume=100
 ```
