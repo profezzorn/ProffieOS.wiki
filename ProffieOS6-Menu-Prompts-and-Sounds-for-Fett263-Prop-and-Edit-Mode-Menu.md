@@ -112,7 +112,6 @@ Example:
 *   Twist Retraction = "mtwstoff.wav"
 *   Up = "mup.wav" // Sound for increase
 *   Volume Down = "voldown.wav" // Sound for decreasing volume
-*   Volume Menu End = "vmend.wav"
 *   Volume Up = "volup.wav" // Sound for increasing volume
 *   Zooming In = "mzoom.wav" // Sound for color menu "zooming in"
 
