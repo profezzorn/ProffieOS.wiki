@@ -10,7 +10,7 @@ If you're running a Windows computer and this is the first time you are connecti
 Now click 'Connect' in the programmer. You should be prompted to connect to 'STM32  BOOTLOADER'.  
 Click 'Read'.  This will save a .bin file to your computer that is a backup of the programming on the board.
 A good idea might be to make a new folder to store your backups, something like:  
-`......lightsabers/backups/Graflex/` then name the download file 'Graflex_Nov11-2021.bin` 
+`/User.../lightsabers/backups/Graflex/` then name the download file 'Graflex_Nov11-2021.bin` 
 Note that this is not a config file and there isn't a way to tell how the board was configured from the downloaded file.
 
 If you later want to restore this backed up programming to your Proffieboard, you can go back to the page listed above, connect again, then click 'Write' and select the file you previously downloaded. This will restore the programming to the way it was.
