@@ -84,8 +84,11 @@ ProffieOSMaxSwingAcceleration=100.0
 
 # Match sequential effects such as preon->out.wav files
 # EFFECTNAME can be “preon”, “out”, “pstoff”, etc.
-# Set to 1 AND have the same number of files in the second effect to activate this feature.
-ProffieOS.SFX.EFFECTNAME.paired=0
+# Set to 1 *AND* have the same number of files in the second effect to activate this feature.
+# For example:
+# ProffieOS.SFX.preon.paired=1
+# ProffieOS.SFX.out.paired=1
+ProffieOS.SFX.EFFECTNAME.paired=1
 
 # Set the volume for each effect individually, in percent.
 # 50 makes it half as loud. 200 makes it twice as loud. 
