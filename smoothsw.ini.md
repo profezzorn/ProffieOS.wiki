@@ -1,7 +1,7 @@
 When one or more set of swingl/swingh (or lswing/hswing) files are present, ProffieOS will activate the
 SmoothSwing V1 or V2 algorithms. To decide which one to use, it will read a file called
 "smoothsw.ini", which can contain the following variables: (listed with their default values)
-
+```
  # SmoothSwing algorithm version, you probably want to set this to 2.
 Version=2
 
@@ -65,3 +65,4 @@ AccentSlashAccelerationThreshold=260.0
 # it is going to be playing one of the smoothswing pairs on loop.
 # The algorithm only picks a new swing pair of swingl and swingh sounds when it thinks 
 # it's safe to do so (when you're not in the middle of a swing).
+```
