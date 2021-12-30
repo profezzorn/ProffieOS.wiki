@@ -2,7 +2,7 @@ When one or more set of swingl/swingh (or lswing/hswing) files are present, Prof
 SmoothSwing V1 or V2 algorithms. To decide which one to use, it will read a file called
 "smoothsw.ini", which can contain the following variables: (listed with their default values)
 ```
- # SmoothSwing algorithm version, you probably want to set this to 2.
+# SmoothSwing algorithm version, you probably want to set this to 2.
 Version=2
 
 # Degrees of rotations per second required to reach full volume.
