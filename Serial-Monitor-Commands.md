@@ -114,3 +114,8 @@ Have the board deactivate all current blades, check the BladeID and pick a Blade
 ##  whatison
 
 Shows all the wav players, whether they are currently on or off, and what is loaded into each of them.
+
+## pow / aux / aux2
+
+These commands, (or any button name) can be used to send button events from the serial monitor.
+See [[Button Commands]] for more information.
