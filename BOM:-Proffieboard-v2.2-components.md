@@ -6,18 +6,10 @@ https://fredrik.hubbe.net/lightsaber/v5/partmap.html?fbclid=IwAR1_g4TkNHi3h8WSPA
 
 As of late, a couple of the parts are coming up as either unavailable or only available in bulk.
 
-This can serve as a running tab of alternative parts:  
-
-Designator - U40  
-Package - uQFN6  
-Quantity - 1  
-Designation - HSP061-2M6  
-Original Part - https://tinyurl.com/yxshduhf  
-Alternative part - https://tinyurl.com/y3bowobf  
-
-Designator - RN4  
-Package - R_Array_Convex_2x0402  
-Quantity - 1  
-Designation - 22ohm  
-Original Part - https://tinyurl.com/y3wefl3w  
-Alternative part - https://tinyurl.com/y4n2wm5w  
+ 
+#### This can serve as a running tab of alternative parts: 
+| Designator | Package | Qty | Designation | Original Part | Alternative part |
+|---|---|---|---|---|---|
+| U40   | uQFN6                 | 1 | HSP061-2M6  | https://tinyurl.com/yxshduhf | https://tinyurl.com/y3bowobf |
+| RN4   | R_Array_Convex_2x0402 | 1 | 22ohm       | https://tinyurl.com/y3wefl3w | https://tinyurl.com/y4n2wm5w |
+| Q7    | U-DFN2020-6           | 1 | DMP2075UFDB | https://tinyurl.com/yy6al56l | https://tinyurl.com/yyy223tx |
