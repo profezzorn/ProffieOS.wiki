@@ -192,3 +192,40 @@ The default is 2000. If you want the line out volume to follow the master volume
 
     #define LINE_OUT_VOLUME dynamic_mixer.get_volume()
 
+# ProffieOS 6.x defines:
+
+Enables dynamic blade dimming / blade length / clash threshold, controllable from ProffieOS Workbench or some props.
+
+    #define DYNAMIC_BLADE_DIMMING
+    #define DYNAMIC_BLADE_LENGTH
+    #define DYNAMIC_CLASH_THRESHOLD
+
+Enable storing the dynamic dimming / clash threshold. Doesn't do anything unless the corresponding DYNAMIC_* define is also used.
+
+    #define SAVE_BLADE_DIMMING
+    #define SAVE_CLASH_THRESHOLD
+
+Includes support for ssd1306 displays, but does not automatically enable it. This lets you declare your own display and set the size and controller for the display.
+
+    #define INCLUDE_SSD1306
+
+If present, these defines enable a butterworth highpass filter with the given order and cutoff frequency. The idea is to remove frequencies that your speaker can't reproduce anyways to put less stress on the speaker. The filter order defaults to 8. A reasonable cutoff frequncy might be 100Hz. The filter does not affect I2C or S/PDIF output if enabled.
+
+    #define FILTER_CUTOFF_FREQUENCY
+    #define FILTER_ORDER
+
+This define will make ProffieOS remember which file (of each effect) was played last and avoid playing it again next time. If there are only 2 of a particular sound, there is still a chance that the same sound is played to avoid simply flipping between them in a predictable pattern.
+
+    #define NO_REPEAT_RANDOM
+
+Uses a female talkie voice, only affects built-in error messages, for other sounds, go check out the Sound Library.
+
+    #define FEMALE_TALKIE_VOICE
+
+Saves memory by disabling old-fashioned styles. With this define, these styles will not be available in the ProffieOS Workbench.
+
+    #define DISABLE_BASIC_PARSER_STYLES
+
+Equivalent to DYNAMIC_BLADE_LENGTH, DYNAMIC_BLADE_DIMMING, DYNAMIC_CLASH_THRESHOLD, SAVE_VOLUME, SAVE_BLADE_DIMMING, SAVE_CLASH_THRESHOLD and SAVE_COLOR_CHANGE
+
+    #define ENABLE_ALL_EDIT_OPTIONS
