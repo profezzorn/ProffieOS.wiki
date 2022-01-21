@@ -37,10 +37,6 @@ Transition1Degrees=45
 # Default is 160.0 (1 to 360)
 Transition2Degrees=160.0
 
-# Set to 90 degrees to approximate double-blades
-# Default is 180.0 (90 double blade, 1 - 360 max)
-Transition3Degrees=180
-
 # If not zero, swngNNN.wav or swngNNN.wav will
 # be played when we reach this swing speed.
 # Unit is degrees per second, 450 is a reasonable value.
