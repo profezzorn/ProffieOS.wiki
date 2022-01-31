@@ -5,7 +5,7 @@ If you see this when trying to compile ProffieOS
 Then the combination of all the features and styles takes up too much space to fit on the board. Here is a list of things you can try to make it fit:
 
 ### Update to the latest available Arduino Proffieboard plug-in
-Arduino menu Tools>Board>Boards Manager, type "proffie" in the search box. Install or update to the latest version available in the dropdown menu. Specifically, 2.2.0 introduced a lot of optimizations to save compiled code size.
+Arduino menu Tools>Board>Boards Manager, type "proffie" in the search box. Install or update to the latest version available in the dropdown menu. Specifically, 3.6.0 introduced a lot of optimizations to save compiled code size.
 
 ### Use "smallest size"
 In the Arduino menu Tools->Optimize, you can select "smallest size". This will disable some optimizations that usually make the compiled code bigger. The program will run a little slower, but that is generally not a problem.
