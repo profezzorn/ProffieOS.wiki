@@ -1,4 +1,6 @@
-When you give your button names, those names become serial monitor commands that you can use to trigger button events from the serial monitor. The default config files tends to use "pow", "aux" and "aux2" as names for the available buttons, which means that those commands can be used from the serial monitor.
+The following instructions require `#define DISABLE_DIAGNOSTIC_COMMANDS` to NOT be enabled in the CONFIG_TOP section of the config file.
+
+A config files typically uses "pow", "aux" and "aux2" as names for the available buttons, which means that those names can be used as commands from the Serial Monitor.
 
 If you just type "pow", it will send an event which will match one of these cases in your prop file:
 
