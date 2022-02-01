@@ -1,6 +1,6 @@
 The following instructions require `#define DISABLE_DIAGNOSTIC_COMMANDS` to NOT be enabled in the CONFIG_TOP section of the config file.
 
-A config files typically uses "pow", "aux" and "aux2" as names for the available buttons, which means that those names can be used as commands from the Serial Monitor.
+A config file typically uses "pow", "aux" and "aux2" as names for the available buttons, which means that those names can be used as commands from the Serial Monitor.
 
 If you just type "pow", it will send an event which will match one of these cases in your prop file:
 
