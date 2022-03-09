@@ -9,7 +9,7 @@ So for example, if it was pointing at a closing brace at the end of a preset, th
 It could also be pointing at a Closing brace that it came to without having read an Opening brace first. 
 In that case, back at the beginning of a section, a preset, or higher up in the config, there's a missing opening brace somewhere. In other words, it's missing it's paired brace and it's saying....close? Close what? Nothing told me to open (missing open brace)
 
-# **Incorrect number of blade styles in preset**
+# Incorrect number of blade styles in preset
 You have to have a blade style for every "blade" defined in the Bladeconfig section at the bottom of your config file.
 If you have 3 blades (a main blade, a crystal chamber LED, and another LED pixel accent for example), then there needs to be 3 blade styles in each preset.
 This error, pointing to the last closing brace of the CONFIG_PRESETS section usually indicates you have a preset with too little or too many styles.
@@ -17,7 +17,25 @@ This error, pointing to the last closing brace of the CONFIG_PRESETS section usu
 error: cannot convert 'const char*' to 'StyleFactory*' in initialization
  };
  ^
+```  
+
+# Transparent color as base layer
+The error generated if this is the case will say:
 ```
+error: conversion from 'RGBA_um_nod' to non-scalar type 'OverDriveColor' requested
+```  
+The base layer of a blade style can not be an AlphaL with transparency.
+Such as:  
+```
+StylePtr<Layers<
+  AlphaL<Red,Int<16000>>,...........
+```  
+The quick fix is to simply add a Black layer underneath everything else, since that won't be a visible difference, and it qualifies as a solid color as the first layer. So like:
+```
+StylePtr<Layers<Black,
+  AlphaL<Red,Int<16000>>,...........
+```  
+
 
 ## Example for the next few sections:
 A config file named my_config.h that contains 2 blades, therefore 2 blade styles per preset. Here’s the preset:
