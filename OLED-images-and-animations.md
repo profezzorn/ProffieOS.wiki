@@ -23,8 +23,8 @@ This file is now ready to play. The same format applies for on, boot, and the re
 We can also use "convert" to break out an mp4 video file to individual bmp frames for stacking and looping
 
     convert file.mp4 font.bmp
-The result here will be one bmp file for each frame of the movie clip, numbered sequentially.
-
+The result here will be one bmp file for each frame of the movie clip, numbered sequentially.  
+Then process them the same way as above with the previous command.  
     
 # **Non-looped Animations**  
 To make non-looped animations, we need to concatenate the files together into a .pbm file without the vertical stacking. We can use the same Imagemagick "convert" command as above, just without the -append option.  
