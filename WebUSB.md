@@ -34,3 +34,6 @@ If you're having problems with making WebUSB work on Windows 10, it may be becau
 The WebUSB app will work on Windows, Linux and Android, but to get BLE working on IOS, you might need to install a WebBLE enabled browser on you IOS device (chrome for IOS does not suppert WebBLE yet). 
 
 Bluefy (free) from the appstore works perfect with the WebUSB app. https://apps.apple.com/us/app/bluefy-web-ble-browser/id1492822055
+
+Here's a tutorial for how to get around the ProffieOS Workbench webpage:  
+https://fredrik.hubbe.net/lightsaber/webusb.html
