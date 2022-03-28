@@ -32,3 +32,11 @@ ProffieOS contains a few simple blade styles can be selected, used and customize
     #define DISABLE_BASIC_PARSER_STYLES
 
 to your config file.
+
+### Use ProffieOS Workbench webpage, Edit Mode, or edit presets.ini by hand to add more presets.
+Additional presets can be added to the saber by re-using existing code from the config file that was uploaded.
+This will use no additional FLASH memory.  
+This is done by instructing the OS to use an existing preset's blade style in a new preset, assigning any font, and even changing the color of the blade for that new preset. More information can be found at these links:  
+https://fredrik.hubbe.net/lightsaber/webusb.html  
+https://www.fett263.com/proffieOS6-edit-mode.html  
+https://github.com/profezzorn/ProffieOS/wiki/Editing-presets.ini-by-hand
