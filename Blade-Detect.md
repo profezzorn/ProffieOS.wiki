@@ -16,7 +16,7 @@ Example BladesConfig using Blade Detect:
 Blade detection is activated by using the BLADE_DETECT_PIN define in the [CONFIG_TOP](https://github.com/profezzorn/ProffieOS/wiki/The-CONFIG_TOP-section) section of the config file.  
 The pin number can either be just a number, or a symbolic name like "blade2Pin". See these 2 examples:   
 
-    #define BLADE_DETECT_PIN 8
+    #define BLADE_DETECT_PIN 0
 or  
 
     #define BLADE_DETECT_PIN blade4Pin  
