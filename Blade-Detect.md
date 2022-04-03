@@ -9,9 +9,12 @@ Example BladesConfig using Blade Detect:
 
       { NO_BLADE,
         WS281XBladePtr<144, bladePin, Color8::GRB, PowerPINS<bladePowerPin2, bladePowerPin3> >(),
-        CONFIGARRAY(no_blade) }
+        CONFIGARRAY(no_blade), "nbsave" }
     };
 ```
+
+Please note the "nbsave" part, which will make ProffieOS save presets.ini and other related save files into the "nbsave/" directory on the SD card. If that directory doesn't exist, saving will fail, but that might be ok for the no-blade case.
+
   
 Blade detection is activated by using the BLADE_DETECT_PIN define in the [CONFIG_TOP](https://github.com/profezzorn/ProffieOS/wiki/The-CONFIG_TOP-section) section of the config file.  
 The pin number can either be just a number, or a symbolic name like "blade2Pin". See these 2 examples:   
