@@ -155,12 +155,13 @@ Start with the volume used last
 
 # ProffieOS 4.x defines
 
-From OS4.7 onward after uploading all .INI file will be deleted, which may contain some alteration to you presets from colorcahngemode, volume etc.
-To retain this additional information even after re-flashing of you ProffieOS use;
+From OS4.7 onward:  
+After uploading, all .INI file will be deleted from the SD card. These files may contain modifications to your uploaded config file such as saved colorcahngemode info, volume etc.
+To retain this additional information even after re-flashing ProffieOS to the board, use:
 
     #define KEEP_SAVEFILES_WHEN_PROGRAMMING
 
-If your board is not mounted at 90 degree angles to the hilt, you can use this define
+If your board is not mounted at 90 degree angles to the hilt, you can use this define:
 
     #define ORIENTATION_ROTATION X,Y,Z
 
