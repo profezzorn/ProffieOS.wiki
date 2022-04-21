@@ -15,7 +15,7 @@ When using SimpleBladePtr<> or StringBladePtr<> in your blade array, you have to
     };
 
 MaxAmps should be the maximum current that the LED allows. In this case, 1.0A.
-MaxVolts is the forward voltage at which the you get the maximum number of amps. In this case 3.15 volts.
+MaxVolts is the forward voltage at which you get the maximum number of amps. In this case 3.15 volts.
 "P2" stands for "second point", and P2Amps/P2Volts specifies another point on the amp/volt curve. In the case above, it says that at 3.05 volt, the LED will draw 0.7 Amps.
 
 Generally, MaxAmps can be found in the data sheet for the LED. And while you can also get the other values from the data sheet, it is preferable to measure them, as the forward voltages can vary from led to led and a small amount of difference in voltage can mean a fairly large difference in current.
