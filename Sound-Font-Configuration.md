@@ -69,7 +69,6 @@ See [The-CONFIG_PROP-section](The-CONFIG_PROP-section) for a list of prop files 
 |                      | `melt`    | Simulate stabbing and melting an object with blade tip.|
 |                      | `bgnmelt` | Begin melt |
 |                      | `endmelt` | End melt |
-
 | `poweronf`           | N/A       | Force power on. (not yet implemented in ProffieOS) |
 | `font`               | `font`    | Played when you switch to this preset. |
 |  N/A                 | `ccbegin` | Played when entering color change mode. |
