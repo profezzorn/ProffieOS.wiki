@@ -39,36 +39,44 @@ The decision of which directory to use is done _once_ for all files with the sam
 ## Sound Effect Names
 The name part of the filename needs to be one that ProffieOS can recognize. Sounds can either be monophonic (Plecter) or polyphonic (Naigon Electronics) style. ProffieOS will automatically decide if a specific sound type is monophonic or polyphonic font based on the filename. Monophonic sounds will smoothly join with the hum when they are finished playing. Polyphonic sounds will automatically mix with the hum sound. Keep in mind that you cannot mix mono and polyphonic sounds for the same effect. For example, if you are using `clash`, you cannot use `clsh` as well. You can, however, mix for different effects. You could use `clash` alongside `blst` in the same font for example.
 
-The following assumes you have a two button saber (PWR and AUX), and are using the default saber.h prop config. If you are not, the trigger actions may differ. See the main [How to use ProffieOS](How-to-use-it) page for more details.
+The following sounds are triggered along with blade animations. The buttons, gestures, or actions used to trigger them is specific to the prop file being used.  
+See [The-CONFIG_PROP-section](The-CONFIG_PROP-section) for a list of prop files included with ProffieOS. Additional sounds are available when using some props, such as `quote`. Each prop will have instructions in the top comment section for how to use it.  If you are using the default saber.h prop, you can also read [How to use ProffieOS](How-to-use-it) for more details.
 
 #### List of Names and Effects
 | Monophonic Filename | Polyphonic Filename | Effect |
 |---|---|---|
-| `boot`               | `boot`    | Played when ProffieOS boots up |
-| `swing`              | `swng`    | Played when you move the saber around |
-| N/A                  | `swingl`  | If present with `swingh`, the [SmoothSwing algorithm](#SmoothSwing-Configuration) will be used to generate swing sounds from these files instead |
-| N/A                  | `swingh`  | If present with `swingl`, the [SmoothSwing algorithm](#SmoothSwing-Configuration) will be used to generate swing sounds from these files instead |
+| `boot`               | `boot`    | Played when ProffieOS boots up. |
+| `swing`              | `swng`    | Accent swing sounds that play near the peak of a swing motion.|
+| N/A                  | `swingl`  | If present with `swingh`, the [SmoothSwing algorithm](#SmoothSwing-Configuration) will be used to generate swing sounds from these files when the saber is moved around. |
+| N/A                  | `swingh`  | If present with `swingl`, the [SmoothSwing algorithm](#SmoothSwing-Configuration) will be used to generate swing sounds from these files when the saber is moved around. |
 | `hum`                | `hum`     | Played when the saber is on and stationary (looped) |
-| `poweron`            | `out`     | Played when you turn the saber on (Short press PWR button when off) |
-| `poweroff`, `pwroff` | `in`      | Played when you turn the saber off (Short press PWR button when on) |
+| `poweron`            | `out`     | Extension sound when you ignite the blade. |
+| `poweroff`, `pwroff` | `in`      | Retraction sound when the blade is shut off. |
 | `clash`              | `clsh`    | Played when you hit something with the saber |
-| `force`              | `force`   | Force use sound (Long press PWR and release) |
-| `slsh`               | `slsh`    | Played when you make a swing that is accelerating faster than the threshold set in either config.ini or smoothsw.ini (3.x and up) |
-| `stab`               | `stab`    | Played when you make a stabbing motion (3.x and up) |
-| `blaster`            | `blst`    | Played when you short press the AUX button |
-| `lockup`             | `lock`    | Activated by holding PWR, then triggering a clash (looped until PWR is released) |
+| `force`              | `force`   | Force use sound.|
+| `slsh`               | `slsh`    | Played when you make a swing that is accelerating faster than the threshold set in either config.ini or smoothsw.ini (OS3.x and up) |
+| `stab`               | `stab`    | Played when you make a stabbing motion (OS3.x and up) |
+| `blaster`            | `blst`    | Blaster deflection sound. |
+| `lockup`             | `lock`    | Sound when blades come together and struggle. |
 | `bgnlock`            | `bgnlock` | Played when lockup starts |
 | `endlock`            | `endlock` | Played when lockup ends (if not present, clash is used) |
-| `drag`               | `drag`    | Activated by pointing the saber down, holding PWR, and triggering a clash (looped until PWR is released) |
-| `bgndrag`            | `bgndrag` | begin drag |
-| `enddrag`            | `enddrag` | end drag |
-| `poweronf`           | N/A       | Force power on (not yet implemented) |
-| `font`               | `font`    | Played when you switch to this font/preset. |
-|  N/A                 | `ccbegin` | Played when entering color change mode |
+| `drag`               | `drag`    | Sound for dragging the tip of the saber blade. |
+| `bgndrag`            | `bgndrag` | Begin drag |
+| `enddrag`            | `enddrag` | End drag |
+|                      | `lb     ` | Force lightning block. |
+|                      | `bgnlb`   | Begin lightning block. |
+|                      | `endlb`   | End lightning block. |
+|                      | `melt`    | Simulate stabbing and melting an object with blade tip.|
+|                      | `bgnmelt` | Begin melt |
+|                      | `endmelt` | End melt |
+
+| `poweronf`           | N/A       | Force power on. (not yet implemented in ProffieOS) |
+| `font`               | `font`    | Played when you switch to this preset. |
+|  N/A                 | `ccbegin` | Played when entering color change mode. |
 |  N/A                 | `ccend`   | Played when exiting color change mode |
 |  N/A                 | `ccchange` | Played when changing color in "stepped" color change mode |
-| `preon`              | `preon`    | Played before the saber turns on |
-| `pstoff`             | `pstoff`   | Played after the saber turns off |
+| `preon`              | `preon`    | Played before the blade turns on |
+| `pstoff`             | `pstoff`   | Played after retraction when the blade turns off |
 
 #### Thermal Detonator Props
 * `bgnarm` - when the td is arming
