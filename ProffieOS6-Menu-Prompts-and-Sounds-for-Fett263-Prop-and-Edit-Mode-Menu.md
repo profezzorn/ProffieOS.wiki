@@ -1,5 +1,7 @@
 # Menu Prompts and Sounds for ProffieOS6 
-The following sound files should be included in "common" folder on SD card (but can also exist in each font folder as needed):
+The following sound files should be included in "common" folder on SD card (but can also exist in each font folder as needed).  
+The sounds can be downloaded at the following page, where you can choose from a variety of versions and languages:  
+https://fredrik.hubbe.net/lightsaber/sound/
 
 Example:
 * PHRASE (or sound) = "filename" // notes if applicable
