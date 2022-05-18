@@ -37,7 +37,7 @@ To make non-looped animations, we need to concatenate the files together into a 
 
 On windows, this can be done with the "copy" command, like so:
 
-     copy /b ?.bmp font.pbm 
+     copy /b *.bmp font.pbm 
 
 Also, using the Imagemagick "convert" program, we can directly convert an mp4 file into a non-looping pbm animation. For this, you should use a file pre-cropped to 128x32:
 
