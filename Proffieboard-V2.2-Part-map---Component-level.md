@@ -14,6 +14,7 @@ https://github.com/profezzorn/ProffieOS/wiki/BOM:-Proffieboard-v2.2-components-a
 | U2   | Motion chip    | Played when you move the saber around |
 | U1   | Audio Amplifier|
 | U3   | Booster |
+| U60  | 3.3V Regulator | Feeds the CPU, SD card |
 | L1   | Booster coil |
 | Q7   | Dual pFET | Used to control current to SD card and as reverse-current protection for most of the board. (Except for Q1-Q6) |
 | Y1   | Clock crystal | (together with C7/C8) |
