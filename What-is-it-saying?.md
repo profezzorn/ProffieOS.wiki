@@ -3,7 +3,7 @@ ProffieOS has several spoken error messages. While spoken error messages are mea
 ### Font directory not found
 This happens when the font specified in your your current preset cannot be found on the SD card. A common reason for this is having copied the "ProffieOS_SD_Card" directory to the SD card. What you're supposed to do is to just copy the contents of that directory.
 
-### Font directory too long
+### Font directory too long - Teensysaber boards only as of ProffieOS 6.x.
 If your font directory can't be found AND the name is longer than 8 characters, you may get this error message. Check the path and name of the font folder you specified in the preset and make sure it matched exactly on the SD card.
 
 ### SD card not found
