@@ -2,7 +2,7 @@ ProffieOS has several spoken error messages. While spoken error messages are mea
 
 ### Font directory not found
 This happens when the font specified in your your current preset cannot be found on the SD card. A common reason for this is mispelling the font name in one of the 2 places; the SD card or the preset. They need to be identically spelled with no spaces preferably.  
-It may also be a path problem. For example `"Greyscale/CODA"` is not the same as "CODA". The preset's font path must match the folder structure on the SD card.  
+It may also be a path problem. For example "Greyscale/CODA" is not the same as "CODA". The preset's font path must match the folder structure on the SD card.  
 It could also be if "ProffieOS_SD_Card" sounds were downloaded and put incorrectly on the SD card. What you're supposed to do is to just copy the contents of that directory to the root level of the SD.
 
 ### Font directory too long - Teensysaber boards only as of ProffieOS 6.x.
