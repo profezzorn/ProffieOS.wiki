@@ -31,9 +31,10 @@ ProffieOSMaxSwingVolume=2.0
 # started. Can be 0.0-1.0. Defaults to 0.5 (50%).
 ProffieOSSwingOverlap=0.5
 
-# How much to duck the hum when the swing is playing.                        
-# Defaults to 0.2 (hum volume is decreased by 20% of swing volume)      
-ProffieOSSmoothSwingDucking=0.2
+# This is used to control the volume of the combined hum and smoothswings
+# when an accent swing plays.                       
+# Defaults to 0.2 (volume is decreased by 20% of swing volume)    
+ProffieOSSmoothSwingDucking=0.2 
 
 # How slow (degrees per second) the swing has to be before it's not considered a
 # swing anymore. Default 200.
