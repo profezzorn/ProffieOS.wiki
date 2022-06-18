@@ -49,7 +49,7 @@ So instead of editing every single argument that pertains to speed throughout th
 
 Same as above, but an additional argument of stride length is added like this:
 
-     SubBlade(first_led, last_led, stride_length, blade_definition)
+     SubBladeWithStride(first_led, last_led, stride_length, blade_definition)
 
 So to split the 264 pixel strip into 2 x 132 pixel blades, we would do this :
 
