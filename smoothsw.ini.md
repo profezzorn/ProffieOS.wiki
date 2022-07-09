@@ -40,6 +40,7 @@ Transition2Degrees=160.0
 # If not zero, swngNNN.wav or swngNNN.wav will
 # be played when we reach this swing speed.
 # Unit is degrees per second, 450 is a reasonable value.
+# Default is 0.0
 AccentSwingSpeedThreshold=450
 
 # If not zero AND accent swings are on, this defines the threshold for when
