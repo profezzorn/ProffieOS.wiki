@@ -73,24 +73,31 @@ For this, you should use a file pre-cropped to 128x32:
 `convert file.mp4 font.pbm`
 
 ## Seeing a preview of the results 
-An easy way to preview your bmp image/animation is to just drag it into a Chrome browser window.
+An easy way to preview the bmp image/animation is to just drag it into a Chrome browser window.
 The bmp file should look tall, stacked for as many frames as you processed (some lengthy animations are very tall skinny images).  
   
 The non-looping pbm file won't view in the same way, so while it's pretty easy to just copy it to the SD card and actually view it on the OLED itself, there is another way to preview it, again using Imagemagick.  
-Make a gif file from your frames, and then you CAN drag it onto the browser window to watch the playback.  
+Make a gif file from the frames, and then it CAN be dragged onto the browser window to watch the playback.  
 * Note - while gifs of pbm files will loop in the browser, the pbm will play once on the OLED using ProffieOS.
 The command to make the gif is very similar.  
-* Note - the delay speed here is pretty close to real life speed when set to ~3 as seen below.  
+* Note - the delay speed here is pretty close to on-display speed when set to ~3 as seen below.  
 `convert -delay 3 *.jpg preview.gif`  
-If you want to "boomerang" the animation by adding a reversed order of frames to the end,   
-make the gif as above, then use this command:  
+If we wanted to "boomerang" the animation by adding a reversed order of frames to the end,   
+we make the gif as above, then use this command:  
 `convert preview.gif -coalesce -duplicate 1,-2-1 -quiet -layers OptimizePlus -loop 0 boomerang.gif`  
 then just convert back to bmp or pbm.  
  `convert boomerang.gif font.pbm`
 
 
-# **Inverted color results**
+## Inverted color results
 If the final bmp image/animation is inverted colors on the OLED itself, a simple fix could be:  
 - opening the file in MSpaint, (or the online java script based version at http://jspaint.app)  
 - choose menu Image>Invert Colors,     
-- File>Save and save as Monochrome Bitmap. The browser downloads to your set downloads location.
+- File>Save and save as Monochrome Bitmap. The browser downloads to the set downloads location.  
+
+## Orientation
+Lastly, if the image is displayed upside down on the installed screen, we can easily rotate it 180 degrees by adding  
+a define to the CONFIG_TOP section of the uploaded config file:  
+`#define OLED_FLIP_180`  
+There's also an option to flip it mirror image:  
+`#define OLED_MIRRORED`
