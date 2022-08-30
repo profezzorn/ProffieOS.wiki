@@ -5,11 +5,19 @@ Typically, whenever you reupload through Arduino the existing .ini files are ign
 
 `#define KEEP_SAVEFILES_WHEN_PROGRAMMING`
 
-This define will allow you to keep all previous Edits (so long as the .ini files were not erased or overwritten).
+This define will allow you to keep all previous Edits (so long as the .ini files were not erased or overwritten). As such this define is intended to be used when you no longer wish to upload changes via Arduino and only edit the saber via Edit Mode or ProffieOS Workbench.
 
-### However, it's important to note the following.  
+### However, BEFORE USING THIS DEFINE it's important to note the following.  
 
-#1 With #define KEEP_SAVEFILES_WHEN_PROGRAMMING changes to fonts or tracks in the config you upload will not be seen so if you change the font or track on a preset the OS will continue to use the font and track that were set in the presets.ini for that preset.  You would have to use Edit Mode, ProffieOS Workbench or manually change the font or track in the .ini file after the upload to reflect the change.
+#1 With #define KEEP_SAVEFILES_WHEN_PROGRAMMING changes to fonts, tracks, colors/settings, control defines (i.e. gestures) as well as volume, blade length and clash threshold in the config you upload will not be used, instead the saber will continue to use any previous values that exist in the .ini files.
+This means that if you're trying to make changes or adjustments via uploading changes to the config those changes may not actually appear on your saber after the upload if there are different values in the related .ini.  So if you have a specific clash threshold or a font already in a .ini file the new value you put into your config and uploaded would not appear so you would then use Edit Mode or ProffieOS Workbench to make your adjustments.
+For this reason, it is not recommended that you add this define until you have the baseline for your saber set for the following:
+* clash_threshold (CLASH_THRESHOLD_G)
+* max volume (VOLUME) 
+* max blade length (set in BladeConfig for each blade)
+* all desired styles (see below)
+* other starting settings such as swing on speed, lockup delay, clash detect, max clash, brightness
+Once you have the saber set up in the form and with all styles that you want you would then add the above define to allow for all future adjustments and edits to made using Edit Mode or ProffieOS Workbench as intended.
 
 #2a The style number in presets.ini is based on the order of the styles in the recently uploaded config beginning with 0.  So all styles in the first preset of your config are equal to "style number 0".  So if you change style code in a preset all presets that were edited to use "style number 0" will reflect the new style from the most recently uploaded config.  
 If this is not desired it is recommended you add new style code to a new preset at the end of the config and use an editing method to change on the desired presets.
@@ -26,3 +34,5 @@ If it's absolutely necessary to remove the style entirely then you will need to 
 `style=builtin 14 1`
 
 and change the "14" to any number between 0 and 13 corresponding to the style you want.  See [Edit presets.ini by Hand](https://github.com/profezzorn/ProffieOS/wiki/Editing-presets.ini-by-hand) for more information.
+
+Once you have all of the initial settings and the styles you want uploaded to your saber you can then use this define to move all edits to Edit Mode or ProffieOS Workbench.
