@@ -30,7 +30,7 @@ You can also add a number to work with double/triple/quad-clicks. So for instanc
     case EVENTID(BUTTON_POWER, EVENT_SECOND_SAVED_CLICK_SHORT, MODE_OFF):
     case EVENTID(BUTTON_POWER, EVENT_SECOND_SAVED_CLICK_SHORT, MODE_ON):
 
-Finally, these commands can also be used as modifiers for other commands. For instance, if you type "pow clash", it will run the clash command with the "pow" button modifier set, which would match a case like this:
+Finally, these commands can also be used as modifiers for other commands. For instance, to execute a clash with the power button held, you'd type "pow clash", which would match a case like this:
 
     case EVENTID(BUTTON_NONE, EVENT_CLASH, MODE_ON | BUTTON_POWER):
     case EVENTID(BUTTON_NONE, EVENT_CLASH, MODE_OFF | BUTTON_POWER):
