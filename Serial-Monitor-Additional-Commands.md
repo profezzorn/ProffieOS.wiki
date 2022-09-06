@@ -44,10 +44,6 @@ Make this connection the default connection (if using something other than Ardui
 
 Show how much dynamic memory is allocated.
 
-## monitor <topic>
-
-Toggle extra debug printouts. Topic is one of: swings, gyro, samples, touch, battery, pwm, clash, temp, strokes, serial, fusion, var
-
 ##  whatison
 
 Shows all the wav players, whether they are currently on or off, and what is loaded into each of them.
