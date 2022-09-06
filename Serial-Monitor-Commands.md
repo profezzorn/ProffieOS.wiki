@@ -113,11 +113,11 @@ See [[Button Commands]] for more information.
 # Editing Presets in Place (writes to presets.ini)
 ## rotate
 
-Rotates presets (???)
+Rotating is an alternative to saving the current preset. It puts the last preset first and saves presets.ini/tmp.
 
 ## list_presets
 
-Prints currently programmed presets. (???)
+Prints currently programmed presets.
 
 ## set_font FONTNAME
 
