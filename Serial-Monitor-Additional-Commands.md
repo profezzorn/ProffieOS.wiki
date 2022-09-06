@@ -15,10 +15,6 @@ Show the blade ID.
 
 Print the current contents of the dac buffer.
 
-## monitor <topic>
-
-Toggle extra debug printouts. Topic is one of: swings, gyro, samples, touch, battery, pwm, clash, temp, strokes, serial, fusion, variation
-
 ## list_named_style
 
 List all available named styles.
@@ -62,7 +58,8 @@ Turn apa102 blade on off.
 <br/>
 The following requires ENABLE_WS2811 defined:   
 ## blade on/off
-Turn ws2811 blade on off.  
+Turn ws2811 blade on off. 
+<br/> 
 The following requires ENABLE_DEVELOPER_COMMANDS defined:    
 ## state
 Displays if WS2811 is on or off
@@ -70,7 +67,11 @@ Displays if WS2811 is on or off
 <br/>
 *NOTE* - The following commands only work if  
 `#define DISABLE_DIAGNOSTIC_COMMANDS` in _NOT_ active in the config.h file. 
- 
+
+## monitor <topic>
+
+Toggle extra debug printouts. Topic is one of: swings, gyro, samples, touch, battery, pwm, clash, temp, strokes, serial, fusion, variation
+
 ## volumes
 
 Prints volumes of sounds currently occupying wav players.
