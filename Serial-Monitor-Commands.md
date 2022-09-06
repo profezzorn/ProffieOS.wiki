@@ -1,51 +1,44 @@
-This is an incomplete list, but it contains some of the most useful commands you can use in the serial monitor.
+This a list of some of the most typical commands you can use in the Serial Monitor.  
+The console can be opened in Arduino by choosing menu Tools>Serial Monitor.  
+Type the command in the top box and hit return, or click the "Send" button on the right side.  
+*Note* - Commands listed under the **Diagnostic Commands** section below only work if  
+`#define DISABLE_DIAGNOSTIC_COMMANDS` in NOT active in the config.h file. 
 
-Note, many of these will not work if you have #define DISABLE_DIAGNOSTIC_COMMANDS in your config file.
+## version
 
-## sdtest
+Prints which ProffieOS version is running.
 
-Tests the speed of the sd card. From ProffieOS 3.x and forward, this will read all the files in the current
-font, then present an average speed and a histogram of how long it took to read each block and open each file.
+## reset
 
-## sdtest all
+Reboots the Proffieboard.
 
-Like the "sdtest" command, but reads every file on the SD card, this can take a while.
+## RebootDFU
+
+Reboots the Proffieboard as STM32BOOTLOADER device.
+
+## get_volume
+
+Displays the current volume.
 
 ## set_volume xxxx
 
-Sets the current volume of the board. Overrides the value uploaded in your config.h file
+Sets the current volume of the board. Overrides the value uploaded in your config.h file.
 
-## beep
+## n
 
-Plays a few beeps, great for testing if your speaker is working.
+Go to next preset.
 
-## top
+## p
 
-Prints statistics about how often things are running and how much cpu they are using. If something is slow, start by running this command a few times and see if something sticks out at you.
+Go to the previous preset.
 
-## pwd
+## on
 
-Shows what font directory is currently active.
+Turn the saber on.
 
-## cd <directory>
+## off
 
-Use this font directory.
-
-## play <file>
-
-Plays a particular file.
-
-## play_track <file>
-
-Like "play", but uses the track player to play it, which means that you can stop the track with "stop_track".
-
-## stop_track
-
-Stops the currently playing track, if any.
-
-## ccmode
-
-Enter color change mode.
+Turn the saber off.
 
 ## clash
 
@@ -65,57 +58,105 @@ Trigger a stab effect.
 
 ## lock
 
-Toggle lockup mode.
+Begin/end lockup mode.
 
-## n
+## lblock/lb
 
-Go to next preset.
+Begin/end lightning block.
 
-## p
+## drag
 
-Go to the previous preset.
+Begin/end drag.
 
-## on
+## melt
 
-Turn the saber on.
+Begin/end melt.
 
-## off
+## ccmode
 
-Turn the saber off.
+Enter/exit color change mode.
 
+## cd <directory>
+
+Use the specified font directory.
+
+## pwd
+
+Shows what font directory is currently active.
+   
 ## dir <directory>
 
-Show the contents of a directory on the SD card.
+Show the contents of a directory on the SD card. dir with no specified target will display the current font directory contents. 
 
-## effects
+## play <file>
 
-Show how many effect files have been found in the current font directory.
+Plays a particular file.
 
-## malloc
+## play_track <file>
 
-Show how much dynamic memory is allocated.
+Like "play", but uses the track player to play it, which means that you can stop the track with "stop_track".
 
-## version
+## stop_track
 
-Show the ProffieOS version.
+Stops the currently playing track, if any.
 
-## monitor <topic>
-
-Toggle extra debug printouts. Topic is one of: swings, gyro, samples, touch, battery, pwm, clash, temp, strokes, serial, fusion, var
-
-##  RebootDFU 
-
-Reboot the board into bootloader mode.
-
-##  scanid
+## scanid
 
 Have the board deactivate all current blades, check the BladeID and pick a BladeConfig [] array based on the new detected BladeID.
 
-##  whatison
+## pow / aux / aux2 (or any button name)
 
-Shows all the wav players, whether they are currently on or off, and what is loaded into each of them.
-
-## pow / aux / aux2
-
-These commands, (or any button name) can be used to send button events from the serial monitor.
+These commands can be used to send button events from the Serial Monitor.
 See [[Button Commands]] for more information.
+
+# Editing Presets in Place (writes to presets.ini)
+## rotate
+
+Rotates presets (???)
+
+## list_presets
+
+Prints currently programmed presets. (???)
+
+## set_font FONTNAME
+
+Set current font.
+
+## set_track (full path to)TRACK
+
+Sets current track. 
+
+## set_name NAME
+
+Set current preset name.
+
+## set_style
+
+Set current style.  
+  
+<br/>
+<br/>  
+
+# Diagnostic Commands
+
+## beep
+
+Plays a few beeps, great for testing if your speaker is working.
+
+## dir
+
+List contents of current font directory.
+
+## effects
+
+List all found effect sounds in font search path.
+
+## sdtest
+
+Tests the speed of the sd card. From ProffieOS 3.x and forward, this will read all the files in the current
+font, then present an average speed and a histogram of how long it took to read each block and open each file.
+
+## sdtest all
+
+Like the "sdtest" command, but reads every file on the SD card, this can take a while.
+
