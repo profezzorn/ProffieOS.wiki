@@ -108,7 +108,11 @@ Have the board deactivate all current blades, check the BladeID and pick a Blade
 ## pow / aux / aux2 (or any button name)
 
 These commands can be used to send button events from the Serial Monitor.
-See [[Button Commands]] for more information.
+See [[Button Commands]] for more information.  
+
+## blink N
+
+Blink Status LED N times (Proffieboard V3 only)
 
 # Editing Presets in Place (writes to presets.ini)
 ## rotate
