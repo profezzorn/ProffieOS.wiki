@@ -79,7 +79,7 @@ Enter/exit color change mode.
 
 ## cd <directory>
 
-Use the specified font directory.
+Use the specified font directory. Full path needs to be provided.
 
 ## pwd
 
@@ -87,7 +87,7 @@ Shows what font directory is currently active.
    
 ## dir <directory>
 
-Show the contents of a directory on the SD card.  
+Show the contents of a directory on the SD card. Full path needs to be provided. 
 
 ## play <file>
 
