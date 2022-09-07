@@ -87,7 +87,7 @@ Shows what font directory is currently active.
    
 ## dir <directory>
 
-Show the contents of a directory on the SD card. dir with no specified target will display the current font directory contents. 
+Show the contents of a directory on the SD card.  
 
 ## play <file>
 
