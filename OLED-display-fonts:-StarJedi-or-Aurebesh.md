@@ -6,6 +6,9 @@ Lowercase 'o' is 'O', but a capital 'O' is a stylized 'N'.
 
 If you install the font on your computer (it's in ProffieOS/display), and choose it as the font in a text editor, you can run through the whole keyboard and see what each character generates.  
 
+Additionally, to have the "name" argument at the end of a blade style be displayed in Aurebesh language,  
+add `#define USE_AUREBESH_FONT` to the config file.
+
 Tip:  
 If you want to split the message up across 2 lines use a newline \n, so like:  
 "darth\nvader"  
