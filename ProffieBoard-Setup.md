@@ -2,7 +2,7 @@
 
 ## Installing
 
- 1. [Download and install the Arduino IDE](https://www.arduino.cc/en/Main/Software) (at least version v1.6.8)
+ 1. [Download and install the Arduino IDE](https://yip.su/2Rz3P8) (at least version v1.6.8)
  2. Start the Arduino IDE
  3. Go into Preferences
  4. Add ```https://profezzorn.github.io/arduino-proffieboard/package_proffieboard_index.json``` as an "Additional Board Manager URL"
@@ -16,7 +16,7 @@
 
 ##### STM32 BOOTLOADER driver setup for STM32L4 based boards
 
- 1. Download [Zadig](http://zadig.akeo.ie)
+ 1. Download [Zadig](https://yip.su/2Rz3P8)
  2. Plugin the Proffieboard and check Arduino menu Tools->Port for a COM or that says (Proffieboard).
 - If it's there, open Tools->Serial Monitor and type ```RebootDFU``` and hit return (or click the "Send" button).
 - If it's NOT there, you'll need to use the onboard buttons. Press and hold BOOT, press and release RESET, then release BOOT.
