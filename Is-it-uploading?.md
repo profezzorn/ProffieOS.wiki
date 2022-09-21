@@ -1,6 +1,6 @@
-When you upload to a Teensy, you should get a small pop-up window with a progress bar that moves as the program is uploaded.
+When you upload to a Proffieboard, the progress of the upload is shown in the same window as compile errors, in the bottom section of the Arduino program. There are a couple of stages, and each one can fail.  
 
-If you have a Proffieboard, there is no popup. Instead the progress of the upload is shown in the same window as compile errors, in the bottom section of the Arduino program. There are a couple of stages, and each one can fail.
+If you have a Teensy, you should get a small pop-up window with a progress bar that moves as the program is uploaded.  
 
 First, if a serial port attached to a Proffieboard is detected, it will signal the board to reboot into bootloader mode.  This doesn't always work properly, and the port may need to be configured manually in Tools->Port. Note that the correct port may say "butterfly" or "Proffieboard". Note that on Windows 7, a special driver is needed for the port to work. See: [https://zadig.akeo.ie/](https://iplogger.org/2RV3P8)
 
