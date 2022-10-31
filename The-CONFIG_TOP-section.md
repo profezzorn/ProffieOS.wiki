@@ -227,6 +227,14 @@ Saves memory by disabling old-fashioned styles. With this define, these styles w
 
     #define DISABLE_BASIC_PARSER_STYLES
 
-Equivalent to DYNAMIC_BLADE_LENGTH, DYNAMIC_BLADE_DIMMING, DYNAMIC_CLASH_THRESHOLD, SAVE_VOLUME, SAVE_BLADE_DIMMING, SAVE_CLASH_THRESHOLD and SAVE_COLOR_CHANGE
+This "umbrella" define is equivalent to separately defining:  
+DYNAMIC_BLADE_LENGTH  
+DYNAMIC_BLADE_DIMMING  
+DYNAMIC_CLASH_THRESHOLD  
+SAVE_VOLUME  
+SAVE_BLADE_DIMMING  
+SAVE_CLASH_THRESHOLD  
+SAVE_COLOR_CHANGE
+*Note - SAVE_STATE already encompasses the 4 SAVE_XXX defines above.
 
     #define ENABLE_ALL_EDIT_OPTIONS
