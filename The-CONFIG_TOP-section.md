@@ -227,7 +227,7 @@ Saves memory by disabling old-fashioned styles. With this define, these styles w
 
     #define DISABLE_BASIC_PARSER_STYLES
 
-This "umbrella" define is equivalent to separately defining:  
+The following "umbrella" define is equivalent to separately defining:  
 DYNAMIC_BLADE_LENGTH  
 DYNAMIC_BLADE_DIMMING  
 DYNAMIC_CLASH_THRESHOLD  
