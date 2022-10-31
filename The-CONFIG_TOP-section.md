@@ -235,6 +235,10 @@ SAVE_VOLUME
 SAVE_BLADE_DIMMING  
 SAVE_CLASH_THRESHOLD  
 SAVE_COLOR_CHANGE
-*Note - SAVE_STATE already encompasses the 4 SAVE_XXX defines above.
+*Note - `#define SAVE_STATE' is different, as that encompasses:
+SAVE_VOLUME  
+SAVE_PRESET  
+SAVE_COLOR_CHANGE  
+SAVE_DYNAMIC_DIMMING
 
     #define ENABLE_ALL_EDIT_OPTIONS
