@@ -1,7 +1,7 @@
 Zadig is a program that let's you update or replace device drivers for specific USB devices on Windows.
 For Proffieboards, we use Zadig to install a driver that lets us talk to the STM32 BOOTLOADER. Here is how:
 
- 1. Download [Zadig](https://yip.su/2DmD16)
+ 1. Download [Zadig](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/zadig-2.7.zip)
  2. Plugin the Proffieboard and toggle the RESET button while holding down the BOOT button
  3. Let Windows finish searching for drivers
  4. Start ```Zadig```
