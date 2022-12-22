@@ -7,7 +7,7 @@ For Proffieboards, we use Zadig to install a driver that lets us talk to the STM
  4. Start ```Zadig```
  5. Select ```Options -> List All Devices```
  6. Select ```STM32 BOOTLOADER``` from the device dropdown
- 7. Verify that the USB ID is ```0483 df11```, if it is not, do not proceed!
+ 7. **Verify that the USB ID is ```0483 df11```, if it is not, do not proceed!**
  8. Select ```WinUSB (v6.1.7600.16385)``` as new driver
  9. Click ```Replace Driver```
 
