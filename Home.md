@@ -1,6 +1,11 @@
-Welcome to the ProffieOS / Proffieboard / TeensySaber wiki!
+----
+Please note that the ProffieOS documentation is moving to: https://pod.hubbe.net/
+This wiki will not receive further updates and will eventually be replaced with links to the POD site.
 
-Feel free to update and add pages with any useful information you find.
+PS: POD stands for Proffie OS Documentation
+
+----
+Welcome to the ProffieOS / Proffieboard / TeensySaber wiki!
 
 Main links:
 * ProffieOS: https://fredrik.hubbe.net/lightsaber/proffieos.html
